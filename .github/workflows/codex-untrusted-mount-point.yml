@@ -34,9 +34,11 @@ jobs:
           $a = "-NoProfile -ExecutionPolicy Bypass -File C:\repro\case.ps1 $enf -Label $c -Out C:\repro\out\$c.txt -Installer C:\repro\install.ps1"
           if ($c -like '*-user-*') {
             $pw = 'Rp!' + [guid]::NewGuid().ToString('N').Substring(0,16)
-            net user reprouser $pw /add | Out-Null
+            $sec = ConvertTo-SecureString $pw -AsPlainText -Force
+            New-LocalUser -Name reprouser -Password $sec -PasswordNeverExpires | Out-Null
+            "reprouser groups: $((Get-LocalGroup | Where-Object { (Get-LocalGroupMember $_ -ErrorAction SilentlyContinue).Name -match 'reprouser' }).Name -join ',')"
             Set-Service seclogon -StartupType Manual; Start-Service seclogon
-            $cred = New-Object PSCredential('reprouser', (ConvertTo-SecureString $pw -AsPlainText -Force))
+            $cred = New-Object PSCredential("$env:COMPUTERNAME\reprouser", $sec)
             $p = Start-Process powershell.exe -Credential $cred -LoadUserProfile -WorkingDirectory C:\repro -ArgumentList $a -Wait -PassThru
             "child exit: $($p.ExitCode)"
           } else {
