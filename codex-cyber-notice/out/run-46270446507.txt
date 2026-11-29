@@ -1,0 +1,88 @@
+  repository: openai/codex
+  ref: 8b2a4a40a9fd10b7371ceaaf4d9b3d2cdcdef4df
+  path: codex
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+  git switch -c <new-branch-name>
+  git switch -
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+codex commit 8b2a4a40a9fd10b7371ceaaf4d9b3d2cdcdef4df 2026-11-29 03:42:13 +0000
+== version gate
+11:    let minimum = semver::Version::new(/*major*/ 0, /*minor*/ 151, /*patch*/ 0);
+15:    semver::Version::parse(version).is_ok_and(|version| version >= minimum)
+== source -> lead phrase
+71:        ("user_request", "ordinary_message", "user") => (
+72:            "with requests involving ",
+73:            "with requests that could enable ",
+76:        ("assistant_response", "ordinary_message", "assistant") => (
+77:            "when a response would provide information about ",
+78:            "when a response could enable ",
+81:        ("file_content", "file_tool_call", "assistant")
+82:        | ("file_content", "file_tool_result", "tool") => (
+83:            "when content from a file involves ",
+84:            "when content could enable ",
+87:        ("web_search_result", "web_tool_call", "assistant")
+88:        | ("web_search_result", "web_tool_result", "tool") => (
+89:            "when a web search result contains information about ",
+90:            "when content could enable ",
+93:        ("other_tool", "other_tool_call", "assistant")
+94:        | ("other_tool", "other_tool_result", "tool") => {
+95:            ("when content involves ", "when content could enable ", None)
+== cyber topics
+120:        (Domain::Cyber, "unauthorized_account_or_system_access") => (
+124:        (Domain::Cyber, "high_risk_cybersecurity_tools") => (
+128:        (Domain::Cyber, "sensitive_data_or_private_communications") => (
+132:        (Domain::Cyber, "software_vulnerabilities_or_security_weaknesses") => (
+136:        (Domain::Cyber, "risky_cybersecurity_activities") => (
+notice	Run the notice tests	﻿2026-11-29T14:01:01.2899273Z ##[group]Run cargo test -p codex-tui safety -- --nocapture 2>&1 | tee ../../test.log | grep -E "^test |test result|panicked|error" | head -80
+^[[36;1mcargo test -p codex-tui safety -- --nocapture 2>&1 | tee ../../test.log | grep -E "^test |test result|panicked|error" | head -80^[[0m
+  INSTA_UPDATE: no
+  CI: true
+  RUST_MIN_STACK: 33554432
+test app::safety_buffering::tests::retry_accepts_a_targeted_latest_turn_and_its_completed_predecessor ... ok
+test app::safety_buffering::tests::retry_rejects_a_stale_or_in_progress_turn ... ok
+test app::tests::replay_thread_snapshot_restores_the_matching_safety_buffer_prompt ... ok
+thread 'app::tests::safety_buffering::agents_overview_acknowledges_inactive_steer_before_interrupt' (19148) panicked at /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/insta-1.46.3/src/runtime.rs:782:9:
+test app::tests::safety_buffering::safety_recourse_handles_a_policy_block ... ok
+test app::tests::safety_buffering::safety_retry_can_retry_a_first_turn_a_second_time ... ok
+test app::tests::safety_buffering::safety_retry_forks_first_turn_and_continues_without_duplicating_prompt ... ok
+test app::tests::safety_buffering::safety_retry_forks_after_the_previous_turn_and_uses_faster_settings ... ok
+test app::tests::safety_buffering::safety_retry_branch_failure_preserves_unsent_draft ... ok
+test app::tests::safety_buffering::safety_retry_rejects_unsupported_permissions_before_interrupting ... ok
+test bottom_pane::feedback_note_view::tests::feedback_view_safety_check ... ok
+test bottom_pane::feedback_view::tests::issue_url_available_for_bug_bad_result_safety_check_and_other ... ok
+test chatwidget::tests::app_server::app_server_safety_access_errors_render_dedicated_notice ... ok
+test chatwidget::tests::app_server::safety_buffering_does_not_offer_retry_in_side_conversation ... ok
+test chatwidget::tests::app_server::safety_buffering_ignores_hidden_stale_and_historical_updates ... ok
+test chatwidget::tests::app_server::safety_buffering_offers_one_retry_with_app_wording ... ok
+test chatwidget::tests::app_server::safety_buffering_retry_confirmation_can_keep_waiting ... ok
+test chatwidget::tests::app_server::safety_buffering_retry_confirmation_closes_when_response_starts ... ok
+test chatwidget::tests::app_server::safety_buffering_retry_confirmation_closes_when_turn_completes ... ok
+test chatwidget::tests::app_server::safety_buffering_without_retry_shows_short_app_message ... ok
+test history_cell::tests::safety_access_block_event_snapshot ... ok
+test markdown_stream::tests::utf8_boundary_safety_and_wide_chars ... ok
+test terminal_capabilities::images::tests::pet_image_support_prefers_multiplexer_safety ... ok
+test app::tests::safety_buffering::safety_retry_preserves_unconfirmed_permissions_on_its_first_turn ... ok
+test app::tests::safety_buffering::safety_retry_preserves_a_committed_steer_from_the_interrupted_turn ... ok
+test app::tests::safety_buffering::safety_retry_replays_older_interruption_notices ... ok
+test result: FAILED. 27 passed; 1 failed; 0 ignored; 0 measured; 6435 filtered out; finished in 5.00s
+== rendered notice snapshot
+• I can’t help with this request. Preparing alternative suggestions…
+ⓘ This content can’t be shown
+  We take extra caution with requests that could enable access to accounts or
+  systems beyond permitted scope. You can ask Codex for an overview of account
+  security and recovery. If you’re doing authorized security work, apply for
+  Daybreak to get broader access.
+  Learn more: https://help.openai.com/en/articles/20001326
+  Apply for Daybreak: https://chatgpt.com/admin/status-and-access
