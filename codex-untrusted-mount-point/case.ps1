@@ -40,6 +40,7 @@ function Run-Install([string]$n) {
   } catch {
     Log "-- install $n EXCEPTION: $($_.Exception.Message)"
     Log ("   at: " + ($_.InvocationInfo.PositionMessage -replace "`r?`n", ' / '))
+    Log ("   stack: " + ($_.ScriptStackTrace -replace "`r?`n", ' <- '))
   }
   Show-Bin
   $exe = Join-Path $bin 'codex.exe'

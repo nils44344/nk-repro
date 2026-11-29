@@ -50,3 +50,38 @@ jobs:
         with:
           name: out-${{ matrix.case }}
           path: C:\repro\out\
+  fixes:
+    # Case E: the user installs with RedirectionGuard off (junctions owned by a standard user), then a process with
+    # RedirectionGuard on runs codex and reinstalls; then an admin recreates the two junctions and the same is tried again.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run case E
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force C:\repro\out | Out-Null
+          Invoke-WebRequest "https://raw.githubusercontent.com/openai/codex/${{ inputs.ref || 'rust-v0.172.0' }}/scripts/install/install.ps1" -OutFile C:\repro\install.ps1
+          Copy-Item codex-untrusted-mount-point\step.ps1 C:\repro\step.ps1
+          icacls C:\repro /grant "Users:(OI)(CI)M" | Out-Null
+          $pw = 'Rp!' + [guid]::NewGuid().ToString('N').Substring(0,16)
+          $sec = ConvertTo-SecureString $pw -AsPlainText -Force
+          New-LocalUser -Name reprouser -Password $sec -PasswordNeverExpires | Out-Null
+          Set-Service seclogon -StartupType Manual; Start-Service seclogon
+          $cred = New-Object PSCredential("$env:COMPUTERNAME\reprouser", $sec)
+          $o = 'C:\repro\out\E-fixes.txt'
+          function U([string]$s, [string]$e) { $p = Start-Process powershell.exe -Credential $cred -LoadUserProfile -WorkingDirectory C:\repro -Wait -PassThru -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File C:\repro\step.ps1 -Step $s $e -Out $o -Installer C:\repro\install.ps1" }
+          function A([string]$s) { Start-Process powershell.exe -Wait -NoNewWindow -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File C:\repro\step.ps1 -Step $s -Out $o -Installer C:\repro\install.ps1" }
+          U user-install ''
+          U user-run ''
+          U user-run '-Enforce'
+          U user-reinstall '-Enforce'
+          A admin-relink
+          U user-run '-Enforce'
+          U user-reinstall '-Enforce'
+          U user-run '-Enforce'
+          Get-Content $o
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-E-fixes
+          path: C:\repro\out\
