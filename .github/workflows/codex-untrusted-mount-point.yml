@@ -1,0 +1,50 @@
+name: codex-untrusted-mount-point
+# Codex install.ps1 (0.172.0): "The path cannot be traversed because it contains an untrusted mount point".
+# Four cases, each on a fresh runner: admin or standard user, RedirectionGuard off or enforced.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: openai/codex tag to take install.ps1 from
+        default: rust-v0.172.0
+jobs:
+  case:
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [A-admin-off, B-admin-enforced, C-user-off, D-user-enforced]
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get install.ps1 (repo tag and the public URL) and note both hashes
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force C:\repro\out | Out-Null
+          Invoke-WebRequest "https://raw.githubusercontent.com/openai/codex/${{ inputs.ref || 'rust-v0.172.0' }}/scripts/install/install.ps1" -OutFile C:\repro\install.ps1
+          try { Invoke-WebRequest "https://chatgpt.com/codex/install.ps1" -OutFile C:\repro\install-public.ps1 } catch { "public URL: $($_.Exception.Message)" }
+          Get-FileHash C:\repro\install*.ps1 | Format-Table -AutoSize | Out-String -Width 200
+          Copy-Item codex-untrusted-mount-point\case.ps1 C:\repro\case.ps1
+          icacls C:\repro /grant "Users:(OI)(CI)M" | Out-Null
+          "OS: $([Environment]::OSVersion.VersionString) $((Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion').DisplayVersion)"
+      - name: Run the case
+        shell: pwsh
+        run: |
+          $c = '${{ matrix.case }}'
+          $enf = if ($c -like '*enforced') { '-Enforce' } else { '' }
+          $a = "-NoProfile -ExecutionPolicy Bypass -File C:\repro\case.ps1 $enf -Label $c -Out C:\repro\out\$c.txt -Installer C:\repro\install.ps1"
+          if ($c -like '*-user-*') {
+            $pw = 'Rp!' + [guid]::NewGuid().ToString('N').Substring(0,16)
+            net user reprouser $pw /add | Out-Null
+            Set-Service seclogon -StartupType Manual; Start-Service seclogon
+            $cred = New-Object PSCredential('reprouser', (ConvertTo-SecureString $pw -AsPlainText -Force))
+            $p = Start-Process powershell.exe -Credential $cred -LoadUserProfile -WorkingDirectory C:\repro -ArgumentList $a -Wait -PassThru
+            "child exit: $($p.ExitCode)"
+          } else {
+            Start-Process powershell.exe -ArgumentList $a -Wait -NoNewWindow
+          }
+          Get-Content C:\repro\out\$c.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.case }}
+          path: C:\repro\out\
