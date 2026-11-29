@@ -1,0 +1,42 @@
+name: codex-cyber-notice
+# What the Codex CLI prints when a turn is blocked for cybersecurity, and which wording maps to which trigger.
+# Runs Codex's own TUI tests for the safety notice at a pinned commit. No OpenAI account or key is used.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: openai/codex commit
+        default: 8b2a4a40a9fd10b7371ceaaf4d9b3d2cdcdef4df
+jobs:
+  notice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: openai/codex
+          ref: ${{ inputs.ref }}
+          path: codex
+      - name: Toolchain
+        working-directory: codex/codex-rs
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq pkg-config libssl-dev libdbus-1-dev libcap-dev >/dev/null
+          rustup show active-toolchain || rustup toolchain install
+          rustc --version; cargo --version
+      - name: Source facts
+        working-directory: codex/codex-rs
+        run: |
+          git -C .. log -1 --format='codex commit %H %cd' --date=iso
+          echo "== version gate"; grep -n "minimum\|0, /\*minor\*/" tui/src/app/safety_recourse.rs | head -5
+          echo "== source -> lead phrase"; grep -n '("user_request"\|("assistant_response"\|("file_content"\|("web_search_result"\|("other_tool"\|"with requests\|"when ' tui/src/chatwidget/safety_recourse/metadata.rs
+          echo "== cyber topics"; grep -n 'Domain::Cyber, "' -A2 tui/src/chatwidget/safety_recourse/metadata.rs
+      - name: Run the notice tests
+        working-directory: codex/codex-rs
+        env:
+          INSTA_UPDATE: "no"
+          CI: "true"
+        run: |
+          cargo test -p codex-tui safety -- --nocapture 2>&1 | tee ../../test.log | grep -E "^test |test result|panicked|error" | head -80
+          echo "== rendered notice snapshot"
+          cat tui/src/app/tests/snapshots/codex_tui__app__tests__safety_buffering__safety_recourse.snap
+          grep -q "test result: ok" ../../test.log
