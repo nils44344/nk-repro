@@ -35,6 +35,7 @@ jobs:
         env:
           INSTA_UPDATE: "no"
           CI: "true"
+          RUST_MIN_STACK: "33554432"
         run: |
           cargo test -p codex-tui safety -- --nocapture 2>&1 | tee ../../test.log | grep -E "^test |test result|panicked|error" | head -80
           echo "== rendered notice snapshot"
