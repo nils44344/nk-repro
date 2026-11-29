@@ -6,6 +6,16 @@ function Log([string]$m) { Add-Content -LiteralPath $Out -Value $m -Encoding utf
 $id = [Security.Principal.WindowsIdentity]::GetCurrent()
 $admin = ([Security.Principal.WindowsPrincipal]$id).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 Log "== CASE $Label | user=$($id.Name) | admin-elevated=$admin | enforce=$([bool]$Enforce) | $([Environment]::OSVersion.VersionString)"
+if (-not $admin) {
+  # Start-Process -Credential hands the child the parent's environment (the runner admin's TEMP and profile).
+  # Point every profile variable at this user's own profile, read from the registry by SID.
+  $prof = (Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$($id.User.Value)").ProfileImagePath
+  $env:USERPROFILE = $prof; $env:HOMEPATH = $prof.Substring(2); $env:HOMEDRIVE = $prof.Substring(0, 2)
+  $env:LOCALAPPDATA = "$prof\AppData\Local"; $env:APPDATA = "$prof\AppData\Roaming"
+  $env:TEMP = "$prof\AppData\Local\Temp"; $env:TMP = $env:TEMP; $env:USERNAME = $id.Name.Split('\')[1]
+  New-Item -ItemType Directory -Force $env:TEMP | Out-Null
+  Log "profile env set: USERPROFILE=$env:USERPROFILE TEMP=$env:TEMP"
+}
 if ($Enforce) {
   Add-Type -TypeDefinition @"
 using System; using System.Runtime.InteropServices;
