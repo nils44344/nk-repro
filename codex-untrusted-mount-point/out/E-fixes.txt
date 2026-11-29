@@ -1,0 +1,77 @@
+﻿== STEP user-install | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=False
+-- install as user, RedirectionGuard off
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> Downloading Codex CLI
+   | ==> PATH updated for future PowerShell sessions.
+   | ==> Current PowerShell session: codex
+   | ==> Future PowerShell windows: open a new PowerShell window and run: codex
+   | Codex CLI 0.172.0 installed successfully.
+-- install as user, RedirectionGuard off finished
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+== END STEP user-install
+== STEP user-run | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=False
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe through the bin junction -> codex-cli 0.172.0 (exit 0)
+   current points to: C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe at the real release path -> codex-cli 0.172.0 (exit 0)
+== END STEP user-run
+== STEP user-run | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=True
+RedirectionGuard enforce set: True
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe through the bin junction -> EXCEPTION: The term 'C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin\codex.exe' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+   current points to: C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe at the real release path -> codex-cli 0.172.0 (exit 0)
+== END STEP user-run
+== STEP user-reinstall | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=True
+RedirectionGuard enforce set: True
+-- install as user, again
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+-- install as user, again EXCEPTION: Exception calling "ResolveDirectory" with "1" argument(s): "The path cannot be traversed because it contains an untrusted mount point"
+   stack: at Ensure-Junction, C:\repro\install.ps1: line 723 <- at <ScriptBlock>, C:\repro\install.ps1: line 1168 <- at Invoke-WithInstallLock, C:\repro\install.ps1: line 311 <- at <ScriptBlock>, C:\repro\install.ps1: line 1030 <- at Run-Install, C:\repro\step.ps1: line 40 <- at <ScriptBlock>, C:\repro\step.ps1: line 55
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+== END STEP user-reinstall
+== STEP admin-relink | user=runnervmop6rv\runneradmin | admin-elevated=True | enforce=False
+   recreating as admin: current -> C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc ; bin -> C:\Users\reprouser\.codex\packages\standalone\current\bin
+   | Junction created for C:\Users\reprouser\.codex\packages\standalone\current <<===>> C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   | Junction created for C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin <<===>> C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+== END STEP admin-relink
+== STEP user-run | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=True
+RedirectionGuard enforce set: True
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe through the bin junction -> codex-cli 0.172.0 (exit 0)
+   current points to: C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe at the real release path -> codex-cli 0.172.0 (exit 0)
+== END STEP user-run
+== STEP user-reinstall | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=True
+RedirectionGuard enforce set: True
+-- install as user, again
+   | ==> Updating Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> PATH is already configured for future PowerShell sessions.
+   | ==> Current PowerShell session: codex
+   | ==> Future PowerShell windows: open a new PowerShell window and run: codex
+   | Codex CLI 0.172.0 installed successfully.
+-- install as user, again finished
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+== END STEP user-reinstall
+== STEP user-run | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=True
+RedirectionGuard enforce set: True
+   C:\Users\reprouser\AppData\Local\Programs\OpenAI\Codex\bin : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\current\bin
+   C:\Users\reprouser\.codex\packages\standalone\current : LinkType=Junction Target=C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe through the bin junction -> codex-cli 0.172.0 (exit 0)
+   current points to: C:\Users\reprouser\.codex\packages\standalone\releases\0.172.0-x86_64-pc-windows-msvc
+   codex.exe at the real release path -> codex-cli 0.172.0 (exit 0)
+== END STEP user-run

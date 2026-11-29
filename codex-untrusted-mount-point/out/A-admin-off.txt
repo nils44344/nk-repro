@@ -1,0 +1,49 @@
+﻿== CASE A-admin-off | user=runnervmop6rv\runneradmin | admin-elevated=True | enforce=False | Microsoft Windows NT 10.0.26100.0
+-- install 1 (fresh)
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> Downloading Codex CLI
+   | ==> PATH updated for future PowerShell sessions.
+   | ==> Current PowerShell session: codex
+   | ==> Future PowerShell windows: open a new PowerShell window and run: codex
+   | Codex CLI 0.172.0 installed successfully.
+-- install 1 (fresh) finished (LASTEXITCODE=0)
+   bin: LinkType=Junction Target=C:\Users\runneradmin\.codex\packages\standalone\current\bin
+   codex --version: codex-cli 0.172.0
+-- install 2 (again, over the first)
+   | ==> Updating Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> C:\Users\runneradmin\AppData\Local\Programs\OpenAI\Codex\bin is already on PATH.
+   | ==> Current PowerShell session: codex
+   | ==> Future PowerShell windows: open a new PowerShell window and run: codex
+   | Codex CLI 0.172.0 installed successfully.
+-- install 2 (again, over the first) finished (LASTEXITCODE=0)
+   bin: LinkType=Junction Target=C:\Users\runneradmin\.codex\packages\standalone\current\bin
+   codex --version: codex-cli 0.172.0
+-- fix: rmdir the bin junction only
+   bin: (absent)
+-- install 3 (after rmdir)
+   | ==> Updating Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> C:\Users\runneradmin\AppData\Local\Programs\OpenAI\Codex\bin is already on PATH.
+   | ==> Current PowerShell session: codex
+   | ==> Future PowerShell windows: open a new PowerShell window and run: codex
+   | Codex CLI 0.172.0 installed successfully.
+-- install 3 (after rmdir) finished (LASTEXITCODE=0)
+   bin: LinkType=Junction Target=C:\Users\runneradmin\.codex\packages\standalone\current\bin
+   codex --version: codex-cli 0.172.0
+-- install 4 (again)
+   | ==> Updating Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> C:\Users\runneradmin\AppData\Local\Programs\OpenAI\Codex\bin is already on PATH.
+   | ==> Current PowerShell session: codex
+   | ==> Future PowerShell windows: open a new PowerShell window and run: codex
+   | Codex CLI 0.172.0 installed successfully.
+-- install 4 (again) finished (LASTEXITCODE=0)
+   bin: LinkType=Junction Target=C:\Users\runneradmin\.codex\packages\standalone\current\bin
+   codex --version: codex-cli 0.172.0
+== END A-admin-off

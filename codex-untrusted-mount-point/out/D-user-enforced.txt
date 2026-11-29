@@ -1,0 +1,44 @@
+﻿== CASE D-user-enforced | user=runnervmop6rv\reprouser | admin-elevated=False | enforce=True | Microsoft Windows NT 10.0.26100.0
+profile env set: USERPROFILE=C:\Users\reprouser TEMP=C:\Users\reprouser\AppData\Local\Temp
+RedirectionGuard: set=True err=203 flags-now=1
+-- install 1 (fresh)
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+   | ==> Downloading Codex CLI
+-- install 1 (fresh) EXCEPTION: Cannot find path 'C:\Users\reprouser\.codex\packages\standalone\current\bin' because it does not exist.
+   at: At C:\repro\install.ps1:716 char:9 / +         New-Item -ItemType Junction -Path $LinkPath -Target $TargetPa ... / +         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   stack: at Ensure-Junction, C:\repro\install.ps1: line 716 <- at <ScriptBlock>, C:\repro\install.ps1: line 1201 <- at Invoke-WithInstallLock, C:\repro\install.ps1: line 311 <- at <ScriptBlock>, C:\repro\install.ps1: line 1030 <- at Run-Install, C:\repro\case.ps1: line 38 <- at <ScriptBlock>, C:\repro\case.ps1: line 49
+   bin: (absent)
+   codex.exe not found in bin
+-- install 2 (again, over the first)
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+-- install 2 (again, over the first) EXCEPTION: Exception calling "ResolveDirectory" with "1" argument(s): "The path cannot be traversed because it contains an untrusted mount point"
+   at: At C:\repro\case.ps1:38 char:5 / +     & $Installer *>&1 | ForEach-Object { Log "   | $_" } / +     ~~~~~~~~~~~~~~~~~
+   stack: at Ensure-Junction, C:\repro\install.ps1: line 723 <- at <ScriptBlock>, C:\repro\install.ps1: line 1168 <- at Invoke-WithInstallLock, C:\repro\install.ps1: line 311 <- at <ScriptBlock>, C:\repro\install.ps1: line 1030 <- at Run-Install, C:\repro\case.ps1: line 38 <- at <ScriptBlock>, C:\repro\case.ps1: line 50
+   bin: (absent)
+   codex.exe not found in bin
+-- fix: rmdir the bin junction only
+   | The system cannot find the file specified.
+   bin: (absent)
+-- install 3 (after rmdir)
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+-- install 3 (after rmdir) EXCEPTION: Exception calling "ResolveDirectory" with "1" argument(s): "The path cannot be traversed because it contains an untrusted mount point"
+   at: At C:\repro\case.ps1:38 char:5 / +     & $Installer *>&1 | ForEach-Object { Log "   | $_" } / +     ~~~~~~~~~~~~~~~~~
+   stack: at Ensure-Junction, C:\repro\install.ps1: line 723 <- at <ScriptBlock>, C:\repro\install.ps1: line 1168 <- at Invoke-WithInstallLock, C:\repro\install.ps1: line 311 <- at <ScriptBlock>, C:\repro\install.ps1: line 1030 <- at Run-Install, C:\repro\case.ps1: line 38 <- at <ScriptBlock>, C:\repro\case.ps1: line 54
+   bin: (absent)
+   codex.exe not found in bin
+-- install 4 (again)
+   | ==> Installing Codex CLI
+   | ==> Detected platform: Windows (x64)
+   | ==> Resolved version: 0.172.0
+-- install 4 (again) EXCEPTION: Exception calling "ResolveDirectory" with "1" argument(s): "The path cannot be traversed because it contains an untrusted mount point"
+   at: At C:\repro\case.ps1:38 char:5 / +     & $Installer *>&1 | ForEach-Object { Log "   | $_" } / +     ~~~~~~~~~~~~~~~~~
+   stack: at Ensure-Junction, C:\repro\install.ps1: line 723 <- at <ScriptBlock>, C:\repro\install.ps1: line 1168 <- at Invoke-WithInstallLock, C:\repro\install.ps1: line 311 <- at <ScriptBlock>, C:\repro\install.ps1: line 1030 <- at Run-Install, C:\repro\case.ps1: line 38 <- at <ScriptBlock>, C:\repro\case.ps1: line 55
+   bin: (absent)
+   codex.exe not found in bin
+== END D-user-enforced

@@ -37,6 +37,7 @@ The exact code behind the fixes on [nilaykabariya.blog](https://nilaykabariya.bl
 | [`claude-exe-npm12`](claude-exe-npm12) | [Fix: Claude Code "not compatible with the version of Windows"](https://nilaykabariya.blog/agents/claude-code-exe-not-compatible-with-windows-npm-12) |
 | [`claude-temperature`](claude-temperature) | [Claude "temperature is deprecated for this model" (400)](https://nilaykabariya.blog/ai/claude-temperature-is-deprecated-for-this-model) |
 | [`codex-cyber-notice`](codex-cyber-notice) | [Codex "extra care" cybersecurity block: what set it off](https://nilaykabariya.blog/agents/codex-extra-care-for-cybersecurity) |
+| [`codex-untrusted-mount-point`](codex-untrusted-mount-point) | [Codex "untrusted mount point" on Windows: what causes it, and a fix](https://nilaykabariya.blog/agents/codex-untrusted-mount-point-windows) |
 | [`codex-stdin`](codex-stdin) | [Fix: Codex CLI error "stdin is not a terminal"](https://nilaykabariya.blog/agents/codex-cli-stdin-is-not-a-terminal) |
 | [`deno-deploy-move`](deno-deploy-move) | [Deno Deploy shutdown: move to Workers or Node, tested](https://nilaykabariya.blog/deploy/deno-deploy-shutdown-move-to-workers-or-node) |
 | [`distutils`](distutils) | [No module named 'distutils' (Python 3.12+): 3 fixes, tested](https://nilaykabariya.blog/fixes/no-module-named-distutils-python-3-12) |
