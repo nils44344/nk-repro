@@ -265,7 +265,7 @@ function main() {
         const exc = status === "pass" ? null : thrown(x.out);
         results.push({ id: r.id, ...cell({ ts: tsHere, status, exit: x.code, secs: x.secs, error,
           exception: exc && exc !== error ? exc : null, tail: status === "pass" ? [] : tail(x.out), versions, peer_range: peer,
-          peer_ok: peer ? semver.satisfies(tsHere || col.version, peer, { includePrerelease: true }) : null,
+          peer_ok: peer ? semver.satisfies(tsHere || col.version, peer) : null,
           install: ins.method }) });
         console.log(`${col.id} ${tsHere} ${r.id}: ${status} (${x.secs}s)${error ? " | " + error : ""}${exc && exc !== error ? " | " + exc : ""}`);
       }

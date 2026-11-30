@@ -192,7 +192,7 @@ function readme(L) {
     "- Source: [board.mjs](board.mjs) (the tests), [merge.mjs](merge.mjs) (this page, latest.json, CHANGES.md).", "",
     "## Data", "",
     "- [latest.json](latest.json): every cell with status, the first error line, the last output lines, tool versions, " +
-    "the declared TypeScript peer range and the run. `schema: 1`: `columns[]` (id, label, version, source), " +
+    "the declared TypeScript peer range (`peer_ok` uses npm's rule: a range like `>=5.0.0` does not cover a 7.1 pre-release), the run. `schema: 1`: `columns[]` (id, label, version, source), " +
     "`rows[]` (id, name, kind, command, control_ok, npm_strict, `cells[columnId]`), `summary`, `environment`, `dist_tags`.",
     "- [CHANGES.md](CHANGES.md): what changed status since the previous run, dated.", "",
     "## Check one row yourself", "", "```",
