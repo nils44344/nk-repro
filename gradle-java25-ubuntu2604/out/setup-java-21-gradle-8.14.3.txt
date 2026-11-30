@@ -1,0 +1,80 @@
+== setup-java-21: wrapper properties
+distributionBase=GRADLE_USER_HOME
+distributionPath=wrapper/dists
+distributionUrl=https://services.gradle.org/distributions/gradle-8.14.3-bin.zip
+networkTimeout=10000
+validateDistributionUrl=true
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists
+== setup-java-21: image ImageOS=ubuntu26 ImageVersion=20261122.9.1 os=Ubuntu 26.04.1 LTS
+== setup-java-21: JAVA_HOME=/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+JAVA_HOME_11_X64=/usr/lib/jvm/temurin-11-jdk-amd64
+JAVA_HOME_17_X64=/usr/lib/jvm/temurin-17-jdk-amd64
+JAVA_HOME_21_X64=/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+JAVA_HOME_25_X64=/usr/lib/jvm/temurin-25-jdk-amd64
+== setup-java-21: java -version
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+== setup-java-21: ./gradlew build exit=0 (first 40 lines of output)
+Downloading https://services.gradle.org/distributions/gradle-8.14.3-bin.zip
+
+Welcome to Gradle 8.14.3!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.3/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :jar
+> Task :assemble
+> Task :compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :check UP-TO-DATE
+> Task :build
+
+BUILD SUCCESSFUL in 11s
+2 actionable tasks: 2 executed
+== setup-java-21: error lines
+28:BUILD SUCCESSFUL in 11s
+RESULT label=setup-java-21 gradle=8.14.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "21.0.13.1" 2026-11-17 LTS" exit=0
+7Z Post job cleanup.
+3Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/778a8e58-93e5-49db-a5c8-74894dabb6de' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+Removing SSH command configuration
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Removing HTTP extra header
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Removing includeIf entries pointing to credentials config files
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+includeif.gitdir:/home/runner/work/nk-repro/nk-repro/.git.path
+includeif.gitdir:/home/runner/work/nk-repro/nk-repro/.git/worktrees/*.path
+includeif.gitdir:/github/workspace/.git.path
+includeif.gitdir:/github/workspace/.git/worktrees/*.path
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/nk-repro/nk-repro/.git.path
+/home/runner/work/_temp/git-credentials-1020fbf4-7248-4363-80df-6bc13c2f4e47.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/nk-repro/nk-repro/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-1020fbf4\-7248\-4363\-80df\-6bc13c2f4e47\.config
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/nk-repro/nk-repro/.git/worktrees/*.path
+/home/runner/work/_temp/git-credentials-1020fbf4-7248-4363-80df-6bc13c2f4e47.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/nk-repro/nk-repro/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-1020fbf4\-7248\-4363\-80df\-6bc13c2f4e47\.config
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+/github/runner_temp/git-credentials-1020fbf4-7248-4363-80df-6bc13c2f4e47.config
+[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-1020fbf4\-7248\-4363\-80df\-6bc13c2f4e47\.config
+[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+/github/runner_temp/git-credentials-1020fbf4-7248-4363-80df-6bc13c2f4e47.config

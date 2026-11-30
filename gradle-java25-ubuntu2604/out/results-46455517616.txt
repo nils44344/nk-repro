@@ -1,0 +1,28 @@
+RESULT label=cases-ubuntu-24.04 gradle=8.10.2 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-24.04 gradle=8.14.3 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-24.04 gradle=8.14.8 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-24.04 gradle=8.5 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-24.04 gradle=9.0.0 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-24.04 gradle=9.1.0 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-24.04 gradle=9.9.3 image=20261122.23.1 imageos=ubuntu24 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=cases-ubuntu-26.04 gradle=8.10.2 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=cases-ubuntu-26.04 gradle=8.14.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=cases-ubuntu-26.04 gradle=8.14.8 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-26.04 gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=cases-ubuntu-26.04 gradle=9.0.0 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-26.04 gradle=9.1.0 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-26.04 gradle=9.9.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-latest gradle=8.10.2 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=cases-ubuntu-latest gradle=8.14.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=cases-ubuntu-latest gradle=8.14.8 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-latest gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=cases-ubuntu-latest gradle=9.0.0 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-latest gradle=9.1.0 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=cases-ubuntu-latest gradle=9.9.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=0
+RESULT label=setup-java-17 gradle=8.14.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=setup-java-17 gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=setup-java-21 gradle=8.14.3 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "21.0.13.1" 2026-11-17 LTS" exit=0
+RESULT label=setup-java-21 gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "21.0.13.1" 2026-11-17 LTS" exit=0
+RESULT label=variant-jdk17env gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "17.0.21.1" 2026-11-17" exit=0
+RESULT label=variant-kts gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1
+RESULT label=variant-toolchain gradle=8.5 image=20261122.9.1 imageos=ubuntu26 java="openjdk version "25.0.5.1" 2026-11-17 LTS" exit=1

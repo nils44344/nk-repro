@@ -1,0 +1,5 @@
+openjdk version "17.0.21.1" 2026-11-17
+distributionUrl=https\://services.gradle.org/distributions/gradle-8.5-bin.zip
+-rwxr-xr-x 1 runner runner 8692 Nov 30 15:53 gradlew
+-rw-r--r-- 1 runner runner 2868 Nov 30 15:53 gradlew.bat
+-rw-r--r-- 1 runner runner 43462 Nov 30 15:53 gradle-wrapper.jar
