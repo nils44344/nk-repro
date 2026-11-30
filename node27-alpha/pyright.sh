@@ -8,6 +8,6 @@ export PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_ENV_DIR="$d/nodeenv"
 [ -n "$PV" ] && export PYRIGHT_PYTHON_NODE_VERSION="$PV"
 echo "=== pyright 1.1.414 extra=${EXTRA:-none} nodeenv $(python -m nodeenv --version) PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_NODE_VERSION=${PV:-unset}"
 echo '$ pyright --version'
-pyright --version 2>&1 | tail -n 25
+pyright --version 2>&1 | tail -n 80
 rc=${PIPESTATUS[0]}
 echo "RESULT pyright nodeenv=$NV PYRIGHT_PYTHON_NODE_VERSION=${PV:-unset} extra=${EXTRA:-none} exit=$rc"

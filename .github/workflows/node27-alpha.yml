@@ -68,9 +68,9 @@ jobs:
           . "$NVM_DIR/nvm.sh"; echo "nvm $(nvm --version)"
           echo '$ nvm ls-remote | tail -n 3'; nvm ls-remote --no-colors | tail -n 3
           echo '$ nvm version-remote node'; nvm version-remote node
-          echo '$ nvm install node'; nvm install node 2>&1 | tail -n 5
+          echo '$ nvm install node'; nvm install node >/tmp/nvm1.txt 2>&1; grep -v '#' /tmp/nvm1.txt
           echo "RESULT nvm install node -> $(node -v)"
-          echo '$ nvm install --lts'; nvm install --lts 2>&1 | tail -n 3
+          echo '$ nvm install --lts'; nvm install --lts
           echo "RESULT nvm install --lts -> $(node -v)"
       - name: n v12.0.0
         run: |

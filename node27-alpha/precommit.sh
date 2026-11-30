@@ -16,6 +16,7 @@ git init -q .; git config user.email r@example.com; git config user.name r
   echo '    entry: node --version'
   echo '    pass_filenames: false'
   echo '    always_run: true'
+  echo "    additional_dependencies: ['semver@7.8.6']"
   [ -n "$LV" ] && echo "    language_version: $LV"
 } > .pre-commit-config.yaml
 cat .pre-commit-config.yaml
