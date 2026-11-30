@@ -1,6 +1,6 @@
 // TypeScript 7 readiness board: for every tool and framework the blog's TypeScript 7 posts tested, build a minimal
-// project, install it on the newest TypeScript 6 (the control), then swap in TypeScript 7 `latest`, the 7.x
-// beta/rc and the `next` nightly (read from the npm dist-tags at run time) and run the tool's real command.
+// project, and for each column (the newest TypeScript 6 as the control, TypeScript 7 `latest`, the 7.x beta/rc and
+// the `next` nightly, read from the npm dist-tags at run time) install it fresh and run the tool's real command.
 //
 //   node ts7-board/board.mjs --group tools --out board-out        one matrix job (groups: see GROUPS below)
 //   node ts7-board/board.mjs --only ts-jest,vue-tsc --out out      a trial: only these rows (any group)
@@ -38,34 +38,33 @@ const sh = (cmd, cwd) => run(cmd, cwd, 120).out.trim();
 
 // The first line that reads like the error, verbatim. Strong patterns (an exception, a TS error code, "does not
 // support") win over weak ones ("FAIL", "error") so Jest's "FAIL test/x.test.ts" banner does not hide the message.
+// Node's source excerpt (the "file.js:38" line, the code line and the "^" under it) is skipped.
 const STRONG = /(\b\w*Error\b|error TS\d+|\bERR_[A-Z_]+|ERR!|\[ERROR\]|does not (support|expose|currently)|not supported|unsupported|is not defined|Cannot |cannot |refus|requires (both|TypeScript|typescript))/;
 const WEAK = /(\berror\b|\bfail(ed|ure)?\b|\bFAIL\b|✘|✖|×)/i;
 const NOISE = /^(npm (warn|notice)|\s+at\s|\s*\^+\s*$)|\b0 errors?\b|\bno errors\b|Found 0 /i;
-function firstError(out) {
-  const lines = out.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim() && !NOISE.test(l));
-  const hit = lines.find((l) => STRONG.test(l)) || lines.find((l) => WEAK.test(l)) || lines.at(-1) || "";
-  return hit.trim().slice(0, 400) || null;
+const THROWN = /^\s*(?:Uncaught )?([A-Z]\w*(?:Error|Exception)|Error)(?: \[[A-Z_]+\])?: \S/;
+function outLines(out) {
+  const raw = out.split("\n").map((l) => l.trimEnd()), keep = [];
+  for (let i = 0; i < raw.length; i++) {
+    if (/\.(m?js|cjs|ts|mts|cts):\d+$/.test(raw[i].trim()) && raw[i + 2] !== undefined && /^\s*\^/.test(raw[i + 2])) { i += 2; continue; }
+    if (raw[i].trim() && !NOISE.test(raw[i])) keep.push(raw[i].trim());
+  }
+  return keep;
 }
-const tail = (out, n = 8) => out.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim() && !/^\s+at\s/.test(l))
-  .slice(-n).map((l) => l.slice(0, 300));
+function firstError(out) {
+  const lines = outLines(out);
+  return (lines.find((l) => STRONG.test(l)) || lines.find((l) => WEAK.test(l)) || lines.at(-1) || "").slice(0, 400) || null;
+}
+const thrown = (out) => (outLines(out).find((l) => THROWN.test(l)) || "").slice(0, 400) || null;
+const tail = (out, n = 8) => outLines(out).slice(-n).map((l) => l.slice(0, 300));
 
 function pkgJson(dir, name) {
   try { return JSON.parse(fs.readFileSync(path.join(dir, "node_modules", name, "package.json"), "utf8")); } catch { return null; }
 }
 
 // ---------------------------------------------------------------------------------------------------- projects
-// Each project: setup(dir, ts) writes the files and installs with the control TypeScript; rows run in that project.
-const npmInstall = (dir, args) => {
-  let r = run(`npm install ${args} ${Q}`, dir, 900);
-  if (r.code !== 0 && /ERESOLVE/.test(r.out)) {
-    const strict = firstError(r.out);
-    r = run(`npm install ${args} --force ${Q}`, dir, 900);
-    r.note = `strict install refused (${strict}); installed with --force`;
-  }
-  return r;
-};
-const gen = (parent, cmd) => run(cmd, parent, 600);
-
+// Each project is prepared once without node_modules (hand-written files, or the framework's own generator), then
+// copied and installed fresh for every TypeScript column, so no column inherits another column's install.
 const TOOLS_FILES = {
   "tsconfig.json": JSON.stringify({ compilerOptions: { target: "es2022", module: "nodenext", strict: true, isolatedModules: true,
     skipLibCheck: true, types: ["node", "jest"] }, include: ["src", "test-jest"] }),
@@ -80,7 +79,6 @@ const TOOLS_FILES = {
   "tsmorph.cjs": 'const { Project, ts } = require("ts-morph");\nconst p = new Project({ tsConfigFilePath: "tsconfig.json" });\nconst d = p.getPreEmitDiagnostics();\nif (d.length) { console.error(p.formatDiagnosticsWithColorAndContext(d)); process.exit(1); }\nconsole.log("ts-morph: 0 diagnostics (bundled TypeScript " + ts.version + ")");\n',
   "webpack.config.cjs": 'module.exports = { mode: "production", target: "node", entry: "./src/index.ts",\n  module: { rules: [{ test: /\\.ts$/, use: "ts-loader", exclude: /node_modules/ }] },\n  resolve: { extensions: [".ts", ".js"] }, output: { path: __dirname + "/dist-webpack", filename: "main.js" } };\n',
 };
-
 const NEXT_FILES = {
   "tsconfig.json": JSON.stringify({ compilerOptions: { target: "ES2017", lib: ["dom", "dom.iterable", "esnext"], allowJs: true,
     skipLibCheck: true, strict: true, noEmit: true, esModuleInterop: true, module: "esnext", moduleResolution: "bundler",
@@ -89,58 +87,65 @@ const NEXT_FILES = {
   "app/layout.tsx": 'import type { ReactNode } from "react";\nexport default function RootLayout({ children }: { children: ReactNode }) {\n  return (<html lang="en"><body>{children}</body></html>);\n}\n',
   "app/page.tsx": "export default function Page() {\n  const n: number = 3;\n  return <p>{n}</p>;\n}\n",
 };
-
+const dev = (...names) => Object.fromEntries(names.map((n) => [n, "latest"]));
 const PROJECTS = {
-  tools: {
-    setup(dir, ts) {
-      for (const [f, s] of Object.entries(TOOLS_FILES)) W(path.join(dir, f), s);
-      run("npm init -y", dir);
-      return npmInstall(dir, `-D typescript@${ts} @types/node @types/jest jest ts-jest vitest tsx ts-morph ts-node typescript-eslint eslint typedoc webpack webpack-cli ts-loader`);
-    },
-  },
-  "next-latest": { setup: (dir, ts) => nextSetup(dir, ts, "latest") },
-  "next-15": { setup: (dir, ts) => nextSetup(dir, ts, "15") },
-  angular: {
-    gen: "npx -y @angular/cli@latest new app --defaults --skip-git --skip-tests --ssr=false --skip-install",
-    setup: (dir, ts) => npmInstall(dir, `-D typescript@${ts}`),
-  },
-  nest: {
-    gen: "npx -y @nestjs/cli@latest new app --package-manager npm --skip-git --skip-install",
-    setup: (dir, ts) => npmInstall(dir, `-D typescript@${ts}`),
-  },
-  vue: {
-    setup(dir, ts) {
-      W(path.join(dir, "src/App.vue"), '<script setup lang="ts">\nconst n: number = 1\n</script>\n<template><p>{{ n }}</p></template>\n');
-      W(path.join(dir, "tsconfig.json"), JSON.stringify({ compilerOptions: { strict: true, module: "esnext", moduleResolution: "bundler",
-        jsx: "preserve", noEmit: true, skipLibCheck: true }, include: ["src/**/*.vue"] }));
-      run("npm init -y", dir);
-      return npmInstall(dir, `-D typescript@${ts} vue vue-tsc`);
-    },
-  },
-  nuxt: {
-    gen: "npx -y nuxi@latest init app --template minimal --packageManager npm --no-install --no-gitInit",
-    setup: (dir, ts) => npmInstall(dir, `-D typescript@${ts} vue-tsc`),
-  },
-  svelte: {
-    gen: "npx -y sv@latest create app --template minimal --types ts --no-add-ons --no-install",
-    setup(dir, ts) {
-      const r = npmInstall(dir, `-D typescript@${ts}`);
-      if (r.code === 0) run("npx --no -- svelte-kit sync", dir, 120); // writes .svelte-kit/tsconfig.json once
-      return r;
-    },
-  },
-  astro: {
-    gen: "npx -y create-astro@latest app --template minimal --no-install --no-git --yes",
-    setup: (dir, ts) => npmInstall(dir, `-D typescript@${ts} @astrojs/check`),
-  },
+  // pkg: a hand-written package.json without "type" (npm init writes "type": "commonjs", which Turbopack rejects).
+  tools: { files: TOOLS_FILES, pkg: { devDependencies: dev("@types/node", "@types/jest", "jest", "ts-jest", "vitest", "tsx",
+    "ts-morph", "ts-node", "typescript-eslint", "eslint", "typedoc", "webpack", "webpack-cli", "ts-loader") } },
+  "next-latest": { files: NEXT_FILES, pkg: { dependencies: dev("next", "react", "react-dom"), devDependencies: dev("@types/react", "@types/node") } },
+  "next-15": { files: NEXT_FILES, pkg: { dependencies: { next: "15", react: "19", "react-dom": "19" }, devDependencies: { "@types/react": "19", "@types/node": "latest" } } },
+  angular: { gen: "npx -y @angular/cli@latest new app --defaults --skip-git --skip-tests --ssr=false --skip-install" },
+  nest: { gen: "npx -y @nestjs/cli@latest new app --package-manager npm --skip-git --skip-install" },
+  vue: { files: { "src/App.vue": '<script setup lang="ts">\nconst n: number = 1\n</script>\n<template><p>{{ n }}</p></template>\n',
+    "tsconfig.json": JSON.stringify({ compilerOptions: { strict: true, module: "esnext", moduleResolution: "bundler", jsx: "preserve",
+      noEmit: true, skipLibCheck: true }, include: ["src/**/*.vue"] }) }, pkg: { devDependencies: dev("vue", "vue-tsc") } },
+  nuxt: { gen: "npx -y nuxi@latest init app --template minimal --packageManager npm --no-install --no-gitInit", addDev: dev("vue-tsc") },
+  svelte: { gen: "npx -y sv@latest create app --template minimal --types ts --no-add-ons --no-install", post: "npx --no -- svelte-kit sync" },
+  astro: { gen: "npx -y create-astro@latest app --template minimal --no-install --no-git --yes", addDev: dev("@astrojs/check") },
 };
-function nextSetup(dir, ts, tag) {
-  for (const [f, s] of Object.entries(NEXT_FILES)) W(path.join(dir, f), s);
-  run("npm init -y && npm pkg delete type", dir); // npm 11 writes "type": "commonjs", which Turbopack rejects for app/
-  const react = tag === "15" ? "@19" : "";
-  const a = npmInstall(dir, `next@${tag} react${react} react-dom${react}`);
-  if (a.code !== 0) return a;
-  return npmInstall(dir, `-D typescript@${ts} @types/react${react} @types/node`);
+
+function prepare(proj, base) {
+  const P = PROJECTS[proj];
+  fs.mkdirSync(base, { recursive: true });
+  if (P.gen) {
+    const g = run(P.gen, base, 600);
+    const app = path.join(base, "app");
+    if (!fs.existsSync(path.join(app, "package.json"))) return { error: "project generator failed: " + (firstError(g.out) || `exit ${g.code}`) };
+    base = app;
+  }
+  for (const [f, s] of Object.entries(P.files || {})) W(path.join(base, f), s);
+  const pj = path.join(base, "package.json");
+  const pkg = P.pkg ? { name: `ts7-board-${proj}`, private: true, ...P.pkg } : JSON.parse(fs.readFileSync(pj, "utf8"));
+  pkg.devDependencies = { ...(pkg.devDependencies || {}), ...(P.addDev || {}) };
+  fs.writeFileSync(pj, JSON.stringify(pkg, null, 2));
+  fs.rmSync(path.join(base, "node_modules"), { recursive: true, force: true });
+  fs.rmSync(path.join(base, "package-lock.json"), { force: true });
+  return { dir: base };
+}
+
+// Fresh install with this TypeScript: strict first (does npm accept it next to the project's peer ranges?), then
+// --force if npm refused (--force keeps peer deps installed, unlike --legacy-peer-deps, which once made Vitest look
+// broken), and --legacy-peer-deps only if --force fails too. `method` records which one installed it.
+function install(proj, dir, ts) {
+  const pj = path.join(dir, "package.json"), pkg = JSON.parse(fs.readFileSync(pj, "utf8"));
+  if (pkg.dependencies?.typescript) delete pkg.dependencies.typescript;
+  pkg.devDependencies = { ...(pkg.devDependencies || {}), typescript: ts };
+  fs.writeFileSync(pj, JSON.stringify(pkg, null, 2));
+  let r = run(`npm install ${Q}`, dir, 300);
+  const res = { strict: r.code === 0 ? "ok" : "refused", error: r.code === 0 ? null : r.timedOut ? "npm install timed out" : firstError(r.out),
+    method: "npm install", secs: r.secs };
+  for (const flag of ["--force", "--legacy-peer-deps"]) {
+    if (r.code === 0) break;
+    fs.rmSync(path.join(dir, "node_modules"), { recursive: true, force: true });
+    fs.rmSync(path.join(dir, "package-lock.json"), { force: true });
+    r = run(`npm install ${flag} ${Q}`, dir, 240);
+    res.method = `npm install ${flag}`;
+    res.secs += r.secs;
+  }
+  const got = pkgJson(dir, "typescript")?.version;
+  if (r.code !== 0 || got !== ts) res.fail = r.timedOut ? "npm install timed out" : r.code !== 0 ? firstError(r.out) : `installed typescript ${got}`;
+  else if (PROJECTS[proj].post) run(PROJECTS[proj].post, dir, 120);
+  return res;
 }
 
 // ---------------------------------------------------------------------------------------------------- rows
@@ -220,27 +225,15 @@ function main() {
   const results = [], installs = [];
 
   for (const proj of [...new Set(rows.map((r) => r.project))]) {
-    const P = PROJECTS[proj], prows = rows.filter((r) => r.project === proj);
-    let dir = path.join(work, proj);
-    fs.mkdirSync(dir, { recursive: true });
+    const prows = rows.filter((r) => r.project === proj);
     console.log(`\n=== ${proj}`);
-    let setupErr = null, note = null;
-    if (P.gen) {
-      const g = gen(dir, P.gen);
-      dir = path.join(dir, "app");
-      if (!fs.existsSync(path.join(dir, "package.json"))) setupErr = "project generator failed: " + (firstError(g.out) || `exit ${g.code}`);
-    }
-    if (!setupErr) {
-      const s = P.setup(dir, cols[0].version);
-      note = s.note || null;
-      if (s.code !== 0) setupErr = "npm install failed: " + firstError(s.out);
-      console.log(`setup ${s.secs}s exit ${s.code}${note ? " | " + note : ""}`);
-    }
+    const prep = prepare(proj, path.join(work, proj, "base"));
+    if (prep.error) console.log(prep.error);
     const seen = new Map();
     for (const col of cols) {
       const cell = (extra) => ({ col: col.id, ts_requested: col.version, ...extra });
-      if (setupErr) {
-        for (const r of prows) results.push({ id: r.id, ...cell({ status: "setup-fail", error: setupErr.slice(0, 400) }) });
+      if (prep.error) {
+        for (const r of prows) results.push({ id: r.id, ...cell({ status: "setup-fail", error: prep.error.slice(0, 400) }) });
         continue;
       }
       if (seen.has(col.version)) { // same version as another column: copy, don't re-run
@@ -249,21 +242,15 @@ function main() {
         continue;
       }
       seen.set(col.version, col.id);
-      if (col !== cols[0]) {
-        // A strict install first (does npm accept this TypeScript next to the project's peer ranges?), then --force
-        // if it refused: --force keeps peer deps installed, unlike --legacy-peer-deps, which once made Vitest look broken.
-        let sw = run(`npm install -D typescript@${col.version} ${Q}`, dir, 240);
-        installs.push({ project: proj, col: col.id, ts: col.version, strict: sw.code === 0 ? "ok" : "refused",
-          error: sw.code === 0 ? null : sw.timedOut ? "npm install timed out" : firstError(sw.out) });
-        if (sw.code !== 0) sw = run(`npm install -D typescript@${col.version} --force ${Q}`, dir, 240);
-        const got = pkgJson(dir, "typescript")?.version;
-        if (sw.code !== 0 || got !== col.version) {
-          const why = sw.timedOut ? "npm install timed out" : sw.code !== 0 ? firstError(sw.out) : `got typescript ${got}`;
-          for (const r of prows) results.push({ id: r.id, ...cell({ status: "setup-fail", error: `TypeScript ${col.version} install failed: ${why}` }) });
-          continue;
-        }
-      } else {
-        installs.push({ project: proj, col: col.id, ts: col.version, strict: note ? "refused" : "ok", error: note });
+      const dir = path.join(work, proj, col.id);
+      fs.cpSync(prep.dir, dir, { recursive: true });
+      const ins = install(proj, dir, col.version);
+      installs.push({ project: proj, col: col.id, ts: col.version, strict: ins.strict, error: ins.error, method: ins.method, secs: ins.secs });
+      console.log(`${col.id} install ${col.version}: strict ${ins.strict}, ${ins.method}, ${ins.secs}s${ins.error ? " | " + ins.error : ""}`);
+      if (ins.fail) {
+        for (const r of prows) results.push({ id: r.id, ...cell({ status: "setup-fail", error: `TypeScript ${col.version} install failed: ${ins.fail}` }) });
+        fs.rmSync(dir, { recursive: true, force: true });
+        continue;
       }
       const tsHere = pkgJson(dir, "typescript")?.version || null;
       for (const r of prows) {
@@ -272,12 +259,15 @@ function main() {
         const status = x.timedOut ? "timeout" : x.code === 0 ? "pass" : "fail";
         const versions = Object.fromEntries(r.pkgs.map((p) => [p, pkgJson(dir, p)?.version || null]));
         const peer = r.peer ? pkgJson(dir, r.peer)?.peerDependencies?.typescript ?? null : null;
-        const res = { id: r.id, ...cell({ ts: tsHere, status, exit: x.code, secs: x.secs,
-          error: status === "pass" ? null : x.timedOut ? "timed out after 300 s" : firstError(x.out) || `(no output; exit code ${x.code})`, tail: status === "pass" ? [] : tail(x.out), versions,
-          peer_range: peer, peer_ok: peer ? semver.satisfies(tsHere || col.version, peer, { includePrerelease: true }) : null }) };
-        results.push(res);
-        console.log(`${col.id} ${tsHere} ${r.id}: ${status} (${x.secs}s)${res.error ? " | " + res.error : ""}`);
+        const error = status === "pass" ? null : x.timedOut ? "timed out after 300 s" : firstError(x.out) || `(no output; exit code ${x.code})`;
+        const exc = status === "pass" ? null : thrown(x.out);
+        results.push({ id: r.id, ...cell({ ts: tsHere, status, exit: x.code, secs: x.secs, error,
+          exception: exc && exc !== error ? exc : null, tail: status === "pass" ? [] : tail(x.out), versions, peer_range: peer,
+          peer_ok: peer ? semver.satisfies(tsHere || col.version, peer, { includePrerelease: true }) : null,
+          install: ins.method }) });
+        console.log(`${col.id} ${tsHere} ${r.id}: ${status} (${x.secs}s)${error ? " | " + error : ""}${exc && exc !== error ? " | " + exc : ""}`);
       }
+      fs.rmSync(dir, { recursive: true, force: true });
     }
   }
   const meta = { group: group || "only", os: `${os.type()} ${os.release()}`, image: process.env.ImageOS || null,

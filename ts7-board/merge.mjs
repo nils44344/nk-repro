@@ -13,13 +13,15 @@ import { ROWS, GROUPS } from "./board.mjs";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = process.env.GITHUB_REPOSITORY || "nils44344/nk-repro";
 const STATUSES = { pass: "The command exited 0", fail: "The command failed; `error` is the first error line it printed",
-  timeout: "The command ran out of time (10 minutes)", "setup-fail": "The project could not be created or installed; not a verdict on the tool" };
+  timeout: "The command ran out of time (300 s per command, 240 s per install)", "setup-fail": "The project could not be created or installed; not a verdict on the tool" };
 const COL_IDS = ["ts6", "ts7", "ts7pre", "ts7next"];
 
 const clean = (s, n = 400) => (s == null ? null : String(s).replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, n) || null);
 const ver = (s) => (typeof s === "string" && /^[0-9A-Za-z.+_-]{1,60}$/.test(s) ? s : null);
 const range = (s) => (typeof s === "string" && /^[0-9A-Za-z.*^~<>=|_ -]{1,120}$/.test(s) ? s : null);
 const md = (s) => String(s ?? "").replace(/[|`<>]/g, "'").replace(/\[/g, "(").replace(/\]/g, ")");
+// Inside a code span only backticks and the table pipe need escaping, so error lines stay verbatim.
+const code = (s, n) => { const t = String(s ?? ""); return "`" + (t.length > n ? t.slice(0, n) + "…" : t).replace(/`/g, "'").replace(/\|/g, "\\|") + "`"; };
 
 function readGroups(src) {
   const files = fs.readdirSync(src, { recursive: true }).map((f) => path.join(src, String(f)))
@@ -62,6 +64,7 @@ function main() {
       const versions = Object.fromEntries(Object.entries(r.versions || {}).filter(([k]) => /^[@a-z0-9/._-]{1,60}$/.test(k)).map(([k, v]) => [k, ver(v)]));
       (fresh[r.id] ||= {})[r.col] = {
         status, ts: ver(r.ts) || ver(r.ts_requested), error: status === "pass" ? null : clean(r.error),
+        exception: status === "pass" ? null : clean(r.exception), install: clean(r.install, 60),
         tail: Array.isArray(r.tail) ? r.tail.slice(0, 8).map((l) => clean(l, 300)).filter(Boolean) : [],
         versions, peer_range: range(r.peer_range), peer_ok: typeof r.peer_ok === "boolean" ? r.peer_ok : null,
         exit: Number.isInteger(r.exit) ? r.exit : null, secs: typeof r.secs === "number" ? r.secs : null,
@@ -69,7 +72,7 @@ function main() {
     }
     for (const i of g.installs || []) {
       if (!colIds.includes(i.col) || typeof i.project !== "string") continue;
-      (strict[i.project] ||= {})[i.col] = { ts: ver(i.ts), strict: i.strict === "ok" ? "ok" : "refused", error: clean(i.error) };
+      (strict[i.project] ||= {})[i.col] = { ts: ver(i.ts), strict: i.strict === "ok" ? "ok" : "refused", error: clean(i.error), method: clean(i.method, 60) };
     }
   }
 
@@ -85,7 +88,7 @@ function main() {
       if (was && fresh[def.id]?.[c] && was.status !== e.status) {
         const col = columns.find((x) => x.id === c);
         changes.push(`- **${def.name}** on ${col.label} (${e.ts}): ${was.status} -> **${e.status}**` +
-          (e.error ? `: \`${md(e.error).slice(0, 200)}\`` : ""));
+          (e.error ? `: ${code(e.error, 200)}` : ""));
       }
     }
     // Tool version moves, read from the control column (the same install every day).
@@ -128,8 +131,7 @@ function cellText(r, c) {
   if (!e) return "not run";
   if (e.status === "pass") return "✅ pass";
   if (e.status === "setup-fail") return "⚠️ setup failed";
-  const err = e.error ? md(e.error).slice(0, 90) + (e.error.length > 90 ? "…" : "") : "";
-  return `❌ ${e.status}` + (err ? `: \`${err}\`` : "");
+  return `❌ ${e.status}` + (e.error ? `: ${code(e.error, 90)}` : "");
 }
 
 function readme(L) {
@@ -142,7 +144,9 @@ function readme(L) {
     "Re-run daily by [the workflow](../.github/workflows/ts7-board.yml).", "",
     `Last run: ${L.generated}` + (L.run ? `, [run log](${L.run})` : "") +
     `. Runner: ubuntu-latest (${L.environment.image || "?"} ${L.environment.image_version || ""}), Node ${L.environment.node}, npm ${L.environment.npm}.`, "",
-    "## Board", "",
+    "## Columns", "",
+    ...cols.map((c) => `- **${c.label}**: \`typescript@${c.version}\` (${c.source}).` + (c.id === "ts6" ? " Every row must pass here, or the test project is broken." : "")),
+    "", "## Board", "",
     "| Tool or framework | " + cols.map((c) => `${c.label}<br>\`${c.version}\``).join(" | ") + " |",
     "|---|" + cols.map(() => "---|").join(""));
   for (const r of L.rows) {
@@ -153,17 +157,18 @@ function readme(L) {
   P("", "| Totals | " + cols.map((c) => Object.entries(L.summary[c.id] || {}).map(([s, n]) => `${n} ${s}`).join(", ")).join(" | ") + " |", "");
   P("## Strict `npm install`", "",
     "Whether npm accepts that TypeScript next to the project's packages without `--force` (their declared peer ranges). " +
-    "The board installs with `--force` either way, so the tools' own behaviour is still tested.", "",
+    "When npm refuses, the board installs with `--force` anyway, so the tools' own behaviour is still tested.", "",
     "| Project | " + cols.map((c) => c.label).join(" | ") + " |", "|---|" + cols.map(() => "---|").join(""));
   for (const p of [...new Set(L.rows.map((r) => r.project))]) {
     const st = L.rows.find((r) => r.project === p).npm_strict || {};
     P(`| ${p} | ` + cols.map((c) => !st[c.id] ? "" : st[c.id].strict === "ok" ? "accepted" :
-      `refused${st[c.id].error ? `: \`${md(st[c.id].error).slice(0, 80)}\`` : ""}`).join(" | ") + " |");
+      `refused${st[c.id].error ? `: ${code(st[c.id].error, 80)}` : ""}`).join(" | ") + " |");
   }
   P("", "## How to read it", "",
     "- **✅ pass**: the command in the row exited 0 on that TypeScript version (`tsc --noEmit`, a test run, a lint, or a build).",
     "- **❌ fail**: it exited non-zero. The text is the first line of its output that reads as an error, verbatim " +
-    "(the runner's temp folder is shown as `.`). The full first error, the last lines and every version are in [latest.json](latest.json).",
+    "(the runner's temp folder is shown as `.`). When a thrown exception further down says more (`TypeError: ...`), it is in " +
+    "`exception`; that, the last output lines and every version are in [latest.json](latest.json).",
     "- **⚠️ setup failed**: the project could not be generated or installed; that says nothing about the tool.",
     "- **The control column must pass.** A row that fails on TypeScript 6 is a broken test project, not a TypeScript 7 result; " +
     "`control_ok` in latest.json says which.",
@@ -172,9 +177,10 @@ function readme(L) {
     "## Method", "",
     "- One GitHub Actions job per group (tools, Next.js, Angular + NestJS, Vue + Nuxt + SvelteKit + Astro) on `ubuntu-latest`, " +
     "Node LTS (`lts/*`) and the npm that ships with it.",
-    "- Each job reads `npm view typescript dist-tags`, builds its projects once with the newest TypeScript 6, runs every row, " +
-    "then for each TypeScript 7 column runs `npm install -D typescript@<version> --force` in the same project and runs the rows again. " +
-    "Build caches (`.next`, `.angular`, `dist`) are deleted before every run.",
+    "- Each job reads `npm view typescript dist-tags`, prepares its projects once (no `node_modules`), then for every column " +
+    "copies the project, sets `typescript` to that exact version and installs it fresh: plain `npm install` first (that is the " +
+    "strict-install result), then `--force` if npm refused (`--legacy-peer-deps` only if that fails too; `install` per cell says which). " +
+    "Then it runs every row. Build caches (`.next`, `.angular`, `dist`) are deleted before each command.",
     "- Projects: the tools share one small CommonJS project (one source file, a Jest test, a Vitest test, ESLint configs, " +
     "a webpack config). Next.js and Vue are hand-made minimal apps; Angular, NestJS, Nuxt, SvelteKit and Astro come from " +
     "their official generators (`ng new`, `nest new`, `nuxi init`, `sv create`, `create-astro`) with the latest versions.",
