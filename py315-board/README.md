@@ -2,14 +2,14 @@
 
 Plain `pip install <package>` in a fresh venv, then `import`, for 504 PyPI packages on clean GitHub runners. Anything that is not a clean wheel install is repeated on Python 3.14 to show whether the problem is specific to 3.15. Re-run daily by [the workflow](../.github/workflows/py315-board.yml).
 
-Last run: 2026-11-29, [run log](https://github.com/nils44344/nk-repro/actions/runs/46211443765). Interpreters: macOS 3.15.2 (control 3.14.10); Linux 3.15.2 (control 3.14.10); Windows 3.15.2 (control 3.14.10).
+Last run: 2026-11-30, [run log](https://github.com/nils44344/nk-repro/actions/runs/46338896540). Interpreters: macOS 3.15.2 (control 3.14.10); Linux 3.15.2 (control 3.14.10); Windows 3.15.2 (control 3.14.10).
 
 | | Windows | Linux | macOS |
 |---|---:|---:|---:|
-| Ready: a wheel installs and the package imports | 476 | 478 | 476 |
-| Works only by compiling from source on the runner | 10 | 10 | 9 |
-| Fails on 3.15, works on 3.14 | 3 | 3 | 3 |
-| Same failure on 3.14 (not a 3.15 problem) | 15 | 13 | 16 |
+| Ready: a wheel installs and the package imports | 472 | 474 | 472 |
+| Works only by compiling from source on the runner | 10 | 10 | 13 |
+| Fails on 3.15, works on 3.14 | 3 | 7 | 3 |
+| Same failure on 3.14 (not a 3.15 problem) | 19 | 13 | 16 |
 
 ## Fails on 3.15 only
 
@@ -17,8 +17,12 @@ The same command works on Python 3.14 on at least one operating system where it 
 
 | Rank | Package | Windows | Linux | macOS |
 |---:|---|---|---|---|
+| 81 | `lxml` | build from source failed (lxml) | **fails**: build from source failed (lxml) | compiles from source: lxml |
+| 258 | `python-docx` | build from source failed (lxml) | **fails**: build from source failed (lxml) | compiles from source: lxml |
+| 268 | `python-pptx` | build from source failed (lxml) | **fails**: build from source failed (lxml) | compiles from source: lxml |
 | 285 | `onnxruntime` | **fails**: no matching version | **fails**: no matching version | **fails**: no matching version |
 | 334 | `fastuuid` | **fails**: Rust extension: its PyO3 does not support this Python yet (fastuuid) | **fails**: Rust extension: its PyO3 does not support this Python yet (fastuuid) | **fails**: Rust extension: its PyO3 does not support this Python yet (fastuuid) |
+| 475 | `redshift-connector` | build from source failed (lxml) | **fails**: build from source failed (lxml) | compiles from source: lxml |
 |  | `tensorflow` | **fails**: no matching version | **fails**: no matching version | **fails**: no matching version |
 
 ## Installs on 3.15 only by compiling
