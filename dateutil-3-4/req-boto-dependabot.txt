@@ -1,0 +1,2 @@
+boto3==1.44.14
+python-dateutil==4.0.0
