@@ -1,0 +1,31 @@
+## cases_ubuntu-latest_py3.9
+2026-11-30T03:12:06.7948685Z ##[group]Runner Image Provisioner
+2026-11-30T03:12:06.7965663Z ##[group]Runner Image
+2026-11-30T03:12:06.7966699Z Image: ubuntu-26.04
+2026-11-30T03:12:06.7967685Z Version: 20261122.9.1
+2026-11-30T03:12:07.8909941Z Version 3.9 was not found in the local cache
+2026-11-30T03:12:08.4479801Z ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json
+## cases_ubuntu-latest_py3.8
+2026-11-30T03:12:07.5179729Z ##[group]Runner Image Provisioner
+2026-11-30T03:12:07.5190152Z ##[group]Runner Image
+2026-11-30T03:12:07.5190739Z Image: ubuntu-26.04
+2026-11-30T03:12:07.5191388Z Version: 20261122.9.1
+2026-11-30T03:12:08.3056318Z Version 3.8 was not found in the local cache
+2026-11-30T03:12:08.7742931Z ##[error]The version '3.8' with architecture 'x64' was not found for Ubuntu 26.04.
+The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json
+## cases_ubuntu-26.04_py3.9
+2026-11-30T03:12:10.4557810Z ##[group]Runner Image Provisioner
+2026-11-30T03:12:10.4568245Z ##[group]Runner Image
+2026-11-30T03:12:10.4568879Z Image: ubuntu-26.04
+2026-11-30T03:12:10.4569443Z Version: 20261122.9.1
+2026-11-30T03:12:13.0752189Z Version 3.9 was not found in the local cache
+2026-11-30T03:12:13.6388757Z ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json
+## cases_ubuntu-24.04_py3.9 (works)
+2026-11-30T03:11:58.5974871Z Image: ubuntu-24.04
+2026-11-30T03:12:04.1321702Z Version 3.9 was not found in the local cache
+2026-11-30T03:12:04.8560396Z Version 3.9 is available for downloading
+2026-11-30T03:12:07.1525729Z Create Python 3.9.25 folder
+2026-11-30T03:12:11.4920141Z Successfully set up CPython (3.9.25)
+2026-11-30T03:12:13.5364191Z RESULT job=cases runs-on=ubuntu-24.04 want=3.9 setup=success image=20261122.23.1 imageos=ubuntu24 os="Ubuntu 24.04.5 LTS" python="Python 3.9.25" requests="requests 2.32.5"

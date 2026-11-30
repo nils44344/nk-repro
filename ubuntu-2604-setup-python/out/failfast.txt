@@ -1,0 +1,16 @@
+# failfast job (default strategy.fail-fast), run 46345527448
+failfast py3.10 | cancelled
+failfast py3.11 | cancelled
+failfast py3.12 | cancelled
+failfast py3.13 | cancelled
+failfast py3.14 | cancelled
+failfast py3.9 | failure
+
+# annotations on the failed leg and a cancelled leg
+failure: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json
+failure: The strategy configuration was canceled because "failfast._3_9" failed
+failure: The operation was canceled.
+
+# workflow run conclusion
+completed failure

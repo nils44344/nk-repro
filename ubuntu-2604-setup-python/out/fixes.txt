@@ -1,0 +1,73 @@
+# run 46346235736
+## fix-a-pin-24
+Image: ubuntu-24.04
+RESULT fix=a image=20261122.23.1 os=Ubuntu 24.04.5 LTS
+Python 3.9.25
+requests 2.32.5
+## fix-b-uv
+Image: ubuntu-26.04
+RESULT fix=b image=20261122.9.1 os=Ubuntu 26.04.1 LTS
+Downloading cpython-3.9.25-linux-x86_64-gnu (download) (27.0MiB)
+Installed Python 3.9.25 in 544ms
+Using CPython 3.9.25
+Python 3.9.25
+requests 2.32.5
+## fix-b2-uv-action-python
+Image: ubuntu-26.04
+RESULT fix=b2 image=20261122.9.1
+Python 3.14.4
+Downloading cpython-3.9.25-linux-x86_64-gnu (download) (27.0MiB)
+Using CPython 3.9.25
+Python 3.9.25
+requests 2.32.5
+## fix-c-container
+Image: ubuntu-26.04
+RESULT fix=c image=n/a container-os=Debian GNU/Linux 13 (trixie)
+Python 3.9.25
+requests 2.32.5
+## fix-d-flags__allow-prereleases_
+Image: ubuntu-26.04
+##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+RESULT fix=d flag=allow-prereleases setup=failure image=20261122.9.1
+## fix-d-flags__check-latest_
+Image: ubuntu-26.04
+##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+RESULT fix=d flag=check-latest setup=failure image=20261122.9.1
+## fix-e-apt
+Image: ubuntu-26.04
+RESULT fix=e-apt image=20261122.9.1 os=Ubuntu 26.04.1 LTS
+  Candidate: 3.8.0-4
+  Candidate: (none)
+E: Package 'python3.9' has no installation candidate
+E: Unable to locate package python3.9-venv
+##[error]Process completed with exit code 100.
+## thread-matrix_ubuntu-24.04_py3.9
+Image: ubuntu-24.04
+RESULT fix=e-matrix os=ubuntu-24.04 want=3.9 image=20261122.23.1
+Python 3.9.25
+requests 2.32.5
+## thread-matrix_ubuntu-latest_py3.10
+Image: ubuntu-26.04
+RESULT fix=e-matrix os=ubuntu-latest want=3.10 image=20261122.9.1
+Python 3.10.22
+requests 2.34.2
+## thread-matrix_ubuntu-latest_py3.11
+Image: ubuntu-26.04
+RESULT fix=e-matrix os=ubuntu-latest want=3.11 image=20261122.9.1
+Python 3.11.18
+requests 2.34.2
+## thread-matrix_ubuntu-latest_py3.12
+Image: ubuntu-26.04
+RESULT fix=e-matrix os=ubuntu-latest want=3.12 image=20261122.9.1
+Python 3.12.16
+requests 2.34.2
+## thread-matrix_ubuntu-latest_py3.13
+Image: ubuntu-26.04
+RESULT fix=e-matrix os=ubuntu-latest want=3.13 image=20261122.9.1
+Python 3.13.18
+requests 2.34.2
+## thread-matrix_ubuntu-latest_py3.14
+Image: ubuntu-26.04
+RESULT fix=e-matrix os=ubuntu-latest want=3.14 image=20261122.9.1
+Python 3.14.10
+requests 2.34.2
