@@ -23,11 +23,15 @@ const W = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.wri
 
 function run(cmd, cwd, timeoutSec = 600) {
   const t0 = Date.now();
-  const r = spawnSync(cmd + " 2>&1", { cwd, shell: true, encoding: "utf8", env: ENV, input: "",
-    timeout: timeoutSec * 1000, maxBuffer: 256 * 1024 * 1024 });
+  // On Linux, coreutils `timeout` kills the whole command (npm, its children); spawnSync's own timeout only
+  // kills the shell, which once left an npm install running for 20 minutes.
+  const full = process.platform === "win32" ? cmd + " 2>&1"
+    : `timeout -k 10 ${timeoutSec} sh -c '${cmd.replace(/'/g, "'\\''")}' 2>&1`;
+  const r = spawnSync(full, { cwd, shell: true, encoding: "utf8", env: ENV, input: "",
+    timeout: (timeoutSec + 30) * 1000, maxBuffer: 256 * 1024 * 1024 });
   let out = (r.stdout || "").replace(/\x1b\[[0-9;?]*[A-Za-z]/g, "").replace(/\r(?!\n)/g, "\n");
   if (WORK) for (const w of [WORK, WORK.replace(/\\/g, "/")]) out = out.split(w).join(".");
-  return { code: r.status, timedOut: r.error?.code === "ETIMEDOUT" || (r.status === null && !!r.signal), out,
+  return { code: r.status, timedOut: r.error?.code === "ETIMEDOUT" || (r.status === null && !!r.signal) || (process.platform !== "win32" && r.status === 124), out,
     secs: Math.round((Date.now() - t0) / 100) / 10 };
 }
 const sh = (cmd, cwd) => run(cmd, cwd, 120).out.trim();
@@ -64,7 +68,7 @@ const gen = (parent, cmd) => run(cmd, parent, 600);
 
 const TOOLS_FILES = {
   "tsconfig.json": JSON.stringify({ compilerOptions: { target: "es2022", module: "nodenext", strict: true, isolatedModules: true,
-    skipLibCheck: true, types: ["node", "jest"], outDir: "dist" }, include: ["src", "test-jest"] }),
+    skipLibCheck: true, types: ["node", "jest"] }, include: ["src", "test-jest"] }),
   "src/index.ts": "export const add = (a: number, b: number): number => a + b;\nconsole.log(add(1, 2));\n",
   "test-jest/add.test.ts": 'import { add } from "../src/index";\ntest("add", () => { expect(add(1, 2)).toBe(3); });\n',
   "test-vitest/add.test.ts": 'import { test, expect } from "vitest";\nimport { add } from "../src/index";\ntest("add", () => { expect(add(1, 2)).toBe(3); });\n',
@@ -119,7 +123,11 @@ const PROJECTS = {
   },
   svelte: {
     gen: "npx -y sv@latest create app --template minimal --types ts --no-add-ons --no-install",
-    setup: (dir, ts) => npmInstall(dir, `-D typescript@${ts}`),
+    setup(dir, ts) {
+      const r = npmInstall(dir, `-D typescript@${ts}`);
+      if (r.code === 0) run("npx --no -- svelte-kit sync", dir, 120); // writes .svelte-kit/tsconfig.json once
+      return r;
+    },
   },
   astro: {
     gen: "npx -y create-astro@latest app --template minimal --no-install --no-git --yes",
@@ -128,7 +136,7 @@ const PROJECTS = {
 };
 function nextSetup(dir, ts, tag) {
   for (const [f, s] of Object.entries(NEXT_FILES)) W(path.join(dir, f), s);
-  run("npm init -y", dir);
+  run("npm init -y && npm pkg delete type", dir); // npm 11 writes "type": "commonjs", which Turbopack rejects for app/
   const react = tag === "15" ? "@19" : "";
   const a = npmInstall(dir, `next@${tag} react${react} react-dom${react}`);
   if (a.code !== 0) return a;
@@ -156,7 +164,7 @@ const ROWS = [
   { id: "nestjs", name: "NestJS (nest build)", project: "nest", kind: "build", cmd: "npx --no -- nest build", pkgs: ["@nestjs/core", "@nestjs/cli"], clean: ["dist"] },
   { id: "vue-tsc", name: "Vue (vue-tsc)", project: "vue", kind: "type-check", cmd: "npx --no -- vue-tsc --noEmit", pkgs: ["vue", "vue-tsc"], peer: "vue-tsc" },
   { id: "nuxt", name: "Nuxt (nuxi typecheck)", project: "nuxt", kind: "type-check", cmd: "npx --no -- nuxi typecheck", pkgs: ["nuxt", "vue-tsc"], peer: "vue-tsc" },
-  { id: "svelte-check", name: "SvelteKit (svelte-check)", project: "svelte", kind: "type-check", cmd: "npx --no -- svelte-kit sync && npx --no -- svelte-check", pkgs: ["@sveltejs/kit", "svelte-check"], peer: "svelte-check" },
+  { id: "svelte-check", name: "SvelteKit (svelte-check)", project: "svelte", kind: "type-check", cmd: "npx --no -- svelte-check", pkgs: ["@sveltejs/kit", "svelte-check"], peer: "svelte-check" },
   { id: "astro-check", name: "Astro (astro check)", project: "astro", kind: "type-check", cmd: "npx --no -- astro check", pkgs: ["astro", "@astrojs/check"], peer: "@astrojs/check" },
 ];
 // One matrix job per group, sized so each job takes a few minutes.
@@ -242,14 +250,16 @@ function main() {
       }
       seen.set(col.version, col.id);
       if (col !== cols[0]) {
-        // Would a strict install accept this TypeScript? Then install it anyway (--force keeps peer deps installed,
-        // unlike --legacy-peer-deps, which once made Vitest look broken).
-        const dry = run(`npm install -D typescript@${col.version} --dry-run ${Q}`, dir, 300);
-        installs.push({ project: proj, col: col.id, ts: col.version, strict: dry.code === 0 ? "ok" : "refused",
-          error: dry.code === 0 ? null : firstError(dry.out) });
-        const sw = run(`npm install -D typescript@${col.version} --force ${Q}`, dir, 600);
-        if (sw.code !== 0) {
-          for (const r of prows) results.push({ id: r.id, ...cell({ status: "setup-fail", error: "TypeScript install failed: " + firstError(sw.out) }) });
+        // A strict install first (does npm accept this TypeScript next to the project's peer ranges?), then --force
+        // if it refused: --force keeps peer deps installed, unlike --legacy-peer-deps, which once made Vitest look broken.
+        let sw = run(`npm install -D typescript@${col.version} ${Q}`, dir, 240);
+        installs.push({ project: proj, col: col.id, ts: col.version, strict: sw.code === 0 ? "ok" : "refused",
+          error: sw.code === 0 ? null : sw.timedOut ? "npm install timed out" : firstError(sw.out) });
+        if (sw.code !== 0) sw = run(`npm install -D typescript@${col.version} --force ${Q}`, dir, 240);
+        const got = pkgJson(dir, "typescript")?.version;
+        if (sw.code !== 0 || got !== col.version) {
+          const why = sw.timedOut ? "npm install timed out" : sw.code !== 0 ? firstError(sw.out) : `got typescript ${got}`;
+          for (const r of prows) results.push({ id: r.id, ...cell({ status: "setup-fail", error: `TypeScript ${col.version} install failed: ${why}` }) });
           continue;
         }
       } else {
@@ -258,12 +268,12 @@ function main() {
       const tsHere = pkgJson(dir, "typescript")?.version || null;
       for (const r of prows) {
         for (const c of r.clean || []) fs.rmSync(path.join(dir, c), { recursive: true, force: true });
-        const x = run(r.cmd, dir, 600);
+        const x = run(r.cmd, dir, 300);
         const status = x.timedOut ? "timeout" : x.code === 0 ? "pass" : "fail";
         const versions = Object.fromEntries(r.pkgs.map((p) => [p, pkgJson(dir, p)?.version || null]));
         const peer = r.peer ? pkgJson(dir, r.peer)?.peerDependencies?.typescript ?? null : null;
         const res = { id: r.id, ...cell({ ts: tsHere, status, exit: x.code, secs: x.secs,
-          error: status === "pass" ? null : firstError(x.out), tail: status === "pass" ? [] : tail(x.out), versions,
+          error: status === "pass" ? null : x.timedOut ? "timed out after 300 s" : firstError(x.out) || `(no output; exit code ${x.code})`, tail: status === "pass" ? [] : tail(x.out), versions,
           peer_range: peer, peer_ok: peer ? semver.satisfies(tsHere || col.version, peer, { includePrerelease: true }) : null }) };
         results.push(res);
         console.log(`${col.id} ${tsHere} ${r.id}: ${status} (${x.secs}s)${res.error ? " | " + res.error : ""}`);
