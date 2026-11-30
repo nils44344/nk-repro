@@ -1,0 +1,9 @@
+# Changes on the TypeScript 7 readiness board
+
+One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
+
+## 2026-11-30
+
+- First run: 19 rows on TypeScript 6.0 (control) 6.0.3, TypeScript 7.0 (latest) 7.0.2, TypeScript 7.1 beta 7.1.0-beta, TypeScript 7.1 nightly 7.1.0-dev.20261129.1.
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/46351542378)
