@@ -1,0 +1,16 @@
+# case: basic-ubuntu-latest-3.14 / pip-install-lxml-verbose
+# utc: 2026-11-30T03:12:42Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.14.10
+/home/runner/work/nk-repro/nk-repro/venv-pip-install-lxml-verbose/bin/python Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-pip-install-lxml-verbose/lib/python3.14/site-packages/pip (python 3.14)
+$ pip install -v lxml 2>&1 | tail -n 80
+Using pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-pip-install-lxml-verbose/lib/python3.14/site-packages/pip (python 3.14)
+Collecting lxml
+  Obtaining dependency information for lxml from https://files.pythonhosted.org/packages/b0/56/255202d03d5fa53d26c5ddf7e9b867d309a464558ccc04719b346a6886dd/lxml-6.2.1-cp314-cp314-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Using cached lxml-6.2.1-cp314-cp314-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Using cached lxml-6.2.1-cp314-cp314-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Installing collected packages: lxml
+Successfully installed lxml-6.2.1
+# exit code: 0
+# import check: (6, 2, 1, 0) (2, 14, 6)

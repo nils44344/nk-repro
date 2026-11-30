@@ -1,0 +1,6 @@
+# f: toolchain present on runner?
+INFO: Could not find files for the given pattern(s).
+18
+AGENTS.md
+CLAUDE.md
+CONTRIBUTING.md

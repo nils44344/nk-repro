@@ -1,0 +1,16 @@
+# case: fixes-ubuntu-latest-3.15 / d2-uv-only-binary
+# utc: 2026-11-30T03:12:54Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.15.2
+/home/runner/work/nk-repro/nk-repro/venv-d2-uv-only-binary/bin/python Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-d2-uv-only-binary/lib/python3.15/site-packages/pip (python 3.15)
+$ uv pip install --only-binary lxml lxml
+Using Python 3.15.2 environment at: venv-d2-uv-only-binary
+Resolved 1 package in 93ms
+Downloading lxml (5.0MiB)
+ Downloaded lxml
+Prepared 1 package in 194ms
+Installed 1 package in 2ms
+ + lxml==6.2.0
+# exit code: 0
+# import check: (6, 2, 0, 0) (2, 14, 6)

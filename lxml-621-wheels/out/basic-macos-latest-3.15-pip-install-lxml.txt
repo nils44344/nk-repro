@@ -1,0 +1,27 @@
+# case: basic-macos-latest-3.15 / pip-install-lxml
+# utc: 2026-11-30T03:12:41Z
+# runner: macOS ARM64 ImageOS=macos26 ImageVersion=20261123.0526.1
+Python 3.15.2
+/Users/runner/work/nk-repro/nk-repro/venv-pip-install-lxml/bin/python macOS-26.7.2-arm64-arm-64bit-Mach-O
+pip 26.2.2 from /Users/runner/work/nk-repro/nk-repro/venv-pip-install-lxml/lib/python3.15/site-packages/pip (python 3.15)
+$ pip install lxml
+Collecting lxml
+  Downloading lxml-6.2.1.tar.gz (4.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 50.5 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: lxml
+  Building wheel for lxml (pyproject.toml): started
+  Building wheel for lxml (pyproject.toml): still running...
+  Building wheel for lxml (pyproject.toml): finished with status 'done'
+  Created wheel for lxml: filename=lxml-6.2.1-cp315-cp315-macosx_10_15_universal2.whl size=3507191 sha256=03fac724932cb85bb9e0de037adda94b8247ed359f9f843ebbb162122e0407f6
+  Stored in directory: /Users/runner/Library/Caches/pip/wheels/d4/79/f7/2d330cba3129b48de01d5d7d42557a76e57a694499353eeab7
+Successfully built lxml
+Installing collected packages: lxml
+Successfully installed lxml-6.2.1
+# exit code: 0
+# import check: (6, 2, 1, 0) (2, 9, 13)

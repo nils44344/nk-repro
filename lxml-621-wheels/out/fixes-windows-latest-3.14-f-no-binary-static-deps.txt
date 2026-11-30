@@ -1,0 +1,26 @@
+# case: fixes-windows-latest-3.14 / f-no-binary-static-deps
+# utc: 2026-11-30T03:13:39Z
+# runner: Windows X64 ImageOS=win25-vs2026 ImageVersion=20261123.321.1
+Python 3.14.10
+D:\a\nk-repro\nk-repro\venv-f-no-binary-static-deps\Scripts\python.exe Windows-2025Server-10.0.26100-SP0
+pip 26.2.2 from D:\a\nk-repro\nk-repro\venv-f-no-binary-static-deps\Lib\site-packages\pip (python 3.14)
+$ export STATIC_DEPS=true; timeout 900 pip install --no-binary lxml lxml
+Collecting lxml
+  Downloading lxml-6.2.1.tar.gz (4.5 MB)
+     ---------------------------------------- 4.5/4.5 MB 60.6 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: lxml
+  Building wheel for lxml (pyproject.toml): started
+  Building wheel for lxml (pyproject.toml): finished with status 'done'
+  Created wheel for lxml: filename=lxml-6.2.1-cp314-cp314-win_amd64.whl size=4141080 sha256=96b755c63782927c27f0787e6745ef8063a276b1afd2514a776374c172250605
+  Stored in directory: c:\users\runneradmin\appdata\local\pip\cache\wheels\fd\be\f3\5cd72a3328a87d081cfffeb40755df3c5701d5fde476ca9b09
+Successfully built lxml
+Installing collected packages: lxml
+Successfully installed lxml-6.2.1
+# exit code: 0
+# import check: (6, 2, 1, 0) (2, 11, 9)

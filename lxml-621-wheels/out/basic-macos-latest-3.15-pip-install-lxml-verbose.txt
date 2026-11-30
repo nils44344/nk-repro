@@ -1,0 +1,14 @@
+# case: basic-macos-latest-3.15 / pip-install-lxml-verbose
+# utc: 2026-11-30T03:15:15Z
+# runner: macOS ARM64 ImageOS=macos26 ImageVersion=20261123.0526.1
+Python 3.15.2
+/Users/runner/work/nk-repro/nk-repro/venv-pip-install-lxml-verbose/bin/python macOS-26.7.2-arm64-arm-64bit-Mach-O
+pip 26.2.2 from /Users/runner/work/nk-repro/nk-repro/venv-pip-install-lxml-verbose/lib/python3.15/site-packages/pip (python 3.15)
+$ pip install -v lxml 2>&1 | tail -n 80
+Using pip 26.2.2 from /Users/runner/work/nk-repro/nk-repro/venv-pip-install-lxml-verbose/lib/python3.15/site-packages/pip (python 3.15)
+Collecting lxml
+  Using cached lxml-6.2.1-cp315-cp315-macosx_10_15_universal2.whl
+Installing collected packages: lxml
+Successfully installed lxml-6.2.1
+# exit code: 0
+# import check: (6, 2, 1, 0) (2, 9, 13)

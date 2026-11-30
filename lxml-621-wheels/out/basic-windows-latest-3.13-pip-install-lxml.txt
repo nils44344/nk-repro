@@ -1,0 +1,15 @@
+# case: basic-windows-latest-3.13 / pip-install-lxml
+# utc: 2026-11-30T03:12:49Z
+# runner: Windows X64 ImageOS=win25-vs2026 ImageVersion=20261123.321.1
+Python 3.13.17
+D:\a\nk-repro\nk-repro\venv-pip-install-lxml\Scripts\python.exe Windows-2025Server-10.0.26100-SP0
+pip 26.2.2 from D:\a\nk-repro\nk-repro\venv-pip-install-lxml\Lib\site-packages\pip (python 3.13)
+$ pip install lxml
+Collecting lxml
+  Downloading lxml-6.2.1-cp313-cp313-win_amd64.whl.metadata (4.7 kB)
+Downloading lxml-6.2.1-cp313-cp313-win_amd64.whl (4.1 MB)
+   ---------------------------------------- 4.1/4.1 MB 36.7 MB/s  0:00:00
+Installing collected packages: lxml
+Successfully installed lxml-6.2.1
+# exit code: 0
+# import check: (6, 2, 1, 0) (2, 11, 9)

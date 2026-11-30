@@ -1,0 +1,33 @@
+# case: transitive-ubuntu-latest-3.15 / t6-apt-dev-then-requirements
+# utc: 2026-11-30T03:12:57Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.15.2
+/home/runner/work/nk-repro/nk-repro/venv-t6-apt-dev-then-requirements/bin/python Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-t6-apt-dev-then-requirements/lib/python3.15/site-packages/pip (python 3.15)
+$ pip install -r lxml-621-wheels/requirements.txt
+Collecting lxml>=6 (from -r lxml-621-wheels/requirements.txt (line 1))
+  Using cached lxml-6.2.1.tar.gz (4.5 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting python-docx (from -r lxml-621-wheels/requirements.txt (line 2))
+  Using cached python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing_extensions>=4.9.0 (from python-docx->-r lxml-621-wheels/requirements.txt (line 2))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Using cached python_docx-1.2.0-py3-none-any.whl (252 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Building wheels for collected packages: lxml
+  Building wheel for lxml (pyproject.toml): started
+  Building wheel for lxml (pyproject.toml): still running...
+  Building wheel for lxml (pyproject.toml): finished with status 'done'
+  Created wheel for lxml: filename=lxml-6.2.1-cp315-cp315-linux_x86_64.whl size=11146705 sha256=1c9d87171018d804e512bb9ec403d6183d2ae583d6822473ce6ea013331c06e0
+  Stored in directory: /home/runner/.cache/pip/wheels/d4/79/f7/2d330cba3129b48de01d5d7d42557a76e57a694499353eeab7
+Successfully built lxml
+Installing collected packages: typing_extensions, lxml, python-docx
+
+Successfully installed lxml-6.2.1 python-docx-1.2.0 typing_extensions-4.16.0
+# exit code: 0
+# import check: (6, 2, 1, 0) (2, 15, 2) python-docx 1.2.0

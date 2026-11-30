@@ -1,0 +1,89 @@
+# case: basic-windows-latest-3.14 / pip-install-lxml-verbose
+# utc: 2026-11-30T03:13:08Z
+# runner: Windows X64 ImageOS=win25-vs2026 ImageVersion=20261123.321.1
+Python 3.14.10
+D:\a\nk-repro\nk-repro\venv-pip-install-lxml-verbose\Scripts\python.exe Windows-2025Server-10.0.26100-SP0
+pip 26.2.2 from D:\a\nk-repro\nk-repro\venv-pip-install-lxml-verbose\Lib\site-packages\pip (python 3.14)
+$ pip install -v lxml 2>&1 | tail -n 80
+  copying src\lxml\iterparse.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\nsclasses.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\objectpath.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\parser.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\parsertarget.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\proxy.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\public-api.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\readonlytree.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\relaxng.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\saxparser.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\schematron.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\serializer.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xinclude.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xmlerror.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xmlid.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xmlschema.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xpath.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xslt.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\xsltext.pxi -> build\lib.win-amd64-cpython-314\lxml
+  copying src\lxml\includes\c14n.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\config.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\dtdvalid.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\etreepublic.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\htmlparser.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\relaxng.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\schematron.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\tree.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\uri.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\xinclude.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\xmlerror.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\xmlparser.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\xmlschema.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\xpath.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\xslt.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\__init__.pxd -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\etree_defs.h -> build\lib.win-amd64-cpython-314\lxml\includes
+  copying src\lxml\includes\lxml-version.h -> build\lib.win-amd64-cpython-314\lxml\includes
+  creating build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\rng
+  copying src\lxml\isoschematron\resources\rng\iso-schematron.rng -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\rng
+  creating build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl
+  copying src\lxml\isoschematron\resources\xsl\RNG2Schtrn.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl
+  copying src\lxml\isoschematron\resources\xsl\XSD2Schtrn.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl
+  creating build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  copying src\lxml\isoschematron\resources\xsl\iso-schematron-xslt1\iso_abstract_expand.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  copying src\lxml\isoschematron\resources\xsl\iso-schematron-xslt1\iso_dsdl_include.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  copying src\lxml\isoschematron\resources\xsl\iso-schematron-xslt1\iso_schematron_message.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  copying src\lxml\isoschematron\resources\xsl\iso-schematron-xslt1\iso_schematron_skeleton_for_xslt1.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  copying src\lxml\isoschematron\resources\xsl\iso-schematron-xslt1\iso_svrl_for_xslt1.xsl -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  copying src\lxml\isoschematron\resources\xsl\iso-schematron-xslt1\readme.txt -> build\lib.win-amd64-cpython-314\lxml\isoschematron\resources\xsl\iso-schematron-xslt1
+  running build_ext
+  building 'lxml.etree' extension
+  "C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX86\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -DCYTHON_CLINE_IN_TRACEBACK=0 -Isrc -Isrc\lxml\includes -ID:\a\nk-repro\nk-repro\venv-pip-install-lxml-verbose\include -IC:\hostedtoolcache\windows\Python\3.14.10\x64\include -IC:\hostedtoolcache\windows\Python\3.14.10\x64\Include "-IC:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include" "-IC:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\ATLMFC\include" "-IC:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" "-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8.1\include\um" /Tcsrc\lxml\etree.c /Fobuild\temp.win-amd64-cpython-314\Release\src\lxml\etree.obj -w
+  cl : Command line warning D9025 : overriding '/W3' with '/w'
+  etree.c
+  C:\Users\runneradmin\AppData\Local\Temp\pip-install-8d5cfzgr\lxml_fd356bac68cd45d3a26dc2d2b906b1d9\src\lxml\includes/etree_defs.h(12): fatal error C1083: Cannot open include file: 'libxml/xmlversion.h': No such file or directory
+  Compile failed: Command '['C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\cl.exe', '/c', '/nologo', '/O2', '/W3', '/GL', '/DNDEBUG', '/MD', '-DCYTHON_CLINE_IN_TRACEBACK=0', '-Isrc', '-Isrc\\lxml\\includes', '-ID:\\a\\nk-repro\\nk-repro\\venv-pip-install-lxml-verbose\\include', '-IC:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\include', '-IC:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\Include', '-IC:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\include', '-IC:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\ATLMFC\\include', '-IC:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Auxiliary\\VS\\include', '-IC:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt', '-IC:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8.1\\include\\um', '/Tcsrc\\lxml\\etree.c', '/Fobuild\\temp.win-amd64-cpython-314\\Release\\src\\lxml\\etree.obj', '-w']' returned non-zero exit status 2.
+  "C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX86\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -I/usr/include/libxml2 "-IC:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include" "-IC:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\ATLMFC\include" "-IC:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" "-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8.1\include\um" /TcC:\Users\RUNNER~1\AppData\Local\Temp\xmlXPathInit8dc5qtbu.c /FoUsers\RUNNER~1\AppData\Local\Temp\xmlXPathInit8dc5qtbu.obj
+  xmlXPathInit8dc5qtbu.c
+  C:\Users\RUNNER~1\AppData\Local\Temp\xmlXPathInit8dc5qtbu.c(1): fatal error C1083: Cannot open include file: 'libxml/xpath.h': No such file or directory
+  *********************************************************************************
+  Could not find function xmlXPathInit in library libxml2. Is libxml2 installed?
+  Is your C compiler installed and configured correctly?
+  *********************************************************************************
+  error: Command '['C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\cl.exe', '/c', '/nologo', '/O2', '/W3', '/GL', '/DNDEBUG', '/MD', '-DCYTHON_CLINE_IN_TRACEBACK=0', '-Isrc', '-Isrc\\lxml\\includes', '-ID:\\a\\nk-repro\\nk-repro\\venv-pip-install-lxml-verbose\\include', '-IC:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\include', '-IC:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\Include', '-IC:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\include', '-IC:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\ATLMFC\\include', '-IC:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Auxiliary\\VS\\include', '-IC:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt', '-IC:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt', '-IC:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8.1\\include\\um', '/Tcsrc\\lxml\\etree.c', '/Fobuild\\temp.win-amd64-cpython-314\\Release\\src\\lxml\\etree.obj', '-w']' returned non-zero exit status 2.
+  error: subprocess-exited-with-error
+  
+  × Building wheel for lxml (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> No available output.
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  full command: 'D:\a\nk-repro\nk-repro\venv-pip-install-lxml-verbose\Scripts\python.exe' 'D:\a\nk-repro\nk-repro\venv-pip-install-lxml-verbose\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py' build_wheel 'C:\Users\RUNNER~1\AppData\Local\Temp\tmp1l8z6ghv'
+  cwd: C:\Users\runneradmin\AppData\Local\Temp\pip-install-8d5cfzgr\lxml_fd356bac68cd45d3a26dc2d2b906b1d9
+  Building wheel for lxml (pyproject.toml): finished with status 'error'
+  ERROR: Failed building wheel for lxml
+Failed to build lxml
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> lxml
+# exit code: 0
+# import check: ModuleNotFoundError: No module named 'lxml'
