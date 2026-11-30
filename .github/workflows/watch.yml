@@ -55,3 +55,11 @@ jobs:
           if [ "$(date -u +%H)" = "02" ] || grep -qE '`(prisma|@prisma/client|next|bun)`' watch/last-changes.md; then
             gh workflow run reverify.yml
           fi
+      - name: Back up the ts7-board schedule (at 22 UTC, start it if it has not run today)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%H)" = "22" ]; then
+            n=$(gh run list --workflow ts7-board.yml --created ">=$(date -u +%Y-%m-%d)" --json databaseId --jq length)
+            if [ "$n" = "0" ]; then gh workflow run ts7-board.yml; fi
+          fi
