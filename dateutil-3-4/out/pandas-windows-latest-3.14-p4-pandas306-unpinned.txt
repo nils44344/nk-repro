@@ -1,0 +1,112 @@
+# case: pandas-windows-latest-3.14 / p4-pandas306-unpinned
+# utc: 2026-11-30T04:51:20Z
+# runner: Windows X64 ImageOS=win25-vs2026 ImageVersion=20261123.321.1
+Python 3.14.10
+D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Scripts\python.exe Windows-2025Server-10.0.26100-SP0
+pip 26.2.2 from D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pip (python 3.14)
+uv 0.13.10 (e3e7c1eac 2026-11-24 x86_64-pc-windows-msvc)
+$ pip install "pandas==3.0.6"
+Collecting pandas==3.0.6
+  Downloading pandas-3.0.6-cp314-cp314-win_amd64.whl.metadata (19 kB)
+Collecting numpy>=2.3.3 (from pandas==3.0.6)
+  Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==3.0.6)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas==3.0.6)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading pandas-3.0.6-cp314-cp314-win_amd64.whl (9.8 MB)
+   ---------------------------------------- 9.8/9.8 MB 47.4 MB/s  0:00:00
+Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl (12.7 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, numpy, python-dateutil, pandas
+
+Successfully installed numpy-2.5.5 pandas-3.0.6 python-dateutil-4.0.0 tzdata-2026.6
+# exit code: 0
+$ pip list
+Package         Version
+--------------- -------
+numpy           2.5.5
+pandas          3.0.6
+pip             26.2.2
+python-dateutil 4.0.0
+tzdata          2026.6
+$ pip check
+No broken requirements found.
+# pip check exit: 0
+$ python dateutil-3-4/check_pandas.py
+pandas==3.0.6
+python-dateutil==4.0.0
+six: not installed
+tzdata==2026.6
+numpy==2.5.5
+[Timestamp.tz_localize('dateutil/US/Pacific')] FAILED:
+Traceback (most recent call last):
+  File "D:\a\nk-repro\nk-repro\dateutil-3-4\check_pandas.py", line 10, in t
+    print(f"[{label}] OK ->", fn())
+                              ~~^^
+  File "D:\a\nk-repro\nk-repro\dateutil-3-4\check_pandas.py", line 13, in <lambda>
+    t("Timestamp.tz_localize('dateutil/US/Pacific')", lambda: pd.Timestamp("2020-01-01").tz_localize("dateutil/US/Pacific"))
+                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/tslibs/timestamps.pyx", line 3212, in pandas._libs.tslibs.timestamps.Timestamp.tz_localize
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 186, in pandas._libs.tslibs.tzconversion.tz_localize_to_utc_single
+  File "pandas/_libs/tslibs/timezones.pyx", line 475, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+[date_range(tz=dateutil.tz.gettz('Europe/London'))] FAILED:
+Traceback (most recent call last):
+  File "D:\a\nk-repro\nk-repro\dateutil-3-4\check_pandas.py", line 10, in t
+    print(f"[{label}] OK ->", fn())
+                              ~~^^
+  File "D:\a\nk-repro\nk-repro\dateutil-3-4\check_pandas.py", line 14, in <lambda>
+    t("date_range(tz=dateutil.tz.gettz('Europe/London'))", lambda: list(pd.date_range("2024-03-30", periods=3, tz=dateutil.tz.gettz("Europe/London"))))
+                                                                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\indexes\datetimes.py", line 1491, in date_range
+    dtarr = DatetimeArray._generate_range(
+        start=start,
+    ...<7 lines>...
+        **kwargs,
+    )
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\arrays\datetimes.py", line 494, in _generate_range
+    i8values = tzconversion.tz_localize_to_utc(
+        i8values,
+    ...<3 lines>...
+        creso=creso,
+    )
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 268, in pandas._libs.tslibs.tzconversion.tz_localize_to_utc
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 91, in pandas._libs.tslibs.tzconversion.Localizer.__cinit__
+  File "pandas/_libs/tslibs/timezones.pyx", line 475, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+[to_datetime(...).dt.tz_convert('dateutil/Asia/Kolkata')] FAILED:
+Traceback (most recent call last):
+  File "D:\a\nk-repro\nk-repro\dateutil-3-4\check_pandas.py", line 10, in t
+    print(f"[{label}] OK ->", fn())
+                              ~~^^
+  File "D:\a\nk-repro\nk-repro\dateutil-3-4\check_pandas.py", line 15, in <lambda>
+    t("to_datetime(...).dt.tz_convert('dateutil/Asia/Kolkata')", lambda: pd.to_datetime(pd.Series(["2024-01-01T00:00Z"])).dt.tz_convert("dateutil/Asia/Kolkata").iloc[0])
+                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\indexing.py", line 1207, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\indexing.py", line 1775, in _getitem_axis
+    return self.obj._ixs(key, axis=axis)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\series.py", line 935, in _ixs
+    return self._values[i]
+           ~~~~~~~~~~~~^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\arrays\datetimelike.py", line 393, in __getitem__
+    result = cast(Union[Self, DTScalarOrNaT], super().__getitem__(key))
+                                              ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\arrays\_mixins.py", line 295, in __getitem__
+    return self._box_func(result)
+           ~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\a\nk-repro\nk-repro\venv-p4-pandas306-unpinned\Lib\site-packages\pandas\core\arrays\datetimes.py", line 565, in _box_func
+    ts = Timestamp._from_value_and_reso(value, reso=self._creso, tz=self.tz)
+  File "pandas/_libs/tslibs/timestamps.pyx", line 407, in pandas._libs.tslibs.timestamps._Timestamp._from_value_and_reso
+  File "pandas/_libs/tslibs/conversion.pyx", line 444, in pandas._libs.tslibs.conversion.maybe_localize_tso
+  File "pandas/_libs/tslibs/conversion.pyx", line 736, in pandas._libs.tslibs.conversion._localize_tso
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 91, in pandas._libs.tslibs.tzconversion.Localizer.__cinit__
+  File "pandas/_libs/tslibs/timezones.pyx", line 475, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+[zoneinfo string 'US/Pacific' (no dateutil)] OK -> 2020-01-01 00:00:00-08:00
+RESULT: FAILED Timestamp.tz_localize('dateutil/US/Pacific'), date_range(tz=dateutil.tz.gettz('Europe/London')), to_datetime(...).dt.tz_convert('dateutil/Asia/Kolkata')
+# check exit: 0

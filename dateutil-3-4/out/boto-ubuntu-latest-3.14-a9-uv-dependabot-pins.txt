@@ -1,0 +1,30 @@
+# case: boto-ubuntu-latest-3.14 / a9-uv-dependabot-pins
+# utc: 2026-11-30T04:55:50Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.14.10
+/home/runner/work/nk-repro/nk-repro/venv-a9-uv-dependabot-pins/bin/python Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-a9-uv-dependabot-pins/lib/python3.14/site-packages/pip (python 3.14)
+uv 0.13.10 (x86_64-unknown-linux-gnu)
+$ uv pip install -r dateutil-3-4/req-boto-dependabot.txt
+Using Python 3.14.10 environment at: venv-a9-uv-dependabot-pins
+error: No solution found when resolving dependencies
+  cause: Because botocore>=1.44.14 depends on python-dateutil>=2.1,<3.0.0 and boto3>=1.44.14 depends on botocore>=1.44.14, we can conclude that boto3>=1.44.14 depends on python-dateutil>=2.1,<3.0.0.
+         And because you require boto3==1.44.14 and python-dateutil==4.0.0, we can conclude that your requirements are unsatisfiable.
+# exit code: 1
+$ pip list
+Package Version
+------- -------
+pip     26.2.2
+$ pip check
+No broken requirements found.
+# pip check exit: 0
+$ python dateutil-3-4/check_boto.py
+boto3: not installed
+botocore: not installed
+python-dateutil: not installed
+six: not installed
+Traceback (most recent call last):
+  File "/home/runner/work/nk-repro/nk-repro/dateutil-3-4/check_boto.py", line 6, in <module>
+    import boto3, botocore.utils, dateutil.tz
+ModuleNotFoundError: No module named 'boto3'
+# check exit: 1

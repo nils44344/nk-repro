@@ -1,0 +1,48 @@
+# case: pandas-windows-latest-3.14 / f1-pandas311-latest
+# utc: 2026-11-30T04:51:51Z
+# runner: Windows X64 ImageOS=win25-vs2026 ImageVersion=20261123.321.1
+Python 3.14.10
+D:\a\nk-repro\nk-repro\venv-f1-pandas311-latest\Scripts\python.exe Windows-2025Server-10.0.26100-SP0
+pip 26.2.2 from D:\a\nk-repro\nk-repro\venv-f1-pandas311-latest\Lib\site-packages\pip (python 3.14)
+uv 0.13.10 (e3e7c1eac 2026-11-24 x86_64-pc-windows-msvc)
+$ pip install "pandas==3.1.1"
+Collecting pandas==3.1.1
+  Downloading pandas-3.1.1-cp314-cp314-win_amd64.whl.metadata (16 kB)
+Collecting numpy>=2.3.3 (from pandas==3.1.1)
+  Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+Collecting python-dateutil>=2.9.0 (from pandas==3.1.1)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas==3.1.1)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading pandas-3.1.1-cp314-cp314-win_amd64.whl (10.9 MB)
+   ---------------------------------------- 10.9/10.9 MB 38.7 MB/s  0:00:00
+Using cached numpy-2.5.5-cp314-cp314-win_amd64.whl (12.7 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, numpy, python-dateutil, pandas
+
+Successfully installed numpy-2.5.5 pandas-3.1.1 python-dateutil-4.0.0 tzdata-2026.6
+# exit code: 0
+$ pip list
+Package         Version
+--------------- -------
+numpy           2.5.5
+pandas          3.1.1
+pip             26.2.2
+python-dateutil 4.0.0
+tzdata          2026.6
+$ pip check
+No broken requirements found.
+# pip check exit: 0
+$ python dateutil-3-4/check_pandas.py
+pandas==3.1.1
+python-dateutil==4.0.0
+six: not installed
+tzdata==2026.6
+numpy==2.5.5
+[Timestamp.tz_localize('dateutil/US/Pacific')] OK -> 2020-01-01 00:00:00-08:00
+[date_range(tz=dateutil.tz.gettz('Europe/London'))] OK -> [Timestamp('2024-03-30 00:00:00+0000', tz='dateutil/Europe/London'), Timestamp('2024-03-31 00:00:00+0000', tz='dateutil/Europe/London'), Timestamp('2024-04-01 00:00:00+0100', tz='dateutil/Europe/London')]
+[to_datetime(...).dt.tz_convert('dateutil/Asia/Kolkata')] OK -> 2024-01-01 05:30:00+05:30
+[zoneinfo string 'US/Pacific' (no dateutil)] OK -> 2020-01-01 00:00:00-08:00
+RESULT: all OK
+# check exit: 0

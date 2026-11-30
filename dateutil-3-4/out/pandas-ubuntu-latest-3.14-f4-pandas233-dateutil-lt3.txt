@@ -1,0 +1,55 @@
+# case: pandas-ubuntu-latest-3.14 / f4-pandas233-dateutil-lt3
+# utc: 2026-11-30T04:52:03Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.14.10
+/home/runner/work/nk-repro/nk-repro/venv-f4-pandas233-dateutil-lt3/bin/python Linux-7.0.0-1018-aws-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-f4-pandas233-dateutil-lt3/lib/python3.14/site-packages/pip (python 3.14)
+uv 0.13.10 (x86_64-unknown-linux-gnu)
+$ pip install "pandas==2.3.3" "python-dateutil<3"
+Collecting pandas==2.3.3
+  Using cached pandas-2.3.3-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+Collecting python-dateutil<3
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting numpy>=1.26.0 (from pandas==2.3.3)
+  Using cached numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pytz>=2020.1 (from pandas==2.3.3)
+  Using cached pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.3.3)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting six>=1.5 (from python-dateutil<3)
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Using cached pandas-2.3.3-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.3 MB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Using cached pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: pytz, tzdata, six, numpy, python-dateutil, pandas
+
+Successfully installed numpy-2.5.5 pandas-2.3.3 python-dateutil-2.9.0.post0 pytz-2026.6 six-1.17.0 tzdata-2026.6
+# exit code: 0
+$ pip list
+Package         Version
+--------------- -----------
+numpy           2.5.5
+pandas          2.3.3
+pip             26.2.2
+python-dateutil 2.9.0.post0
+pytz            2026.6
+six             1.17.0
+tzdata          2026.6
+$ pip check
+No broken requirements found.
+# pip check exit: 0
+$ python dateutil-3-4/check_pandas.py
+pandas==2.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0
+tzdata==2026.6
+numpy==2.5.5
+[Timestamp.tz_localize('dateutil/US/Pacific')] OK -> 2020-01-01 00:00:00-08:00
+[date_range(tz=dateutil.tz.gettz('Europe/London'))] OK -> [Timestamp('2024-03-30 00:00:00+0000', tz='dateutil//usr/share/zoneinfo/Europe/London'), Timestamp('2024-03-31 00:00:00+0000', tz='dateutil//usr/share/zoneinfo/Europe/London'), Timestamp('2024-04-01 00:00:00+0100', tz='dateutil//usr/share/zoneinfo/Europe/London')]
+[to_datetime(...).dt.tz_convert('dateutil/Asia/Kolkata')] OK -> 2024-01-01 05:30:00+05:30
+[zoneinfo string 'US/Pacific' (no dateutil)] OK -> 2020-01-01 00:00:00-08:00
+RESULT: all OK
+# check exit: 0

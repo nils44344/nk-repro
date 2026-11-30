@@ -1,0 +1,93 @@
+# case: pandas-ubuntu-latest-3.14 / p5-pandas233-unpinned
+# utc: 2026-11-30T04:51:22Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.14.10
+/home/runner/work/nk-repro/nk-repro/venv-p5-pandas233-unpinned/bin/python Linux-7.0.0-1018-aws-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-p5-pandas233-unpinned/lib/python3.14/site-packages/pip (python 3.14)
+uv 0.13.10 (x86_64-unknown-linux-gnu)
+$ pip install "pandas==2.3.3"
+Collecting pandas==2.3.3
+  Downloading pandas-2.3.3-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+Collecting numpy>=1.26.0 (from pandas==2.3.3)
+  Using cached numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.3.3)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pytz>=2020.1 (from pandas==2.3.3)
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.3.3)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading pandas-2.3.3-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 109.6 MB/s  0:00:00
+Using cached numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: pytz, tzdata, numpy, python-dateutil, pandas
+
+Successfully installed numpy-2.5.5 pandas-2.3.3 python-dateutil-4.0.0 pytz-2026.6 tzdata-2026.6
+# exit code: 0
+$ pip list
+Package         Version
+--------------- -------
+numpy           2.5.5
+pandas          2.3.3
+pip             26.2.2
+python-dateutil 4.0.0
+pytz            2026.6
+tzdata          2026.6
+$ pip check
+No broken requirements found.
+# pip check exit: 0
+$ python dateutil-3-4/check_pandas.py
+Traceback (most recent call last):
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 90, in pandas._libs.tslibs.tzconversion.Localizer.__cinit__
+  File "pandas/_libs/tslibs/timezones.pyx", line 356, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+Exception ignored in: 'pandas._libs.tslibs.conversion._localize_tso'
+Traceback (most recent call last):
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 90, in pandas._libs.tslibs.tzconversion.Localizer.__cinit__
+  File "pandas/_libs/tslibs/timezones.pyx", line 356, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+pandas==2.3.3
+python-dateutil==4.0.0
+six: not installed
+tzdata==2026.6
+numpy==2.5.5
+[Timestamp.tz_localize('dateutil/US/Pacific')] FAILED:
+Traceback (most recent call last):
+  File "/home/runner/work/nk-repro/nk-repro/dateutil-3-4/check_pandas.py", line 10, in t
+    print(f"[{label}] OK ->", fn())
+                              ~~^^
+  File "/home/runner/work/nk-repro/nk-repro/dateutil-3-4/check_pandas.py", line 13, in <lambda>
+    t("Timestamp.tz_localize('dateutil/US/Pacific')", lambda: pd.Timestamp("2020-01-01").tz_localize("dateutil/US/Pacific"))
+                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/tslibs/timestamps.pyx", line 2290, in pandas._libs.tslibs.timestamps.Timestamp.tz_localize
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 166, in pandas._libs.tslibs.tzconversion.tz_localize_to_utc_single
+  File "pandas/_libs/tslibs/timezones.pyx", line 356, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+[date_range(tz=dateutil.tz.gettz('Europe/London'))] FAILED:
+Traceback (most recent call last):
+  File "/home/runner/work/nk-repro/nk-repro/dateutil-3-4/check_pandas.py", line 10, in t
+    print(f"[{label}] OK ->", fn())
+                              ~~^^
+  File "/home/runner/work/nk-repro/nk-repro/dateutil-3-4/check_pandas.py", line 14, in <lambda>
+    t("date_range(tz=dateutil.tz.gettz('Europe/London'))", lambda: list(pd.date_range("2024-03-30", periods=3, tz=dateutil.tz.gettz("Europe/London"))))
+                                                                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nk-repro/nk-repro/venv-p5-pandas233-unpinned/lib/python3.14/site-packages/pandas/core/indexes/datetimes.py", line 1008, in date_range
+    dtarr = DatetimeArray._generate_range(
+        start=start,
+    ...<7 lines>...
+        **kwargs,
+    )
+  File "/home/runner/work/nk-repro/nk-repro/venv-p5-pandas233-unpinned/lib/python3.14/site-packages/pandas/core/arrays/datetimes.py", line 451, in _generate_range
+    start = _maybe_localize_point(start, freq, tz, ambiguous, nonexistent)
+  File "/home/runner/work/nk-repro/nk-repro/venv-p5-pandas233-unpinned/lib/python3.14/site-packages/pandas/core/arrays/datetimes.py", line 2725, in _maybe_localize_point
+    ts = ts.tz_localize(**localize_args)
+  File "pandas/_libs/tslibs/timestamps.pyx", line 2290, in pandas._libs.tslibs.timestamps.Timestamp.tz_localize
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 166, in pandas._libs.tslibs.tzconversion.tz_localize_to_utc_single
+  File "pandas/_libs/tslibs/timezones.pyx", line 356, in pandas._libs.tslibs.timezones.get_dst_info
+AttributeError: 'NoneType' object has no attribute 'total_seconds'
+[to_datetime(...).dt.tz_convert('dateutil/Asia/Kolkata')] OK -> 2024-01-01 00:00:00
+[zoneinfo string 'US/Pacific' (no dateutil)] OK -> 2020-01-01 00:00:00-08:00
+RESULT: FAILED Timestamp.tz_localize('dateutil/US/Pacific'), date_range(tz=dateutil.tz.gettz('Europe/London'))
+# check exit: 0

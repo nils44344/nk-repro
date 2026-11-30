@@ -1,0 +1,53 @@
+# case: boto-ubuntu-latest-3.13 / a5-req-dependabot-pins
+# utc: 2026-11-30T05:01:27Z
+# runner: Linux X64 ImageOS=ubuntu26 ImageVersion=20261122.9.1
+Python 3.13.18
+/home/runner/work/nk-repro/nk-repro/venv-a5-req-dependabot-pins/bin/python Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
+pip 26.2.2 from /home/runner/work/nk-repro/nk-repro/venv-a5-req-dependabot-pins/lib/python3.13/site-packages/pip (python 3.13)
+uv 0.13.10 (x86_64-unknown-linux-gnu)
+$ pip install -r dateutil-3-4/req-boto-dependabot.txt
+Collecting boto3==1.44.14 (from -r dateutil-3-4/req-boto-dependabot.txt (line 1))
+  Using cached boto3-1.44.14-py3-none-any.whl.metadata (6.6 kB)
+Collecting python-dateutil==4.0.0 (from -r dateutil-3-4/req-boto-dependabot.txt (line 2))
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting botocore<1.45.0,>=1.44.14 (from boto3==1.44.14->-r dateutil-3-4/req-boto-dependabot.txt (line 1))
+  Using cached botocore-1.44.14-py3-none-any.whl.metadata (5.6 kB)
+Collecting jmespath<2.0.0,>=0.7.1 (from boto3==1.44.14->-r dateutil-3-4/req-boto-dependabot.txt (line 1))
+  Using cached jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting s3transfer<0.20.0,>=0.19.0 (from boto3==1.44.14->-r dateutil-3-4/req-boto-dependabot.txt (line 1))
+  Using cached s3transfer-0.19.3-py3-none-any.whl.metadata (1.7 kB)
+Collecting tzdata (from python-dateutil==4.0.0->-r dateutil-3-4/req-boto-dependabot.txt (line 2))
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+INFO: pip is looking at multiple versions of botocore to determine which version is compatible with other requirements. This could take a while.
+ERROR: Cannot install boto3 and python-dateutil==4.0.0 because these package versions have conflicting dependencies.
+
+The conflict is caused by:
+    The user requested python-dateutil==4.0.0
+    botocore 1.44.14 depends on python-dateutil<3.0.0 and >=2.1
+
+Additionally, some packages in these conflicts have no matching distributions available for your environment:
+    python-dateutil
+
+To fix this you could try to:
+1. loosen the range of package versions you've specified
+2. remove package versions to allow pip to attempt to solve the dependency conflict
+
+ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
+# exit code: 1
+$ pip list
+Package Version
+------- -------
+pip     26.2.2
+$ pip check
+No broken requirements found.
+# pip check exit: 0
+$ python dateutil-3-4/check_boto.py
+boto3: not installed
+botocore: not installed
+python-dateutil: not installed
+six: not installed
+Traceback (most recent call last):
+  File "/home/runner/work/nk-repro/nk-repro/dateutil-3-4/check_boto.py", line 6, in <module>
+    import boto3, botocore.utils, dateutil.tz
+ModuleNotFoundError: No module named 'boto3'
+# check exit: 1
