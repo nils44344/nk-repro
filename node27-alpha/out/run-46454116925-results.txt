@@ -1,0 +1,48 @@
+pre-commit	2026-11-30T15:46:22.8104017Z RESULT pre-commit nodeenv=1.10.0 language_version=unset exit=3
+pre-commit	2026-11-30T15:46:26.9469357Z RESULT pre-commit nodeenv=1.10.0 language_version=lts exit=3
+pre-commit	2026-11-30T15:46:31.1270065Z RESULT pre-commit nodeenv=1.10.0 language_version=26.13.1 exit=3
+pre-commit	2026-11-30T15:46:35.3719176Z RESULT pre-commit nodeenv=1.12.0 language_version=unset exit=3
+nodeenv (1.10.0)	2026-11-30T15:46:22.0962665Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.10.0)	2026-11-30T15:46:22.0963161Z RESULT nodeenv=1.10.0 node=DEFAULT exit=1 installed=none
+nodeenv (1.10.0)	2026-11-30T15:46:22.2446182Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.10.0)	2026-11-30T15:46:22.2446677Z RESULT nodeenv=1.10.0 node=latest exit=1 installed=none
+nodeenv (1.10.0)	2026-11-30T15:46:25.6211097Z RESULT nodeenv=1.10.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.10.0)	2026-11-30T15:46:28.8399092Z RESULT nodeenv=1.10.0 node=26.13.1 exit=0 installed=v26.13.1
+nodeenv (1.11.0)	2026-11-30T15:46:21.9030589Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.11.0)	2026-11-30T15:46:21.9031115Z RESULT nodeenv=1.11.0 node=DEFAULT exit=1 installed=none
+nodeenv (1.11.0)	2026-11-30T15:46:22.0906985Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.11.0)	2026-11-30T15:46:22.0915497Z RESULT nodeenv=1.11.0 node=latest exit=1 installed=none
+nodeenv (1.11.0)	2026-11-30T15:46:25.3078300Z RESULT nodeenv=1.11.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.11.0)	2026-11-30T15:46:28.6947606Z RESULT nodeenv=1.11.0 node=26.13.1 exit=0 installed=v26.13.1
+setup-node (current)	2026-11-30T15:46:15.6675069Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (current) | ##[group]Run echo "RESULT setup-node node-version=current node=$(node -v) npm=$(npm -v)"
+setup-node (current)	2026-11-30T15:46:19.0563419Z RESULT setup-node node-version=current node=v27.0.0-alpha.0.2.0 npm=12.2.3
+nvm-and-n	2026-11-30T15:46:21.5580338Z Now using node v26.13.1 (npm v11.20.0)
+nvm-and-n	2026-11-30T15:46:21.5622469Z RESULT nvm install node -> v24.22.3
+nvm-and-n	2026-11-30T15:46:21.8486659Z Now using node v26.13.1 (npm v11.20.0)
+nvm-and-n	2026-11-30T15:46:21.8534322Z RESULT nvm install --lts -> v24.22.3
+nvm-and-n	2026-11-30T15:46:24.1052573Z RESULT n install latest -> v26.13.1
+pyright	2026-11-30T15:46:23.6071185Z RuntimeError: nodeenv failed; for more reliable node.js binaries try `pip install pyright[nodejs]`
+pyright	2026-11-30T15:46:23.6071892Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=none exit=1
+pyright	2026-11-30T15:46:31.1182351Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=lts extra=none exit=0
+pyright	2026-11-30T15:46:38.5637089Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=26.13.1 extra=none exit=0
+pyright	2026-11-30T15:46:44.8759370Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=nodejs exit=0
+pyright	2026-11-30T15:46:53.3762893Z RESULT pyright nodeenv=1.12.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=none exit=0
+setup-node (latest)	2026-11-30T15:46:16.9895280Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (latest) | ##[group]Run echo "RESULT setup-node node-version=latest node=$(node -v) npm=$(npm -v)"
+setup-node (latest)	2026-11-30T15:46:20.7687925Z RESULT setup-node node-version=latest node=v27.0.0-alpha.0.2.0 npm=12.2.3
+setup-node (node)	2026-11-30T15:46:17.3476606Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (node) | ##[group]Run echo "RESULT setup-node node-version=node node=$(node -v) npm=$(npm -v)"
+setup-node (node)	2026-11-30T15:46:21.0465739Z RESULT setup-node node-version=node node=v27.0.0-alpha.0.2.0 npm=12.2.3
+nodeenv (1.12.0)	2026-11-30T15:46:25.7124003Z RESULT nodeenv=1.12.0 node=DEFAULT exit=0 installed=v26.13.1
+nodeenv (1.12.0)	2026-11-30T15:46:29.7948593Z RESULT nodeenv=1.12.0 node=latest exit=0 installed=v26.13.1
+nodeenv (1.12.0)	2026-11-30T15:46:33.8565494Z RESULT nodeenv=1.12.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.12.0)	2026-11-30T15:46:37.9581748Z RESULT nodeenv=1.12.0 node=26.13.1 exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:46:25.4878244Z RESULT nodeenv=1.11.1 node=DEFAULT exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:46:29.5835996Z RESULT nodeenv=1.11.1 node=latest exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:46:33.5870878Z RESULT nodeenv=1.11.1 node=lts exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:46:37.4781134Z RESULT nodeenv=1.11.1 node=26.13.1 exit=0 installed=v26.13.1
+setup-node (26) | ##[group]Run echo "RESULT setup-node node-version=26 node=$(node -v) npm=$(npm -v)"
+setup-node (26)	2026-11-30T15:46:16.5824051Z RESULT setup-node node-version=26 node=v26.13.1 npm=11.20.0
+setup-node (lts/*)	2026-11-30T15:46:18.9261828Z ##[group]Run echo "RESULT setup-node node-version=lts/* node=$(node -v) npm=$(npm -v)"
+setup-node (lts/*)	2026-11-30T15:46:19.0308808Z RESULT setup-node node-version=lts/* node=v26.13.1 npm=11.20.0

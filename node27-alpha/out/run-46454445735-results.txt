@@ -1,0 +1,52 @@
+pre-commit	2026-11-30T15:48:07.7045755Z     ValueError: invalid literal for int() with base 10: '0-alpha'
+pre-commit	2026-11-30T15:48:07.7057656Z     ValueError: invalid literal for int() with base 10: '0-alpha'
+pre-commit	2026-11-30T15:48:07.7061673Z     ValueError: invalid literal for int() with base 10: '0-alpha'
+pre-commit	2026-11-30T15:48:07.7062209Z RESULT pre-commit nodeenv=1.10.0 language_version=unset exit=3
+pre-commit	2026-11-30T15:48:15.2100298Z RESULT pre-commit nodeenv=1.10.0 language_version=lts exit=0
+pre-commit	2026-11-30T15:48:22.4136092Z RESULT pre-commit nodeenv=1.10.0 language_version=26.13.1 exit=0
+pre-commit	2026-11-30T15:48:30.0866260Z RESULT pre-commit nodeenv=1.12.0 language_version=unset exit=0
+pyright	2026-11-30T15:48:09.9873761Z ValueError: invalid literal for int() with base 10: '0-alpha'
+pyright	2026-11-30T15:48:09.9888594Z RuntimeError: nodeenv failed; for more reliable node.js binaries try `pip install pyright[nodejs]`
+pyright	2026-11-30T15:48:09.9889120Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=none exit=1
+pyright	2026-11-30T15:48:16.0757482Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=lts extra=none exit=0
+pyright	2026-11-30T15:48:22.1381123Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=26.13.1 extra=none exit=0
+pyright	2026-11-30T15:48:26.7263544Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=nodejs exit=0
+pyright	2026-11-30T15:48:32.3002154Z RESULT pyright nodeenv=1.12.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=none exit=0
+nodeenv (1.11.1)	2026-11-30T15:48:15.0254751Z RESULT nodeenv=1.11.1 node=DEFAULT exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:48:17.6623194Z RESULT nodeenv=1.11.1 node=latest exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:48:20.3635767Z RESULT nodeenv=1.11.1 node=lts exit=0 installed=v26.13.1
+nodeenv (1.11.1)	2026-11-30T15:48:24.8649278Z RESULT nodeenv=1.11.1 node=26.13.1 exit=0 installed=v26.13.1
+nvm-and-n	2026-11-30T15:48:08.8047970Z Now using node v26.13.1 (npm v11.20.0)
+nvm-and-n	2026-11-30T15:48:08.8104650Z RESULT nvm install node -> v26.13.1
+nvm-and-n	2026-11-30T15:48:09.1584471Z Now using node v26.13.1 (npm v11.20.0)
+nvm-and-n	2026-11-30T15:48:09.1725443Z RESULT nvm install --lts -> v26.13.1
+nvm-and-n	2026-11-30T15:48:11.6602631Z RESULT n install latest -> v26.13.1
+setup-node (current)	2026-11-30T15:47:59.0350965Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (current) | ##[group]Run echo "RESULT setup-node node-version=current node=$(node -v) npm=$(npm -v)"
+setup-node (current)	2026-11-30T15:48:02.6727401Z RESULT setup-node node-version=current node=v27.0.0-alpha.0.2.0 npm=12.2.3
+nodeenv (1.11.0)	2026-11-30T15:48:04.1463221Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.11.0)	2026-11-30T15:48:04.1463859Z RESULT nodeenv=1.11.0 node=DEFAULT exit=1 installed=none
+nodeenv (1.11.0)	2026-11-30T15:48:04.2816132Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.11.0)	2026-11-30T15:48:04.2822933Z RESULT nodeenv=1.11.0 node=latest exit=1 installed=none
+nodeenv (1.11.0)	2026-11-30T15:48:07.6239917Z RESULT nodeenv=1.11.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.11.0)	2026-11-30T15:48:10.9236676Z RESULT nodeenv=1.11.0 node=26.13.1 exit=0 installed=v26.13.1
+setup-node (node)	2026-11-30T15:48:00.9618224Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (node) | ##[group]Run echo "RESULT setup-node node-version=node node=$(node -v) npm=$(npm -v)"
+setup-node (node)	2026-11-30T15:48:04.3324394Z RESULT setup-node node-version=node node=v27.0.0-alpha.0.2.0 npm=12.2.3
+nodeenv (1.12.0)	2026-11-30T15:48:07.4770215Z RESULT nodeenv=1.12.0 node=DEFAULT exit=0 installed=v26.13.1
+nodeenv (1.12.0)	2026-11-30T15:48:10.8921220Z RESULT nodeenv=1.12.0 node=latest exit=0 installed=v26.13.1
+nodeenv (1.12.0)	2026-11-30T15:48:14.2412900Z RESULT nodeenv=1.12.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.12.0)	2026-11-30T15:48:17.3878508Z RESULT nodeenv=1.12.0 node=26.13.1 exit=0 installed=v26.13.1
+setup-node (26) | ##[group]Run echo "RESULT setup-node node-version=26 node=$(node -v) npm=$(npm -v)"
+setup-node (26)	2026-11-30T15:47:59.7765174Z RESULT setup-node node-version=26 node=v26.13.1 npm=11.20.0
+nodeenv (1.10.0)	2026-11-30T15:48:12.9724677Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.10.0)	2026-11-30T15:48:12.9725041Z RESULT nodeenv=1.10.0 node=DEFAULT exit=1 installed=none
+nodeenv (1.10.0)	2026-11-30T15:48:13.1136866Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.10.0)	2026-11-30T15:48:13.1137205Z RESULT nodeenv=1.10.0 node=latest exit=1 installed=none
+nodeenv (1.10.0)	2026-11-30T15:48:15.4873334Z RESULT nodeenv=1.10.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.10.0)	2026-11-30T15:48:17.7914418Z RESULT nodeenv=1.10.0 node=26.13.1 exit=0 installed=v26.13.1
+setup-node (latest)	2026-11-30T15:48:06.2102948Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (latest) | ##[group]Run echo "RESULT setup-node node-version=latest node=$(node -v) npm=$(npm -v)"
+setup-node (latest)	2026-11-30T15:48:08.8913745Z RESULT setup-node node-version=latest node=v27.0.0-alpha.0.2.0 npm=12.2.3
+setup-node (lts/*)	2026-11-30T15:48:01.3601992Z ##[group]Run echo "RESULT setup-node node-version=lts/* node=$(node -v) npm=$(npm -v)"
+setup-node (lts/*)	2026-11-30T15:48:01.4397385Z RESULT setup-node node-version=lts/* node=v26.13.1 npm=11.20.0

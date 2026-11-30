@@ -1,0 +1,1683 @@
+pre-commit	Set up job	﻿2026-11-30T15:46:15.3617162Z Current runner version: '2.338.2'
+pre-commit	Set up job	2026-11-30T15:46:15.3642914Z ##[group]Runner Image Provisioner
+pre-commit	Set up job	2026-11-30T15:46:15.3643802Z Hosted Compute Agent
+pre-commit	Set up job	2026-11-30T15:46:15.3644539Z Version: 20261111.635
+pre-commit	Set up job	2026-11-30T15:46:15.3645180Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+pre-commit	Set up job	2026-11-30T15:46:15.3645894Z Build Date: 2026-11-11T01:49:01Z
+pre-commit	Set up job	2026-11-30T15:46:15.3646656Z Worker ID: {3927c0ff-4517-47fe-a333-f0dd0dc875ba}
+pre-commit	Set up job	2026-11-30T15:46:15.3647362Z Region: westus3
+pre-commit	Set up job	2026-11-30T15:46:15.3647941Z Cloud: Azure
+pre-commit	Set up job	2026-11-30T15:46:15.3648549Z ##[endgroup]
+pre-commit	Set up job	2026-11-30T15:46:15.3650157Z ##[group]Operating System
+pre-commit	Set up job	2026-11-30T15:46:15.3650910Z Ubuntu
+pre-commit	Set up job	2026-11-30T15:46:15.3651436Z 26.04.1
+pre-commit	Set up job	2026-11-30T15:46:15.3652054Z LTS
+pre-commit	Set up job	2026-11-30T15:46:15.3652587Z ##[endgroup]
+pre-commit	Set up job	2026-11-30T15:46:15.3653154Z ##[group]Runner Image
+pre-commit	Set up job	2026-11-30T15:46:15.3653796Z Image: ubuntu-26.04
+pre-commit	Set up job	2026-11-30T15:46:15.3654356Z Version: 20261122.9.1
+pre-commit	Set up job	2026-11-30T15:46:15.3655374Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+pre-commit	Set up job	2026-11-30T15:46:15.3657273Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+pre-commit	Set up job	2026-11-30T15:46:15.3658277Z ##[endgroup]
+pre-commit	Set up job	2026-11-30T15:46:15.3659499Z ##[group]GITHUB_TOKEN Permissions
+pre-commit	Set up job	2026-11-30T15:46:15.3661639Z Contents: read
+pre-commit	Set up job	2026-11-30T15:46:15.3662268Z Metadata: read
+pre-commit	Set up job	2026-11-30T15:46:15.3662812Z Packages: read
+pre-commit	Set up job	2026-11-30T15:46:15.3663460Z ##[endgroup]
+pre-commit	Set up job	2026-11-30T15:46:15.3665509Z Secret source: Actions
+pre-commit	Set up job	2026-11-30T15:46:15.3667167Z Cache mode: write
+pre-commit	Set up job	2026-11-30T15:46:15.3667861Z Prepare workflow directory
+pre-commit	Set up job	2026-11-30T15:46:15.4015766Z Prepare all required actions
+pre-commit	Set up job	2026-11-30T15:46:15.4064331Z Getting action download info
+pre-commit	Set up job	2026-11-30T15:46:15.7103467Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+pre-commit	Set up job	2026-11-30T15:46:15.8025646Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+pre-commit	Set up job	2026-11-30T15:46:15.9665059Z Complete job name: pre-commit
+pre-commit	Run actions/checkout@v5	﻿2026-11-30T15:46:16.0556921Z ##[group]Run actions/checkout@v5
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0557854Z with:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0558305Z   repository: nils44344/nk-repro
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0562259Z   token: ***
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0562707Z   ssh-strict: true
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0563146Z   ssh-user: git
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0563597Z   persist-credentials: true
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0564084Z   clean: true
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0564530Z   sparse-checkout-cone-mode: true
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0565059Z   fetch-depth: 1
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0565501Z   fetch-tags: false
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0565949Z   show-progress: true
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0566415Z   lfs: false
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0566832Z   submodules: false
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0567279Z   set-safe-directory: true
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0567784Z   allow-unsafe-pr-checkout: false
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.0568677Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3485267Z Syncing repository: nils44344/nk-repro
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3488219Z ##[group]Getting Git version info
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3489503Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3491762Z [command]/usr/bin/git version
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3492725Z git version 2.56.1
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3515025Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3540299Z Temporarily overriding HOME='/home/runner/work/_temp/edf444da-6279-40a5-9ec1-fe3e790f0a00' before making global git config changes
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3560578Z Adding repository directory to the temporary git global config as a safe directory
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3562882Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3618064Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3621902Z ##[group]Initializing the repository
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3627236Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3750850Z hint: Using 'master' as the name for the initial branch. This default branch name
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3753229Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3755716Z hint: to use in all of your new repositories, which will suppress this warning,
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3757272Z hint: call:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3758222Z hint:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3759314Z hint: 	git config --global init.defaultBranch <name>
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3760762Z hint:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3762637Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3764623Z hint: 'development'. The just-created branch can be renamed via this command:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3766321Z hint:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3767372Z hint: 	git branch -m <name>
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3768444Z hint:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3770099Z hint: Disable this message with "git config set advice.defaultBranchName false"
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3772483Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3777592Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3846654Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3848311Z ##[group]Disabling automatic garbage collection
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3850020Z [command]/usr/bin/git config --local gc.auto 0
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3892037Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3893568Z ##[group]Setting up auth
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3909749Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.3958227Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.4605276Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.4659207Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.4971467Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.5008579Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.5291396Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.5335230Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.5345355Z ##[group]Fetching the repository
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:16.5347245Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7:refs/remotes/origin/main
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3039092Z From https://github.com/nils44344/nk-repro
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3041500Z  * [new ref]         ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7 -> origin/main
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3046376Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3048153Z ##[group]Determining the checkout info
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3050437Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3052326Z [command]/usr/bin/git sparse-checkout disable
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3106514Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3137450Z ##[group]Checking out the ref
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3143066Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3803809Z Switched to a new branch 'main'
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3808332Z branch 'main' set up to track 'origin/main'.
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3819029Z ##[endgroup]
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3869698Z [command]/usr/bin/git log -1 --format=%H
+pre-commit	Run actions/checkout@v5	2026-11-30T15:46:17.3895405Z ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7
+pre-commit	Run actions/setup-python@v6	﻿2026-11-30T15:46:17.4305943Z ##[group]Run actions/setup-python@v6
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4307310Z with:
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4308232Z   python-version: 3.13
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4309307Z   check-latest: false
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4320004Z   token: ***
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4321055Z   update-environment: true
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4322213Z   allow-prereleases: false
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4323336Z   freethreaded: false
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.4324600Z ##[endgroup]
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.5772841Z ##[group]Installed versions
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.5885103Z Successfully set up CPython (3.13.18)
+pre-commit	Run actions/setup-python@v6	2026-11-30T15:46:17.5888316Z ##[endgroup]
+pre-commit	remove system node so pre-commit builds a nodeenv	﻿2026-11-30T15:46:17.6193192Z ##[group]Run echo "system node before: $(command -v node) $(node -v)"
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6195509Z ^[[36;1mecho "system node before: $(command -v node) $(node -v)"^[[0m
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6197584Z ^[[36;1msudo rm -f "$(command -v node)" "$(command -v npm)" "$(command -v npx)"^[[0m
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6199607Z ^[[36;1mhash -r; command -v node || echo "no node on PATH"^[[0m
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6201507Z ^[[36;1mecho "RMNODE=1" >> "$GITHUB_ENV"^[[0m
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6269749Z shell: /usr/bin/bash -e {0}
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6271882Z env:
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6273796Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6276932Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6280605Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6283703Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6286554Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6289268Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6291974Z ##[endgroup]
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.6964863Z system node before: /usr/local/bin/node v24.22.3
+pre-commit	remove system node so pre-commit builds a nodeenv	2026-11-30T15:46:17.7090381Z no node on PATH
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	﻿2026-11-30T15:46:17.7175808Z ##[group]Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7178117Z ^[[36;1msudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r^[[0m
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7180304Z ^[[36;1mbash node27-alpha/precommit.sh 1.10.0 ''^[[0m
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7217132Z shell: /usr/bin/bash -e {0}
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7218220Z env:
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7219337Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7221452Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7223344Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7225014Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7226701Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7228414Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7230033Z   RMNODE: 1
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:17.7230912Z ##[endgroup]
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.2884126Z 
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.2884901Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.2885490Z [notice] To update, run: pip install --upgrade pip
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3536479Z repos:
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3536986Z - repo: local
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3537442Z   hooks:
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3537841Z   - id: node-version
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3538291Z     name: node-version
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3538730Z     language: node
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3539211Z     entry: node --version
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3539737Z     pass_filenames: false
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.3540568Z     always_run: true
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.6467473Z === pre-commit pre-commit 4.7.0 nodeenv 1.10.0 system node: none
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.6468659Z $ pre-commit run --all-files
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8057924Z [INFO] Initializing environment for local.
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8058552Z [INFO] Installing environment for local.
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8058925Z [INFO] Once installed this environment will be reused.
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8059302Z [INFO] This may take a few minutes...
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8060266Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8060932Z Check the log at /tmp/pc-1.10.0-default/cache/pre-commit.log
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8097355Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8098520Z     raise AssertionError(
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8099203Z AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r	2026-11-30T15:46:22.8104017Z RESULT pre-commit nodeenv=1.10.0 language_version=unset exit=3
+pre-commit	Run hash -r	﻿2026-11-30T15:46:22.8145628Z ##[group]Run hash -r
+pre-commit	Run hash -r	2026-11-30T15:46:22.8145934Z ^[[36;1mhash -r^[[0m
+pre-commit	Run hash -r	2026-11-30T15:46:22.8146192Z ^[[36;1mbash node27-alpha/precommit.sh 1.10.0 lts^[[0m
+pre-commit	Run hash -r	2026-11-30T15:46:22.8180566Z shell: /usr/bin/bash -e {0}
+pre-commit	Run hash -r	2026-11-30T15:46:22.8180837Z env:
+pre-commit	Run hash -r	2026-11-30T15:46:22.8181140Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run hash -r	2026-11-30T15:46:22.8181615Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pre-commit	Run hash -r	2026-11-30T15:46:22.8182095Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run hash -r	2026-11-30T15:46:22.8182499Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run hash -r	2026-11-30T15:46:22.8182902Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run hash -r	2026-11-30T15:46:22.8183301Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pre-commit	Run hash -r	2026-11-30T15:46:22.8183631Z   RMNODE: 1
+pre-commit	Run hash -r	2026-11-30T15:46:22.8183825Z ##[endgroup]
+pre-commit	Run hash -r	2026-11-30T15:46:26.4996173Z 
+pre-commit	Run hash -r	2026-11-30T15:46:26.4997159Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pre-commit	Run hash -r	2026-11-30T15:46:26.4997964Z [notice] To update, run: pip install --upgrade pip
+pre-commit	Run hash -r	2026-11-30T15:46:26.5691955Z repos:
+pre-commit	Run hash -r	2026-11-30T15:46:26.5692641Z - repo: local
+pre-commit	Run hash -r	2026-11-30T15:46:26.5693232Z   hooks:
+pre-commit	Run hash -r	2026-11-30T15:46:26.5693739Z   - id: node-version
+pre-commit	Run hash -r	2026-11-30T15:46:26.5697584Z     name: node-version
+pre-commit	Run hash -r	2026-11-30T15:46:26.5698088Z     language: node
+pre-commit	Run hash -r	2026-11-30T15:46:26.5698547Z     entry: node --version
+pre-commit	Run hash -r	2026-11-30T15:46:26.5699052Z     pass_filenames: false
+pre-commit	Run hash -r	2026-11-30T15:46:26.5699553Z     always_run: true
+pre-commit	Run hash -r	2026-11-30T15:46:26.5700214Z     language_version: lts
+pre-commit	Run hash -r	2026-11-30T15:46:26.7875638Z === pre-commit pre-commit 4.7.0 nodeenv 1.10.0 system node: none
+pre-commit	Run hash -r	2026-11-30T15:46:26.7876709Z $ pre-commit run --all-files
+pre-commit	Run hash -r	2026-11-30T15:46:26.9431687Z [INFO] Initializing environment for local.
+pre-commit	Run hash -r	2026-11-30T15:46:26.9432272Z [INFO] Installing environment for local.
+pre-commit	Run hash -r	2026-11-30T15:46:26.9432821Z [INFO] Once installed this environment will be reused.
+pre-commit	Run hash -r	2026-11-30T15:46:26.9433388Z [INFO] This may take a few minutes...
+pre-commit	Run hash -r	2026-11-30T15:46:26.9434252Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run hash -r	2026-11-30T15:46:26.9435250Z Check the log at /tmp/pc-1.10.0-lts/cache/pre-commit.log
+pre-commit	Run hash -r	2026-11-30T15:46:26.9466371Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run hash -r	2026-11-30T15:46:26.9467424Z     raise AssertionError(
+pre-commit	Run hash -r	2026-11-30T15:46:26.9468124Z AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run hash -r	2026-11-30T15:46:26.9469357Z RESULT pre-commit nodeenv=1.10.0 language_version=lts exit=3
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	﻿2026-11-30T15:46:26.9511768Z ##[group]Run bash node27-alpha/precommit.sh 1.10.0 26.13.1
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9512229Z ^[[36;1mbash node27-alpha/precommit.sh 1.10.0 26.13.1^[[0m
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9545518Z shell: /usr/bin/bash -e {0}
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9545783Z env:
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9546069Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9546527Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9546970Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9547360Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9547758Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9548173Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9548500Z   RMNODE: 1
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:26.9548698Z ##[endgroup]
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.6635418Z 
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.6636100Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.6636887Z [notice] To update, run: pip install --upgrade pip
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7422199Z repos:
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7422546Z - repo: local
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7422815Z   hooks:
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7423077Z   - id: node-version
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7423371Z     name: node-version
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7423923Z     language: node
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7424251Z     entry: node --version
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7424720Z     pass_filenames: false
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7425192Z     always_run: true
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.7425632Z     language_version: 26.13.1
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:30.9631650Z === pre-commit pre-commit 4.7.0 nodeenv 1.10.0 system node: none
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1224661Z $ pre-commit run --all-files
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1225261Z [INFO] Initializing environment for local.
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1225602Z [INFO] Installing environment for local.
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1225960Z [INFO] Once installed this environment will be reused.
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1226306Z [INFO] This may take a few minutes...
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1226860Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1227528Z Check the log at /tmp/pc-1.10.0-26.13.1/cache/pre-commit.log
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1263462Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1264542Z     raise AssertionError(
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1265232Z AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run bash node27-alpha/precommit.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1270065Z RESULT pre-commit nodeenv=1.10.0 language_version=26.13.1 exit=3
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	﻿2026-11-30T15:46:31.1334400Z ##[group]Run bash node27-alpha/precommit.sh 1.12.0 ''
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1335169Z ^[[36;1mbash node27-alpha/precommit.sh 1.12.0 ''^[[0m
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1383179Z shell: /usr/bin/bash -e {0}
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1383624Z env:
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1384099Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1384937Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1385802Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1386552Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1387294Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1388078Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1388738Z   RMNODE: 1
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:31.1389095Z ##[endgroup]
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9224513Z 
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9225226Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9225787Z [notice] To update, run: pip install --upgrade pip
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9893081Z repos:
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9893587Z - repo: local
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9894025Z   hooks:
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9894449Z   - id: node-version
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9894937Z     name: node-version
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9895405Z     language: node
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9895886Z     entry: node --version
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9896427Z     pass_filenames: false
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:34.9896939Z     always_run: true
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.2128183Z === pre-commit pre-commit 4.7.0 nodeenv 1.12.0 system node: none
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.2129362Z $ pre-commit run --all-files
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3682017Z [INFO] Initializing environment for local.
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3682488Z [INFO] Installing environment for local.
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3682841Z [INFO] Once installed this environment will be reused.
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3683195Z [INFO] This may take a few minutes...
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3683762Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3684405Z Check the log at /tmp/pc-1.12.0-default/cache/pre-commit.log
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3715581Z An unexpected error has occurred: AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3716191Z     raise AssertionError(
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3716608Z AssertionError: `language: node` must have package.json or additional_dependencies
+pre-commit	Run bash node27-alpha/precommit.sh 1.12.0 ''	2026-11-30T15:46:35.3719176Z RESULT pre-commit nodeenv=1.12.0 language_version=unset exit=3
+pre-commit	Post Run actions/setup-python@v6	﻿2026-11-30T15:46:35.3832011Z Post job cleanup.
+pre-commit	Post Run actions/checkout@v5	﻿2026-11-30T15:46:35.5389771Z Post job cleanup.
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6313693Z [command]/usr/bin/git version
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6369375Z git version 2.56.1
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6404264Z Temporarily overriding HOME='/home/runner/work/_temp/2a4f10f5-418f-4446-ae6d-0de8e3fca260' before making global git config changes
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6410415Z Adding repository directory to the temporary git global config as a safe directory
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6412817Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6451845Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6490169Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6832997Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6862904Z http.https://github.com/.extraheader
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6886999Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.6929150Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.7369796Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+pre-commit	Post Run actions/checkout@v5	2026-11-30T15:46:35.7431887Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+pre-commit	Complete job	﻿2026-11-30T15:46:35.7875064Z Cleaning up orphan processes
+nodeenv (1.10.0)	Set up job	﻿2026-11-30T15:46:15.4660299Z Current runner version: '2.338.2'
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4687930Z ##[group]Runner Image Provisioner
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4688926Z Hosted Compute Agent
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4689595Z Version: 20261111.635
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4690309Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4691117Z Build Date: 2026-11-11T01:49:01Z
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4691840Z Worker ID: {4a9bf70c-ef02-4ef6-97fa-f6fbd955b353}
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4692670Z Region: northcentralus
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4693316Z Cloud: Azure
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4693914Z ##[endgroup]
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4695345Z ##[group]Operating System
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4696331Z Ubuntu
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4696981Z 26.04.1
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4697571Z LTS
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4698145Z ##[endgroup]
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4698788Z ##[group]Runner Image
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4699430Z Image: ubuntu-26.04
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4700096Z Version: 20261122.9.1
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4701164Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4702981Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4703982Z ##[endgroup]
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4705293Z ##[group]GITHUB_TOKEN Permissions
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4707520Z Contents: read
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4708274Z Metadata: read
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4708916Z Packages: read
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4709488Z ##[endgroup]
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4711681Z Secret source: Actions
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4713130Z Cache mode: write
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.4714135Z Prepare workflow directory
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.5148859Z Prepare all required actions
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.5218816Z Getting action download info
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.7382695Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.8169534Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+nodeenv (1.10.0)	Set up job	2026-11-30T15:46:15.9887236Z Complete job name: nodeenv (1.10.0)
+nodeenv (1.10.0)	Run actions/checkout@v5	﻿2026-11-30T15:46:16.0795719Z ##[group]Run actions/checkout@v5
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0797432Z with:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0798120Z   repository: nils44344/nk-repro
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0804227Z   token: ***
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0804761Z   ssh-strict: true
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0805225Z   ssh-user: git
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0805696Z   persist-credentials: true
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0806451Z   clean: true
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0806926Z   sparse-checkout-cone-mode: true
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0807463Z   fetch-depth: 1
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0807909Z   fetch-tags: false
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0808370Z   show-progress: true
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0808844Z   lfs: false
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0809268Z   submodules: false
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0809729Z   set-safe-directory: true
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0810300Z   allow-unsafe-pr-checkout: false
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.0811588Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2915292Z Syncing repository: nils44344/nk-repro
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2918412Z ##[group]Getting Git version info
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2919758Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2921584Z [command]/usr/bin/git version
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2922283Z git version 2.56.1
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2929469Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2946669Z Temporarily overriding HOME='/home/runner/work/_temp/14f30491-992c-4d32-9b5f-2e7522aa3af7' before making global git config changes
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2948494Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2951599Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3030852Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3041950Z ##[group]Initializing the repository
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3042894Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3131944Z hint: Using 'master' as the name for the initial branch. This default branch name
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3134407Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3137147Z hint: to use in all of your new repositories, which will suppress this warning,
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3138730Z hint: call:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3139687Z hint:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3141173Z hint: 	git config --global init.defaultBranch <name>
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3142416Z hint:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3143560Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3145304Z hint: 'development'. The just-created branch can be renamed via this command:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3146888Z hint:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3147792Z hint: 	git branch -m <name>
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3148687Z hint:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3149872Z hint: Disable this message with "git config set advice.defaultBranchName false"
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3151656Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3155118Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3207135Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3208602Z ##[group]Disabling automatic garbage collection
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3211672Z [command]/usr/bin/git config --local gc.auto 0
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3252279Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3253675Z ##[group]Setting up auth
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3287728Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3327365Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3803397Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.3835117Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.4142814Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.4181319Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.4492960Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.4536602Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.4545119Z ##[group]Fetching the repository
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.4547556Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7:refs/remotes/origin/main
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8583138Z From https://github.com/nils44344/nk-repro
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8584453Z  * [new ref]         ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7 -> origin/main
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8588242Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8589256Z ##[group]Determining the checkout info
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8591013Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8597287Z [command]/usr/bin/git sparse-checkout disable
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8650749Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8683219Z ##[group]Checking out the ref
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.8687309Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9310576Z Switched to a new branch 'main'
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9311877Z branch 'main' set up to track 'origin/main'.
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9322388Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9375221Z [command]/usr/bin/git log -1 --format=%H
+nodeenv (1.10.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9404516Z ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7
+nodeenv (1.10.0)	Run actions/setup-python@v6	﻿2026-11-30T15:46:16.9734701Z ##[group]Run actions/setup-python@v6
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9735405Z with:
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9736020Z   python-version: 3.13
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9736815Z   check-latest: false
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9741376Z   token: ***
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9741896Z   update-environment: true
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9742470Z   allow-prereleases: false
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9743194Z   freethreaded: false
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:16.9743970Z ##[endgroup]
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.1115422Z ##[group]Installed versions
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.1216323Z Successfully set up CPython (3.13.18)
+nodeenv (1.10.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.1218085Z ##[endgroup]
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	﻿2026-11-30T15:46:17.1431241Z ##[group]Run bash node27-alpha/nodeenv.sh 1.10.0
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1432205Z ^[[36;1mbash node27-alpha/nodeenv.sh 1.10.0^[[0m
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1604524Z shell: /usr/bin/bash -e {0}
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1605267Z env:
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1606168Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1607539Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1609090Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1610560Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1611917Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1613285Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:17.1614544Z ##[endgroup]
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:21.7993342Z 
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:21.7994290Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:21.7995030Z [notice] To update, run: pip install --upgrade pip
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:21.9380679Z === python Python 3.13.18 nodeenv 1.10.0
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:21.9397252Z $ nodeenv --prebuilt /tmp/env-1.10.0-DEFAULT
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0939700Z {'x86': False, 'risc': False, 'lts': False}
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0940487Z Traceback (most recent call last):
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0949013Z   File "/tmp/ne-1.10.0/bin/nodeenv", line 6, in <module>
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0949584Z     sys.exit(main())
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0950025Z              ~~~~^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0950778Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 1148, in main
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0951603Z     create_environment(env_dir, args)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0952171Z     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0953356Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 1002, in create_environment
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0954380Z     install_node(env_dir, src_dir, args)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0955009Z     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0955722Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 763, in install_node
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0956770Z     install_node_wrapped(env_dir, src_dir, args)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0957152Z     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0957713Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 779, in install_node_wrapped
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0958267Z     node_url = get_node_bin_url(args.node)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0958841Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 579, in get_node_bin_url
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0959384Z     return get_root_url(version) + filename
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0959751Z            ~~~~~~~~~~~~^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0960234Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 535, in get_root_url
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0960762Z     if parse_version(version_str) > (0, 5):
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0961108Z        ~~~~~~~~~~~~~^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0961649Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 182, in parse_version
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0962168Z     return tuple(map(int, v))
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0962665Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0963161Z RESULT nodeenv=1.10.0 node=DEFAULT exit=1 installed=none
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.0968684Z $ nodeenv --prebuilt --node=latest /tmp/env-1.10.0-latest
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2432089Z {'x86': False, 'risc': False, 'lts': False}
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2432669Z Traceback (most recent call last):
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2433303Z   File "/tmp/ne-1.10.0/bin/nodeenv", line 6, in <module>
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2433728Z     sys.exit(main())
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2434016Z              ~~~~^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2434508Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 1148, in main
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2435695Z     create_environment(env_dir, args)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2436326Z     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2436890Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 1002, in create_environment
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2437801Z     install_node(env_dir, src_dir, args)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2438259Z     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2438826Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 763, in install_node
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2439355Z     install_node_wrapped(env_dir, src_dir, args)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2439728Z     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2440273Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 779, in install_node_wrapped
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2440810Z     node_url = get_node_bin_url(args.node)
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2441357Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 579, in get_node_bin_url
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2441877Z     return get_root_url(version) + filename
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2442223Z            ~~~~~~~~~~~~^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2442774Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 535, in get_root_url
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2443591Z     if parse_version(version_str) > (0, 5):
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2444161Z        ~~~~~~~~~~~~~^^^^^^^^^^^^^
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2444996Z   File "/tmp/ne-1.10.0/lib/python3.13/site-packages/nodeenv.py", line 182, in parse_version
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2445590Z     return tuple(map(int, v))
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2446182Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2446677Z RESULT nodeenv=1.10.0 node=latest exit=1 installed=none
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:22.2459222Z $ nodeenv --prebuilt --node=lts /tmp/env-1.10.0-lts
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:25.6155381Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:25.6156218Z {'x86': False, 'risc': False, 'lts': True}
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:25.6211097Z RESULT nodeenv=1.10.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:25.6224727Z $ nodeenv --prebuilt --node=26.13.1 /tmp/env-1.10.0-26.13.1
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:28.8341926Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.10.0)	Run bash node27-alpha/nodeenv.sh 1.10.0	2026-11-30T15:46:28.8399092Z RESULT nodeenv=1.10.0 node=26.13.1 exit=0 installed=v26.13.1
+nodeenv (1.10.0)	Post Run actions/setup-python@v6	﻿2026-11-30T15:46:28.8525314Z Post job cleanup.
+nodeenv (1.10.0)	Post Run actions/checkout@v5	﻿2026-11-30T15:46:29.0012573Z Post job cleanup.
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.0946570Z [command]/usr/bin/git version
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.0989852Z git version 2.56.1
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1029450Z Temporarily overriding HOME='/home/runner/work/_temp/1c122012-fd4e-4e25-ab9d-e1177dcc9d60' before making global git config changes
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1030856Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1035210Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1083094Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1127046Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1514370Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1548474Z http.https://github.com/.extraheader
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1563164Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.1654531Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.2009340Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.10.0)	Post Run actions/checkout@v5	2026-11-30T15:46:29.2055091Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.10.0)	Complete job	﻿2026-11-30T15:46:29.2533896Z Cleaning up orphan processes
+nodeenv (1.11.0)	Set up job	﻿2026-11-30T15:46:15.1621357Z Current runner version: '2.338.2'
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1651542Z ##[group]Runner Image Provisioner
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1652999Z Hosted Compute Agent
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1653848Z Version: 20261111.635
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1654679Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1655723Z Build Date: 2026-11-11T01:49:01Z
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1656810Z Worker ID: {cc087c23-4e0b-4337-a90d-f50dedffb858}
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1657761Z Region: eastus2
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1658429Z Cloud: Azure
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1659199Z ##[endgroup]
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1660965Z ##[group]Operating System
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1661915Z Ubuntu
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1662632Z 26.04.1
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1663240Z LTS
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1663964Z ##[endgroup]
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1664646Z ##[group]Runner Image
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1665661Z Image: ubuntu-26.04
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1666384Z Version: 20261122.9.1
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1667746Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1670175Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1671507Z ##[endgroup]
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1673049Z ##[group]GITHUB_TOKEN Permissions
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1675560Z Contents: read
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1676311Z Metadata: read
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1677056Z Packages: read
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1677855Z ##[endgroup]
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1680067Z Secret source: Actions
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1682079Z Cache mode: write
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.1683382Z Prepare workflow directory
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.2051775Z Prepare all required actions
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.2109715Z Getting action download info
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:15.4069088Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:16.0079327Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+nodeenv (1.11.0)	Set up job	2026-11-30T15:46:16.1690120Z Complete job name: nodeenv (1.11.0)
+nodeenv (1.11.0)	Run actions/checkout@v5	﻿2026-11-30T15:46:16.2434528Z ##[group]Run actions/checkout@v5
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2435921Z with:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2436631Z   repository: nils44344/nk-repro
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2442530Z   token: ***
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2443248Z   ssh-strict: true
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2443911Z   ssh-user: git
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2444590Z   persist-credentials: true
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2445564Z   clean: true
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2446249Z   sparse-checkout-cone-mode: true
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2447028Z   fetch-depth: 1
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2447687Z   fetch-tags: false
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2448335Z   show-progress: true
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2449002Z   lfs: false
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2449649Z   submodules: false
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2450325Z   set-safe-directory: true
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2451113Z   allow-unsafe-pr-checkout: false
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.2452171Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5158255Z Syncing repository: nils44344/nk-repro
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5161073Z ##[group]Getting Git version info
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5162142Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5163763Z [command]/usr/bin/git version
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5167068Z git version 2.56.1
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5179139Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5192603Z Temporarily overriding HOME='/home/runner/work/_temp/4df82c3d-7c36-4741-811c-bd14f3265cd4' before making global git config changes
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5195202Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5197458Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5254652Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5258325Z ##[group]Initializing the repository
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5261949Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5345058Z hint: Using 'master' as the name for the initial branch. This default branch name
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5347992Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5351005Z hint: to use in all of your new repositories, which will suppress this warning,
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5352967Z hint: call:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5354102Z hint:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5355643Z hint: 	git config --global init.defaultBranch <name>
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5357292Z hint:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5358838Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5361312Z hint: 'development'. The just-created branch can be renamed via this command:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5363450Z hint:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5364640Z hint: 	git branch -m <name>
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5366403Z hint:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5368206Z hint: Disable this message with "git config set advice.defaultBranchName false"
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5371066Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5376044Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5422319Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5425602Z ##[group]Disabling automatic garbage collection
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5428030Z [command]/usr/bin/git config --local gc.auto 0
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5468984Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5470673Z ##[group]Setting up auth
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5472746Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5499091Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5879491Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.5928883Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6168133Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6203485Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6441402Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6477163Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6478610Z ##[group]Fetching the repository
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6486049Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7:refs/remotes/origin/main
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9647575Z From https://github.com/nils44344/nk-repro
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9649280Z  * [new ref]         ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7 -> origin/main
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9653132Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9654621Z ##[group]Determining the checkout info
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9656480Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9658901Z [command]/usr/bin/git sparse-checkout disable
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9704362Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9731780Z ##[group]Checking out the ref
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9734574Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0230675Z Switched to a new branch 'main'
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0235778Z branch 'main' set up to track 'origin/main'.
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0244309Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0291461Z [command]/usr/bin/git log -1 --format=%H
+nodeenv (1.11.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0315248Z ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7
+nodeenv (1.11.0)	Run actions/setup-python@v6	﻿2026-11-30T15:46:17.0714364Z ##[group]Run actions/setup-python@v6
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0715570Z with:
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0716275Z   python-version: 3.13
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0717084Z   check-latest: false
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0724251Z   token: ***
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0725154Z   update-environment: true
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0726029Z   allow-prereleases: false
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0726877Z   freethreaded: false
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.0727839Z ##[endgroup]
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.1844386Z ##[group]Installed versions
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.1928750Z Successfully set up CPython (3.13.18)
+nodeenv (1.11.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.1930866Z ##[endgroup]
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	﻿2026-11-30T15:46:17.2160301Z ##[group]Run bash node27-alpha/nodeenv.sh 1.11.0
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2161925Z ^[[36;1mbash node27-alpha/nodeenv.sh 1.11.0^[[0m
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2302671Z shell: /usr/bin/bash -e {0}
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2303986Z env:
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2305448Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2307617Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2309775Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2311746Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2313752Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2315983Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:17.2317839Z ##[endgroup]
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.6583768Z 
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.6584462Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.6585008Z [notice] To update, run: pip install --upgrade pip
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.7655481Z === python Python 3.13.18 nodeenv 1.11.0
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.7668333Z $ nodeenv --prebuilt /tmp/env-1.11.0-DEFAULT
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9019863Z Traceback (most recent call last):
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9026550Z   File "/tmp/ne-1.11.0/bin/nodeenv", line 6, in <module>
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9026909Z     sys.exit(main())
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9027109Z              ~~~~^^
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9027591Z   File "/tmp/ne-1.11.0/lib/python3.13/site-packages/nodeenv.py", line 1627, in main
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9027958Z     create_environment(env_dir, args)
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9028186Z     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9028570Z   File "/tmp/ne-1.11.0/lib/python3.13/site-packages/nodeenv.py", line 1405, in create_environment
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9029006Z     get_installed_node_version(env_dir) == parse_version(args.node):
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9029344Z                                            ~~~~~~~~~~~~~^^^^^^^^^^^
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9029792Z   File "/tmp/ne-1.11.0/lib/python3.13/site-packages/nodeenv.py", line 206, in parse_version
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9030193Z     return tuple(map(int, v))
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9030589Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9031115Z RESULT nodeenv=1.11.0 node=DEFAULT exit=1 installed=none
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:21.9043714Z $ nodeenv --prebuilt --node=latest /tmp/env-1.11.0-latest
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0901856Z Traceback (most recent call last):
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0902554Z   File "/tmp/ne-1.11.0/bin/nodeenv", line 6, in <module>
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0902887Z     sys.exit(main())
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0903103Z              ~~~~^^
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0903448Z   File "/tmp/ne-1.11.0/lib/python3.13/site-packages/nodeenv.py", line 1627, in main
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0903803Z     create_environment(env_dir, args)
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0904063Z     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0904418Z   File "/tmp/ne-1.11.0/lib/python3.13/site-packages/nodeenv.py", line 1405, in create_environment
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0905056Z     get_installed_node_version(env_dir) == parse_version(args.node):
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0905546Z                                            ~~~~~~~~~~~~~^^^^^^^^^^^
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0906080Z   File "/tmp/ne-1.11.0/lib/python3.13/site-packages/nodeenv.py", line 206, in parse_version
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0906618Z     return tuple(map(int, v))
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0906985Z ValueError: invalid literal for int() with base 10: '0-alpha'
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0915497Z RESULT nodeenv=1.11.0 node=latest exit=1 installed=none
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:22.0945717Z $ nodeenv --prebuilt --node=lts /tmp/env-1.11.0-lts
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:25.3030916Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:25.3078300Z RESULT nodeenv=1.11.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:25.3088603Z $ nodeenv --prebuilt --node=26.13.1 /tmp/env-1.11.0-26.13.1
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:28.6900199Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.11.0)	Run bash node27-alpha/nodeenv.sh 1.11.0	2026-11-30T15:46:28.6947606Z RESULT nodeenv=1.11.0 node=26.13.1 exit=0 installed=v26.13.1
+nodeenv (1.11.0)	Post Run actions/setup-python@v6	﻿2026-11-30T15:46:28.7039181Z Post job cleanup.
+nodeenv (1.11.0)	Post Run actions/checkout@v5	﻿2026-11-30T15:46:28.8186466Z Post job cleanup.
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.8910501Z [command]/usr/bin/git version
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.8947875Z git version 2.56.1
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.8981720Z Temporarily overriding HOME='/home/runner/work/_temp/43be4238-3536-47b9-a986-07e8a4e31a9d' before making global git config changes
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.8982561Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.8988155Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9025237Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9061980Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9349862Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9375043Z http.https://github.com/.extraheader
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9383833Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9417547Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9689283Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.11.0)	Post Run actions/checkout@v5	2026-11-30T15:46:28.9724934Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.11.0)	Complete job	﻿2026-11-30T15:46:29.0130689Z Cleaning up orphan processes
+setup-node (current)	Set up job	﻿2026-11-30T15:46:14.4027593Z Current runner version: '2.338.2'
+setup-node (current)	Set up job	2026-11-30T15:46:14.4044419Z ##[group]Runner Image Provisioner
+setup-node (current)	Set up job	2026-11-30T15:46:14.4045024Z Hosted Compute Agent
+setup-node (current)	Set up job	2026-11-30T15:46:14.4045381Z Version: 20261111.635
+setup-node (current)	Set up job	2026-11-30T15:46:14.4045753Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node (current)	Set up job	2026-11-30T15:46:14.4046248Z Build Date: 2026-11-11T01:49:01Z
+setup-node (current)	Set up job	2026-11-30T15:46:14.4046654Z Worker ID: {4b81f25d-50b1-4f23-b281-168dc74cebef}
+setup-node (current)	Set up job	2026-11-30T15:46:14.4047052Z Region: eastus2
+setup-node (current)	Set up job	2026-11-30T15:46:14.4047454Z Cloud: Azure
+setup-node (current)	Set up job	2026-11-30T15:46:14.4047811Z ##[endgroup]
+setup-node (current)	Set up job	2026-11-30T15:46:14.4048908Z ##[group]Operating System
+setup-node (current)	Set up job	2026-11-30T15:46:14.4049271Z Ubuntu
+setup-node (current)	Set up job	2026-11-30T15:46:14.4049578Z 26.04.1
+setup-node (current)	Set up job	2026-11-30T15:46:14.4049928Z LTS
+setup-node (current)	Set up job	2026-11-30T15:46:14.4050275Z ##[endgroup]
+setup-node (current)	Set up job	2026-11-30T15:46:14.4050626Z ##[group]Runner Image
+setup-node (current)	Set up job	2026-11-30T15:46:14.4050986Z Image: ubuntu-26.04
+setup-node (current)	Set up job	2026-11-30T15:46:14.4051333Z Version: 20261122.9.1
+setup-node (current)	Set up job	2026-11-30T15:46:14.4052087Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node (current)	Set up job	2026-11-30T15:46:14.4053062Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node (current)	Set up job	2026-11-30T15:46:14.4053611Z ##[endgroup]
+setup-node (current)	Set up job	2026-11-30T15:46:14.4054331Z ##[group]GITHUB_TOKEN Permissions
+setup-node (current)	Set up job	2026-11-30T15:46:14.4055658Z Contents: read
+setup-node (current)	Set up job	2026-11-30T15:46:14.4055998Z Metadata: read
+setup-node (current)	Set up job	2026-11-30T15:46:14.4056382Z Packages: read
+setup-node (current)	Set up job	2026-11-30T15:46:14.4056722Z ##[endgroup]
+setup-node (current)	Set up job	2026-11-30T15:46:14.4058220Z Secret source: Actions
+setup-node (current)	Set up job	2026-11-30T15:46:14.4058793Z Cache mode: write
+setup-node (current)	Set up job	2026-11-30T15:46:14.4059375Z Prepare workflow directory
+setup-node (current)	Set up job	2026-11-30T15:46:14.4265194Z Prepare all required actions
+setup-node (current)	Set up job	2026-11-30T15:46:14.4295005Z Getting action download info
+setup-node (current)	Set up job	2026-11-30T15:46:14.5997123Z Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node (current)	Set up job	2026-11-30T15:46:14.8198974Z Complete job name: setup-node (current)
+setup-node (current)	preinstalled node	﻿2026-11-30T15:46:14.8716155Z ##[group]Run echo "PREINSTALLED $(node -v)"
+setup-node (current)	preinstalled node	2026-11-30T15:46:14.8716585Z ^[[36;1mecho "PREINSTALLED $(node -v)"^[[0m
+setup-node (current)	preinstalled node	2026-11-30T15:46:14.8748503Z shell: /usr/bin/bash -e {0}
+setup-node (current)	preinstalled node	2026-11-30T15:46:14.8748932Z ##[endgroup]
+setup-node (current)	preinstalled node	2026-11-30T15:46:14.9204760Z PREINSTALLED v24.22.3
+setup-node (current)	Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:14.9335865Z ##[group]Run actions/setup-node@v7.1.0
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:14.9336219Z with:
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:14.9336481Z   node-version: current
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:14.9336752Z   check-latest: false
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:14.9338855Z   token: ***
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:14.9339110Z   package-manager-cache: true
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:14.9339398Z ##[endgroup]
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.1918540Z getting latest node version...
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.1919666Z getting latest node version...
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.1938082Z Attempting to download v27.0.0-alpha.0.2.0...
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.6176224Z Not found in manifest. Falling back to download directly from Node
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.6675069Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.9802130Z Extracting ...
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.9899410Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/cf4fd6ba-197f-4405-baca-9bfdfd6a5e88 -f /home/runner/work/_temp/d1e60c83-744e-4e03-afa3-0ec5348ea42c
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.6266587Z Adding to the cache ...
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.8380986Z Done
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.8470569Z ##[group]Environment details
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.9819689Z node: v27.0.0-alpha.0.2.0
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.9820211Z npm: 12.2.3
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.9820427Z yarn: 1.22.22
+setup-node (current)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.9821135Z ##[endgroup]
+setup-node (current)	result	﻿2026-11-30T15:46:18.9985944Z ##[group]Run echo "RESULT setup-node node-version=current node=$(node -v) npm=$(npm -v)"
+setup-node (current)	result	2026-11-30T15:46:18.9986379Z ^[[36;1mecho "RESULT setup-node node-version=current node=$(node -v) npm=$(npm -v)"^[[0m
+setup-node (current)	result	2026-11-30T15:46:19.0015944Z shell: /usr/bin/bash -e {0}
+setup-node (current)	result	2026-11-30T15:46:19.0016135Z ##[endgroup]
+setup-node (current)	result	2026-11-30T15:46:19.0563419Z RESULT setup-node node-version=current node=v27.0.0-alpha.0.2.0 npm=12.2.3
+setup-node (current)	Post Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:19.0688872Z Post job cleanup.
+setup-node (current)	Complete job	﻿2026-11-30T15:46:19.1497384Z Cleaning up orphan processes
+nvm-and-n	Set up job	﻿2026-11-30T15:46:15.4364149Z Current runner version: '2.338.2'
+nvm-and-n	Set up job	2026-11-30T15:46:15.4386298Z ##[group]Runner Image Provisioner
+nvm-and-n	Set up job	2026-11-30T15:46:15.4386896Z Hosted Compute Agent
+nvm-and-n	Set up job	2026-11-30T15:46:15.4387346Z Version: 20261111.635
+nvm-and-n	Set up job	2026-11-30T15:46:15.4387774Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+nvm-and-n	Set up job	2026-11-30T15:46:15.4388205Z Build Date: 2026-11-11T01:49:01Z
+nvm-and-n	Set up job	2026-11-30T15:46:15.4388932Z Worker ID: {38db03d0-9b87-4268-a3bf-3dd6e6ef1889}
+nvm-and-n	Set up job	2026-11-30T15:46:15.4389455Z Region: westus3
+nvm-and-n	Set up job	2026-11-30T15:46:15.4389840Z Cloud: Azure
+nvm-and-n	Set up job	2026-11-30T15:46:15.4390216Z ##[endgroup]
+nvm-and-n	Set up job	2026-11-30T15:46:15.4391091Z ##[group]Operating System
+nvm-and-n	Set up job	2026-11-30T15:46:15.4391525Z Ubuntu
+nvm-and-n	Set up job	2026-11-30T15:46:15.4391855Z 26.04.1
+nvm-and-n	Set up job	2026-11-30T15:46:15.4392193Z LTS
+nvm-and-n	Set up job	2026-11-30T15:46:15.4392557Z ##[endgroup]
+nvm-and-n	Set up job	2026-11-30T15:46:15.4392899Z ##[group]Runner Image
+nvm-and-n	Set up job	2026-11-30T15:46:15.4393301Z Image: ubuntu-26.04
+nvm-and-n	Set up job	2026-11-30T15:46:15.4393679Z Version: 20261122.9.1
+nvm-and-n	Set up job	2026-11-30T15:46:15.4394337Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+nvm-and-n	Set up job	2026-11-30T15:46:15.4395424Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+nvm-and-n	Set up job	2026-11-30T15:46:15.4396052Z ##[endgroup]
+nvm-and-n	Set up job	2026-11-30T15:46:15.4396761Z ##[group]GITHUB_TOKEN Permissions
+nvm-and-n	Set up job	2026-11-30T15:46:15.4398114Z Contents: read
+nvm-and-n	Set up job	2026-11-30T15:46:15.4398474Z Metadata: read
+nvm-and-n	Set up job	2026-11-30T15:46:15.4399073Z Packages: read
+nvm-and-n	Set up job	2026-11-30T15:46:15.4399431Z ##[endgroup]
+nvm-and-n	Set up job	2026-11-30T15:46:15.4400956Z Secret source: Actions
+nvm-and-n	Set up job	2026-11-30T15:46:15.4401621Z Cache mode: write
+nvm-and-n	Set up job	2026-11-30T15:46:15.4402065Z Prepare workflow directory
+nvm-and-n	Set up job	2026-11-30T15:46:15.4629535Z Prepare all required actions
+nvm-and-n	Set up job	2026-11-30T15:46:15.4700307Z Complete job name: nvm-and-n
+nvm-and-n	nvm v0.41.0	﻿2026-11-30T15:46:15.5422680Z ##[group]Run export NVM_DIR="$HOME/.nvm-test"; mkdir -p "$NVM_DIR"
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5423501Z ^[[36;1mexport NVM_DIR="$HOME/.nvm-test"; mkdir -p "$NVM_DIR"^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5424359Z ^[[36;1mcurl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | PROFILE=/dev/null bash >/dev/null^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5425095Z ^[[36;1m. "$NVM_DIR/nvm.sh"; echo "nvm $(nvm --version)"^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5425763Z ^[[36;1mecho '$ nvm ls-remote | tail -n 3'; nvm ls-remote --no-colors | tail -n 3^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5426366Z ^[[36;1mecho '$ nvm version-remote node'; nvm version-remote node^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5426982Z ^[[36;1mecho '$ nvm install node'; nvm install node 2>&1 | tail -n 5^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5427507Z ^[[36;1mecho "RESULT nvm install node -> $(node -v)"^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5428046Z ^[[36;1mecho '$ nvm install --lts'; nvm install --lts 2>&1 | tail -n 3^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5428625Z ^[[36;1mecho "RESULT nvm install --lts -> $(node -v)"^[[0m
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5707021Z shell: /usr/bin/bash -e {0}
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.5708287Z ##[endgroup]
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:15.6739501Z Cloning into '/home/runner/.nvm-test'...
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:17.5804909Z nvm 0.41.0
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:17.5806391Z $ nvm ls-remote | tail -n 3
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:18.0958168Z        v26.12.1
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:18.0958943Z        v26.13.0   (LTS: Lithium)
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:18.0959197Z        v26.13.1   (Latest LTS: Lithium)    (Latest: node)
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:18.0961672Z $ nvm version-remote node
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:18.7766766Z v26.13.1
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:18.7776299Z $ nvm install node
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5577053Z 
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5578114Z #########                                                                 12.7%
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5578824Z ##############################################################            86.6%
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5579258Z ######################################################################## 100.0%
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5579603Z Computing checksum with sha256sum
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5579962Z Checksums matched!
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5580338Z Now using node v26.13.1 (npm v11.20.0)
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5580801Z Creating default alias: default -> node (-> v26.13.1 *)
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5622469Z RESULT nvm install node -> v24.22.3
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.5622967Z $ nvm install --lts
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.8485716Z Installing latest LTS version.
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.8486303Z v26.13.1 is already installed.
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.8486659Z Now using node v26.13.1 (npm v11.20.0)
+nvm-and-n	nvm v0.41.0	2026-11-30T15:46:21.8534322Z RESULT nvm install --lts -> v24.22.3
+nvm-and-n	n v12.0.0	﻿2026-11-30T15:46:21.8624031Z ##[group]Run curl -fsSL https://raw.githubusercontent.com/tj/n/v12.0.0/bin/n -o /tmp/n; chmod +x /tmp/n
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8624540Z ^[[36;1mcurl -fsSL https://raw.githubusercontent.com/tj/n/v12.0.0/bin/n -o /tmp/n; chmod +x /tmp/n^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8624869Z ^[[36;1mexport N_PREFIX="$HOME/n-test"; echo "n $(/tmp/n --version)"^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8625101Z ^[[36;1mecho '$ n lsr latest'; /tmp/n lsr latest^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8625299Z ^[[36;1mecho '$ n lsr current'; /tmp/n lsr current^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8625528Z ^[[36;1mecho '$ n install latest'; /tmp/n install latest 2>&1 | tail -n 5^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8625788Z ^[[36;1mecho "RESULT n install latest -> $($N_PREFIX/bin/node -v)"^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8626026Z ^[[36;1mecho '$ n lsr lts'; /tmp/n lsr lts^[[0m
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8655231Z shell: /usr/bin/bash -e {0}
+nvm-and-n	n v12.0.0	2026-11-30T15:46:21.8655441Z ##[endgroup]
+nvm-and-n	n v12.0.0	2026-11-30T15:46:22.1153720Z n 12.0.0
+nvm-and-n	n v12.0.0	2026-11-30T15:46:22.1154200Z $ n lsr latest
+nvm-and-n	n v12.0.0	2026-11-30T15:46:22.2095583Z 26.13.1
+nvm-and-n	n v12.0.0	2026-11-30T15:46:22.2101914Z $ n lsr current
+nvm-and-n	n v12.0.0	2026-11-30T15:46:22.2938433Z 26.13.1
+nvm-and-n	n v12.0.0	2026-11-30T15:46:22.2944581Z $ n install latest
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1016029Z        mkdir : /home/runner/n-test/n/versions/node/26.13.1
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1016761Z        fetch : https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.xz
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1017136Z      copying : node/26.13.1
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1017459Z    installed : v26.13.1 to /home/runner/n-test/bin/node
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1017837Z       active : v24.22.3 at /usr/local/bin/node
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1052573Z RESULT n install latest -> v26.13.1
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.1053334Z $ n lsr lts
+nvm-and-n	n v12.0.0	2026-11-30T15:46:24.3040300Z 26.13.1
+nvm-and-n	Complete job	﻿2026-11-30T15:46:24.3116964Z Cleaning up orphan processes
+pyright	Set up job	﻿2026-11-30T15:46:15.8566160Z Current runner version: '2.338.2'
+pyright	Set up job	2026-11-30T15:46:15.8592956Z ##[group]Runner Image Provisioner
+pyright	Set up job	2026-11-30T15:46:15.8593821Z Hosted Compute Agent
+pyright	Set up job	2026-11-30T15:46:15.8594508Z Version: 20261111.635
+pyright	Set up job	2026-11-30T15:46:15.8595173Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+pyright	Set up job	2026-11-30T15:46:15.8595941Z Build Date: 2026-11-11T01:49:01Z
+pyright	Set up job	2026-11-30T15:46:15.8596641Z Worker ID: {de568b48-f374-4fdd-9aa3-9bf4b1ce970e}
+pyright	Set up job	2026-11-30T15:46:15.8597343Z Region: westus3
+pyright	Set up job	2026-11-30T15:46:15.8597934Z Cloud: Azure
+pyright	Set up job	2026-11-30T15:46:15.8598529Z ##[endgroup]
+pyright	Set up job	2026-11-30T15:46:15.8600206Z ##[group]Operating System
+pyright	Set up job	2026-11-30T15:46:15.8600937Z Ubuntu
+pyright	Set up job	2026-11-30T15:46:15.8601474Z 26.04.1
+pyright	Set up job	2026-11-30T15:46:15.8602038Z LTS
+pyright	Set up job	2026-11-30T15:46:15.8602588Z ##[endgroup]
+pyright	Set up job	2026-11-30T15:46:15.8603114Z ##[group]Runner Image
+pyright	Set up job	2026-11-30T15:46:15.8603767Z Image: ubuntu-26.04
+pyright	Set up job	2026-11-30T15:46:15.8604333Z Version: 20261122.9.1
+pyright	Set up job	2026-11-30T15:46:15.8605466Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+pyright	Set up job	2026-11-30T15:46:15.8607161Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+pyright	Set up job	2026-11-30T15:46:15.8608215Z ##[endgroup]
+pyright	Set up job	2026-11-30T15:46:15.8609439Z ##[group]GITHUB_TOKEN Permissions
+pyright	Set up job	2026-11-30T15:46:15.8611611Z Contents: read
+pyright	Set up job	2026-11-30T15:46:15.8612306Z Metadata: read
+pyright	Set up job	2026-11-30T15:46:15.8612953Z Packages: read
+pyright	Set up job	2026-11-30T15:46:15.8613509Z ##[endgroup]
+pyright	Set up job	2026-11-30T15:46:15.8615593Z Secret source: Actions
+pyright	Set up job	2026-11-30T15:46:15.8617082Z Cache mode: write
+pyright	Set up job	2026-11-30T15:46:15.8617950Z Prepare workflow directory
+pyright	Set up job	2026-11-30T15:46:15.9019143Z Prepare all required actions
+pyright	Set up job	2026-11-30T15:46:15.9067118Z Getting action download info
+pyright	Set up job	2026-11-30T15:46:16.2073199Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+pyright	Set up job	2026-11-30T15:46:16.2993096Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+pyright	Set up job	2026-11-30T15:46:16.4680748Z Complete job name: pyright
+pyright	Run actions/checkout@v5	﻿2026-11-30T15:46:16.5588396Z ##[group]Run actions/checkout@v5
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5589335Z with:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5589862Z   repository: nils44344/nk-repro
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5593809Z   token: ***
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5594248Z   ssh-strict: true
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5594693Z   ssh-user: git
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5595159Z   persist-credentials: true
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5595659Z   clean: true
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5596115Z   sparse-checkout-cone-mode: true
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5596642Z   fetch-depth: 1
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5597077Z   fetch-tags: false
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5597521Z   show-progress: true
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5597966Z   lfs: false
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5598376Z   submodules: false
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5598829Z   set-safe-directory: true
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5599344Z   allow-unsafe-pr-checkout: false
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.5600292Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8322802Z Syncing repository: nils44344/nk-repro
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8326474Z ##[group]Getting Git version info
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8327729Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8329673Z [command]/usr/bin/git version
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8365184Z git version 2.56.1
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8401463Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8409028Z Temporarily overriding HOME='/home/runner/work/_temp/056e9b76-99ed-4e29-8a08-c051099b759e' before making global git config changes
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8411795Z Adding repository directory to the temporary git global config as a safe directory
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8416043Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8486453Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8491830Z ##[group]Initializing the repository
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8498329Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8606329Z hint: Using 'master' as the name for the initial branch. This default branch name
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8607651Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8608996Z hint: to use in all of your new repositories, which will suppress this warning,
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8609752Z hint: call:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8610466Z hint:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8611085Z hint: 	git config --global init.defaultBranch <name>
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8611711Z hint:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8612304Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8613257Z hint: 'development'. The just-created branch can be renamed via this command:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8614005Z hint:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8614429Z hint: 	git branch -m <name>
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8614906Z hint:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8615549Z hint: Disable this message with "git config set advice.defaultBranchName false"
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8625393Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8638560Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8717350Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8719009Z ##[group]Disabling automatic garbage collection
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8721564Z [command]/usr/bin/git config --local gc.auto 0
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8792940Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8794597Z ##[group]Setting up auth
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8796250Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.8822510Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.9399103Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.9442747Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.9756914Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+pyright	Run actions/checkout@v5	2026-11-30T15:46:16.9797677Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.0109543Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.0152888Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.0154286Z ##[group]Fetching the repository
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.0163081Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7:refs/remotes/origin/main
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7223984Z From https://github.com/nils44344/nk-repro
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7227037Z  * [new ref]         ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7 -> origin/main
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7233746Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7235866Z ##[group]Determining the checkout info
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7238514Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7240672Z [command]/usr/bin/git sparse-checkout disable
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7296894Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7331195Z ##[group]Checking out the ref
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7335838Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7968409Z Switched to a new branch 'main'
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7972704Z branch 'main' set up to track 'origin/main'.
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.7983537Z ##[endgroup]
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.8030715Z [command]/usr/bin/git log -1 --format=%H
+pyright	Run actions/checkout@v5	2026-11-30T15:46:17.8056170Z ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7
+pyright	Run actions/setup-python@v6	﻿2026-11-30T15:46:17.8464164Z ##[group]Run actions/setup-python@v6
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8465534Z with:
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8466446Z   python-version: 3.13
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8467513Z   check-latest: false
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8477568Z   token: ***
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8478562Z   update-environment: true
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8479698Z   allow-prereleases: false
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8480904Z   freethreaded: false
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.8482277Z ##[endgroup]
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:17.9852365Z ##[group]Installed versions
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:18.0064261Z Successfully set up CPython (3.13.18)
+pyright	Run actions/setup-python@v6	2026-11-30T15:46:18.0067659Z ##[endgroup]
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	﻿2026-11-30T15:46:18.0341234Z ##[group]Run bash node27-alpha/pyright.sh 1.10.0 ''
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0343079Z ^[[36;1mbash node27-alpha/pyright.sh 1.10.0 ''^[[0m
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0479555Z shell: /usr/bin/bash -e {0}
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0481694Z env:
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0483754Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0486867Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0490158Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0493063Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0496011Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0498944Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:18.0501648Z ##[endgroup]
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.0840526Z 
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.0841382Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.0842251Z [notice] To update, run: pip install --upgrade pip
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.2146919Z === pyright 1.1.414 extra=none nodeenv 1.10.0 PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_NODE_VERSION=unset
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.2148751Z $ pyright --version
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6054863Z   File "/tmp/pr-1.10.0-none-plain/bin/pyright", line 6, in <module>
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6055726Z     sys.exit(entrypoint())
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6056328Z              ~~~~~~~~~~^^
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6057345Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/cli.py", line 31, in entrypoint
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6058323Z     sys.exit(main(sys.argv[1:]))
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6058885Z              ~~~~^^^^^^^^^^^^^^
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6059685Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/cli.py", line 18, in main
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6060800Z     return run(*args, **kwargs).returncode
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6061437Z            ~~~^^^^^^^^^^^^^^^^^
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6062328Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/cli.py", line 27, in run
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6063054Z     return node.run('node', str(script), *args, **kwargs)
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6063484Z            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6064094Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/node.py", line 138, in run
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6064643Z     strategy = _resolve_strategy(target)
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6065293Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/node.py", line 130, in _resolve_strategy
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6066000Z     return NodeenvStrategy(type='nodeenv', path=_ensure_node_env(target))
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6066490Z                                                 ~~~~~~~~~~~~~~~~^^^^^^^^
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6067137Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/node.py", line 54, in _ensure_node_env
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6067733Z     _install_node_env()
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6068017Z     ~~~~~~~~~~~~~~~~~^^
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6068594Z   File "/tmp/pr-1.10.0-none-plain/lib/python3.13/site-packages/pyright/node.py", line 95, in _install_node_env
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6069209Z     raise RuntimeError(
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6069706Z         'nodeenv failed; for more reliable node.js binaries try `pip install pyright[nodejs]`'
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6070621Z     ) from exc
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6071185Z RuntimeError: nodeenv failed; for more reliable node.js binaries try `pip install pyright[nodejs]`
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 ''	2026-11-30T15:46:23.6071892Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=none exit=1
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	﻿2026-11-30T15:46:23.6115159Z ##[group]Run bash node27-alpha/pyright.sh 1.10.0 lts
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6115652Z ^[[36;1mbash node27-alpha/pyright.sh 1.10.0 lts^[[0m
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6150545Z shell: /usr/bin/bash -e {0}
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6150859Z env:
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6151386Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6151889Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6152385Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6152829Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6153280Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6153729Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:23.6154108Z ##[endgroup]
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:27.3086967Z 
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:27.3087662Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:27.3088232Z [notice] To update, run: pip install --upgrade pip
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:27.4380354Z === pyright 1.1.414 extra=none nodeenv 1.10.0 PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_NODE_VERSION=lts
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:27.4381337Z $ pyright --version
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:31.1177657Z  * Install prebuilt node (26.13.1) ../tmp/pr-1.10.0-lts-plain/lib/python3.13/site-packages/nodeenv.py:639: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:31.1179644Z   archive.extractall(src_dir, extract_list)
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:31.1180455Z ... done.
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:31.1180968Z {'x86': False, 'risc': False, 'lts': True}
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:31.1181579Z pyright 1.1.414
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 lts	2026-11-30T15:46:31.1182351Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=lts extra=none exit=0
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	﻿2026-11-30T15:46:31.1221395Z ##[group]Run bash node27-alpha/pyright.sh 1.10.0 26.13.1
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1221841Z ^[[36;1mbash node27-alpha/pyright.sh 1.10.0 26.13.1^[[0m
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1255028Z shell: /usr/bin/bash -e {0}
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1255289Z env:
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1255560Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1256005Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1256465Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1256864Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1257259Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1257654Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:31.1257984Z ##[endgroup]
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:34.8660533Z 
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:34.8661211Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:34.8661766Z [notice] To update, run: pip install --upgrade pip
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:35.0005548Z === pyright 1.1.414 extra=none nodeenv 1.10.0 PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_NODE_VERSION=26.13.1
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:35.0006387Z $ pyright --version
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:38.5632123Z  * Install prebuilt node (26.13.1) ../tmp/pr-1.10.0-26.13.1-plain/lib/python3.13/site-packages/nodeenv.py:639: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:38.5633383Z   archive.extractall(src_dir, extract_list)
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:38.5633712Z ... done.
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:38.5633924Z pyright 1.1.414
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 26.13.1	2026-11-30T15:46:38.5637089Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=26.13.1 extra=none exit=0
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	﻿2026-11-30T15:46:38.5676535Z ##[group]Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5677021Z ^[[36;1mbash node27-alpha/pyright.sh 1.10.0 '' nodejs^[[0m
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5710533Z shell: /usr/bin/bash -e {0}
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5710789Z env:
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5711061Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5711513Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5711967Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5712359Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5712751Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5713317Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:38.5713666Z ##[endgroup]
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.4118445Z 
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.4119345Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.4120342Z [notice] To update, run: pip install --upgrade pip
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.5628515Z === pyright 1.1.414 extra=nodejs nodeenv 1.10.0 PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_NODE_VERSION=unset
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.5629191Z $ pyright --version
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.8754046Z pyright 1.1.414
+pyright	Run bash node27-alpha/pyright.sh 1.10.0 '' nodejs	2026-11-30T15:46:44.8759370Z RESULT pyright nodeenv=1.10.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=nodejs exit=0
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	﻿2026-11-30T15:46:44.8803307Z ##[group]Run bash node27-alpha/pyright.sh 1.12.0 ''
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8803732Z ^[[36;1mbash node27-alpha/pyright.sh 1.12.0 ''^[[0m
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8836244Z shell: /usr/bin/bash -e {0}
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8836528Z env:
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8836803Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8837266Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8837736Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8838139Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8838565Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8838968Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:44.8839300Z ##[endgroup]
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:48.7128394Z 
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:48.7129206Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:48.7130203Z [notice] To update, run: pip install --upgrade pip
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:48.8878492Z === pyright 1.1.414 extra=none nodeenv 1.12.0 PYRIGHT_PYTHON_GLOBAL_NODE=0 PYRIGHT_PYTHON_NODE_VERSION=unset
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:48.8879791Z $ pyright --version
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:53.3757400Z  * Install prebuilt node (26.13.1) ..... done.
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:53.3757835Z pyright 1.1.414
+pyright	Run bash node27-alpha/pyright.sh 1.12.0 ''	2026-11-30T15:46:53.3762893Z RESULT pyright nodeenv=1.12.0 PYRIGHT_PYTHON_NODE_VERSION=unset extra=none exit=0
+pyright	Post Run actions/setup-python@v6	﻿2026-11-30T15:46:53.3881910Z Post job cleanup.
+pyright	Post Run actions/checkout@v5	﻿2026-11-30T15:46:53.5414662Z Post job cleanup.
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6399724Z [command]/usr/bin/git version
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6452880Z git version 2.56.1
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6498966Z Temporarily overriding HOME='/home/runner/work/_temp/ae480a7e-5c7a-4224-b346-5af5a9bc553e' before making global git config changes
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6500692Z Adding repository directory to the temporary git global config as a safe directory
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6506159Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6553214Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6595279Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6939064Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6981685Z http.https://github.com/.extraheader
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.6990877Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.7034467Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.7395977Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+pyright	Post Run actions/checkout@v5	2026-11-30T15:46:53.7461082Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+pyright	Complete job	﻿2026-11-30T15:46:53.7904711Z Cleaning up orphan processes
+setup-node (latest)	Set up job	﻿2026-11-30T15:46:15.5210594Z Current runner version: '2.338.2'
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5237584Z ##[group]Runner Image Provisioner
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5238629Z Hosted Compute Agent
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5239276Z Version: 20261111.635
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5239971Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5240782Z Build Date: 2026-11-11T01:49:01Z
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5241479Z Worker ID: {1a00ae67-bd5b-4162-9073-bfaffa2323a2}
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5242272Z Region: eastus
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5242863Z Cloud: Azure
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5243448Z ##[endgroup]
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5245401Z ##[group]Operating System
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5246065Z Ubuntu
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5246694Z 26.04.1
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5247576Z LTS
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5248233Z ##[endgroup]
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5248863Z ##[group]Runner Image
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5249462Z Image: ubuntu-26.04
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5250434Z Version: 20261122.9.1
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5251560Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5253440Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5254403Z ##[endgroup]
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5255713Z ##[group]GITHUB_TOKEN Permissions
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5258443Z Contents: read
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5259113Z Metadata: read
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5260028Z Packages: read
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5260682Z ##[endgroup]
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5263195Z Secret source: Actions
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5264271Z Cache mode: write
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5265191Z Prepare workflow directory
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5615265Z Prepare all required actions
+setup-node (latest)	Set up job	2026-11-30T15:46:15.5665146Z Getting action download info
+setup-node (latest)	Set up job	2026-11-30T15:46:15.7228389Z Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node (latest)	Set up job	2026-11-30T15:46:15.9346188Z Complete job name: setup-node (latest)
+setup-node (latest)	preinstalled node	﻿2026-11-30T15:46:16.0283479Z ##[group]Run echo "PREINSTALLED $(node -v)"
+setup-node (latest)	preinstalled node	2026-11-30T15:46:16.0284278Z ^[[36;1mecho "PREINSTALLED $(node -v)"^[[0m
+setup-node (latest)	preinstalled node	2026-11-30T15:46:16.0325191Z shell: /usr/bin/bash -e {0}
+setup-node (latest)	preinstalled node	2026-11-30T15:46:16.0326088Z ##[endgroup]
+setup-node (latest)	preinstalled node	2026-11-30T15:46:16.1216813Z PREINSTALLED v24.22.3
+setup-node (latest)	Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:16.1449889Z ##[group]Run actions/setup-node@v7.1.0
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1450619Z with:
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1451072Z   node-version: latest
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1451568Z   check-latest: false
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1455171Z   token: ***
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1455651Z   package-manager-cache: true
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1456195Z ##[endgroup]
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.6149072Z getting latest node version...
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.6165734Z getting latest node version...
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.6203267Z Attempting to download v27.0.0-alpha.0.2.0...
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.9712678Z Not found in manifest. Falling back to download directly from Node
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.9895280Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:17.3486572Z Extracting ...
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:17.3648816Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/141fd0a6-ca57-4c79-ba74-c312eed01417 -f /home/runner/work/_temp/f36fcede-b060-43cc-bca2-012e7f618159
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.4072693Z Adding to the cache ...
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.3664087Z Done
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.3797488Z ##[group]Environment details
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.6423779Z node: v27.0.0-alpha.0.2.0
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.6424813Z npm: 12.2.3
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.6425313Z yarn: 1.22.22
+setup-node (latest)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.6426648Z ##[endgroup]
+setup-node (latest)	result	﻿2026-11-30T15:46:20.6696865Z ##[group]Run echo "RESULT setup-node node-version=latest node=$(node -v) npm=$(npm -v)"
+setup-node (latest)	result	2026-11-30T15:46:20.6697900Z ^[[36;1mecho "RESULT setup-node node-version=latest node=$(node -v) npm=$(npm -v)"^[[0m
+setup-node (latest)	result	2026-11-30T15:46:20.6736357Z shell: /usr/bin/bash -e {0}
+setup-node (latest)	result	2026-11-30T15:46:20.6736742Z ##[endgroup]
+setup-node (latest)	result	2026-11-30T15:46:20.7687925Z RESULT setup-node node-version=latest node=v27.0.0-alpha.0.2.0 npm=12.2.3
+setup-node (latest)	Post Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:20.7888263Z Post job cleanup.
+setup-node (latest)	Complete job	﻿2026-11-30T15:46:20.9342570Z Cleaning up orphan processes
+setup-node (node)	Set up job	﻿2026-11-30T15:46:15.4192846Z Current runner version: '2.338.2'
+setup-node (node)	Set up job	2026-11-30T15:46:15.4211969Z ##[group]Runner Image Provisioner
+setup-node (node)	Set up job	2026-11-30T15:46:15.4212546Z Hosted Compute Agent
+setup-node (node)	Set up job	2026-11-30T15:46:15.4212901Z Version: 20261111.635
+setup-node (node)	Set up job	2026-11-30T15:46:15.4213338Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node (node)	Set up job	2026-11-30T15:46:15.4213820Z Build Date: 2026-11-11T01:49:01Z
+setup-node (node)	Set up job	2026-11-30T15:46:15.4214269Z Worker ID: {64e23263-2ae8-4ddd-b8c0-d65702ff564a}
+setup-node (node)	Set up job	2026-11-30T15:46:15.4214709Z Region: westus3
+setup-node (node)	Set up job	2026-11-30T15:46:15.4215058Z Cloud: Azure
+setup-node (node)	Set up job	2026-11-30T15:46:15.4215457Z ##[endgroup]
+setup-node (node)	Set up job	2026-11-30T15:46:15.4216535Z ##[group]Operating System
+setup-node (node)	Set up job	2026-11-30T15:46:15.4216947Z Ubuntu
+setup-node (node)	Set up job	2026-11-30T15:46:15.4217282Z 26.04.1
+setup-node (node)	Set up job	2026-11-30T15:46:15.4217606Z LTS
+setup-node (node)	Set up job	2026-11-30T15:46:15.4217963Z ##[endgroup]
+setup-node (node)	Set up job	2026-11-30T15:46:15.4218338Z ##[group]Runner Image
+setup-node (node)	Set up job	2026-11-30T15:46:15.4218697Z Image: ubuntu-26.04
+setup-node (node)	Set up job	2026-11-30T15:46:15.4219090Z Version: 20261122.9.1
+setup-node (node)	Set up job	2026-11-30T15:46:15.4219710Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node (node)	Set up job	2026-11-30T15:46:15.4221018Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node (node)	Set up job	2026-11-30T15:46:15.4221573Z ##[endgroup]
+setup-node (node)	Set up job	2026-11-30T15:46:15.4222351Z ##[group]GITHUB_TOKEN Permissions
+setup-node (node)	Set up job	2026-11-30T15:46:15.4223585Z Contents: read
+setup-node (node)	Set up job	2026-11-30T15:46:15.4224071Z Metadata: read
+setup-node (node)	Set up job	2026-11-30T15:46:15.4224417Z Packages: read
+setup-node (node)	Set up job	2026-11-30T15:46:15.4224801Z ##[endgroup]
+setup-node (node)	Set up job	2026-11-30T15:46:15.4226135Z Secret source: Actions
+setup-node (node)	Set up job	2026-11-30T15:46:15.4227025Z Cache mode: write
+setup-node (node)	Set up job	2026-11-30T15:46:15.4227620Z Prepare workflow directory
+setup-node (node)	Set up job	2026-11-30T15:46:15.4447726Z Prepare all required actions
+setup-node (node)	Set up job	2026-11-30T15:46:15.4482128Z Getting action download info
+setup-node (node)	Set up job	2026-11-30T15:46:15.7239355Z Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node (node)	Set up job	2026-11-30T15:46:15.9050907Z Complete job name: setup-node (node)
+setup-node (node)	preinstalled node	﻿2026-11-30T15:46:15.9621395Z ##[group]Run echo "PREINSTALLED $(node -v)"
+setup-node (node)	preinstalled node	2026-11-30T15:46:15.9621866Z ^[[36;1mecho "PREINSTALLED $(node -v)"^[[0m
+setup-node (node)	preinstalled node	2026-11-30T15:46:15.9652865Z shell: /usr/bin/bash -e {0}
+setup-node (node)	preinstalled node	2026-11-30T15:46:15.9653293Z ##[endgroup]
+setup-node (node)	preinstalled node	2026-11-30T15:46:16.0130072Z PREINSTALLED v24.22.3
+setup-node (node)	Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:16.0262135Z ##[group]Run actions/setup-node@v7.1.0
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.0262505Z with:
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.0262753Z   node-version: node
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.0263025Z   check-latest: false
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.0265240Z   token: ***
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.0265505Z   package-manager-cache: true
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.0265805Z ##[endgroup]
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.3198359Z getting latest node version...
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.3201254Z getting latest node version...
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.3218023Z Attempting to download v27.0.0-alpha.0.2.0...
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:17.2668907Z Not found in manifest. Falling back to download directly from Node
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:17.3476606Z Acquiring 27.0.0-alpha.0.2.0 - x64 from https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:17.9285770Z Extracting ...
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:17.9388493Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/bba130c4-e7d3-48db-ac72-b867a2f89691 -f /home/runner/work/_temp/2d4f05c1-e85b-4d3c-bb3d-74de26cf619b
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:18.6225017Z Adding to the cache ...
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.8021620Z Done
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.8120533Z ##[group]Environment details
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.9639428Z node: v27.0.0-alpha.0.2.0
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.9640256Z npm: 12.2.3
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.9640521Z yarn: 1.22.22
+setup-node (node)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:20.9641293Z ##[endgroup]
+setup-node (node)	result	﻿2026-11-30T15:46:20.9835295Z ##[group]Run echo "RESULT setup-node node-version=node node=$(node -v) npm=$(npm -v)"
+setup-node (node)	result	2026-11-30T15:46:20.9835741Z ^[[36;1mecho "RESULT setup-node node-version=node node=$(node -v) npm=$(npm -v)"^[[0m
+setup-node (node)	result	2026-11-30T15:46:20.9866766Z shell: /usr/bin/bash -e {0}
+setup-node (node)	result	2026-11-30T15:46:20.9866980Z ##[endgroup]
+setup-node (node)	result	2026-11-30T15:46:21.0465739Z RESULT setup-node node-version=node node=v27.0.0-alpha.0.2.0 npm=12.2.3
+setup-node (node)	Post Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:21.0597413Z Post job cleanup.
+setup-node (node)	Complete job	﻿2026-11-30T15:46:21.1452998Z Cleaning up orphan processes
+nodeenv (1.12.0)	Set up job	﻿2026-11-30T15:46:15.8980357Z Current runner version: '2.338.2'
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9005728Z ##[group]Runner Image Provisioner
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9006748Z Hosted Compute Agent
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9007401Z Version: 20261111.635
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9008320Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9009208Z Build Date: 2026-11-11T01:49:01Z
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9009923Z Worker ID: {f5f6a6ff-4dd1-48ea-9fb1-6c83f9ff64c8}
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9010751Z Region: westus
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9011304Z Cloud: Azure
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9011828Z ##[endgroup]
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9013385Z ##[group]Operating System
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9014061Z Ubuntu
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9014649Z 26.04.1
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9015293Z LTS
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9015790Z ##[endgroup]
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9016403Z ##[group]Runner Image
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9017006Z Image: ubuntu-26.04
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9017630Z Version: 20261122.9.1
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9018889Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9020686Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9021661Z ##[endgroup]
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9022929Z ##[group]GITHUB_TOKEN Permissions
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9024786Z Contents: read
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9025549Z Metadata: read
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9026150Z Packages: read
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9026711Z ##[endgroup]
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9029417Z Secret source: Actions
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9030420Z Cache mode: write
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9031698Z Prepare workflow directory
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9401714Z Prepare all required actions
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:15.9474441Z Getting action download info
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:16.2930406Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:16.3843215Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+nodeenv (1.12.0)	Set up job	2026-11-30T15:46:16.5914875Z Complete job name: nodeenv (1.12.0)
+nodeenv (1.12.0)	Run actions/checkout@v5	﻿2026-11-30T15:46:16.6699285Z ##[group]Run actions/checkout@v5
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6700232Z with:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6700781Z   repository: nils44344/nk-repro
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6704599Z   token: ***
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6705041Z   ssh-strict: true
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6705487Z   ssh-user: git
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6705942Z   persist-credentials: true
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6706441Z   clean: true
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6706896Z   sparse-checkout-cone-mode: true
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6707428Z   fetch-depth: 1
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6707865Z   fetch-tags: false
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6708645Z   show-progress: true
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6709119Z   lfs: false
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6709544Z   submodules: false
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6709996Z   set-safe-directory: true
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6710507Z   allow-unsafe-pr-checkout: false
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.6711310Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9361178Z Syncing repository: nils44344/nk-repro
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9363083Z ##[group]Getting Git version info
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9364105Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9365694Z [command]/usr/bin/git version
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9366229Z git version 2.56.1
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9385742Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9402431Z Temporarily overriding HOME='/home/runner/work/_temp/6c165ade-3281-44cc-b397-2f816c445f27' before making global git config changes
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9404823Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9408976Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9475544Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9482852Z ##[group]Initializing the repository
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9487585Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9589953Z hint: Using 'master' as the name for the initial branch. This default branch name
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9591763Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9593904Z hint: to use in all of your new repositories, which will suppress this warning,
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9595322Z hint: call:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9596099Z hint:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9597028Z hint: 	git config --global init.defaultBranch <name>
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9598368Z hint:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9599451Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9601195Z hint: 'development'. The just-created branch can be renamed via this command:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9602622Z hint:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9603427Z hint: 	git branch -m <name>
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9604276Z hint:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9605442Z hint: Disable this message with "git config set advice.defaultBranchName false"
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9607447Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9620424Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9701309Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9702940Z ##[group]Disabling automatic garbage collection
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9704346Z [command]/usr/bin/git config --local gc.auto 0
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9746348Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9747663Z ##[group]Setting up auth
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9756081Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:16.9805461Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0349710Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0391860Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0687087Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0724188Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.0996213Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.1034539Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.1035369Z ##[group]Fetching the repository
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.1043957Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7:refs/remotes/origin/main
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6720077Z From https://github.com/nils44344/nk-repro
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6722058Z  * [new ref]         ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7 -> origin/main
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6725786Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6727345Z ##[group]Determining the checkout info
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6729529Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6738695Z [command]/usr/bin/git sparse-checkout disable
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6796980Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6831278Z ##[group]Checking out the ref
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.6837025Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.7474686Z Switched to a new branch 'main'
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.7481115Z branch 'main' set up to track 'origin/main'.
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.7491789Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.7539187Z [command]/usr/bin/git log -1 --format=%H
+nodeenv (1.12.0)	Run actions/checkout@v5	2026-11-30T15:46:17.7564596Z ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7
+nodeenv (1.12.0)	Run actions/setup-python@v6	﻿2026-11-30T15:46:17.7984076Z ##[group]Run actions/setup-python@v6
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.7985460Z with:
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.7986433Z   python-version: 3.13
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.7987540Z   check-latest: false
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.7998572Z   token: ***
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.7999633Z   update-environment: true
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.8000838Z   allow-prereleases: false
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.8002007Z   freethreaded: false
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.8003274Z ##[endgroup]
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.9394789Z ##[group]Installed versions
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.9509641Z Successfully set up CPython (3.13.18)
+nodeenv (1.12.0)	Run actions/setup-python@v6	2026-11-30T15:46:17.9513134Z ##[endgroup]
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	﻿2026-11-30T15:46:17.9689041Z ##[group]Run bash node27-alpha/nodeenv.sh 1.12.0
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9690674Z ^[[36;1mbash node27-alpha/nodeenv.sh 1.12.0^[[0m
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9743731Z shell: /usr/bin/bash -e {0}
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9744864Z env:
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9746008Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9747908Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9750143Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9751848Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9753556Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9755603Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:17.9757964Z ##[endgroup]
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:21.1313267Z 
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:21.1313995Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:21.1314632Z [notice] To update, run: pip install --upgrade pip
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:21.2611822Z === python Python 3.13.18 nodeenv 1.12.0
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:21.2626489Z $ nodeenv --prebuilt /tmp/env-1.12.0-DEFAULT
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:25.7069502Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:25.7124003Z RESULT nodeenv=1.12.0 node=DEFAULT exit=0 installed=v26.13.1
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:25.7136918Z $ nodeenv --prebuilt --node=latest /tmp/env-1.12.0-latest
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:29.7895365Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:29.7948593Z RESULT nodeenv=1.12.0 node=latest exit=0 installed=v26.13.1
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:29.7963492Z $ nodeenv --prebuilt --node=lts /tmp/env-1.12.0-lts
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:33.8513981Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:33.8565494Z RESULT nodeenv=1.12.0 node=lts exit=0 installed=v26.13.1
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:33.8578730Z $ nodeenv --prebuilt --node=26.13.1 /tmp/env-1.12.0-26.13.1
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:37.9529038Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.12.0)	Run bash node27-alpha/nodeenv.sh 1.12.0	2026-11-30T15:46:37.9581748Z RESULT nodeenv=1.12.0 node=26.13.1 exit=0 installed=v26.13.1
+nodeenv (1.12.0)	Post Run actions/setup-python@v6	﻿2026-11-30T15:46:37.9702460Z Post job cleanup.
+nodeenv (1.12.0)	Post Run actions/checkout@v5	﻿2026-11-30T15:46:38.1225053Z Post job cleanup.
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2154789Z [command]/usr/bin/git version
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2202517Z git version 2.56.1
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2241993Z Temporarily overriding HOME='/home/runner/work/_temp/28ea00fe-8b4b-48c0-85f3-aeb702ac53af' before making global git config changes
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2243769Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2247829Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2291180Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2328930Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2660782Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2694104Z http.https://github.com/.extraheader
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2717245Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.2758885Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.3174064Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.12.0)	Post Run actions/checkout@v5	2026-11-30T15:46:38.3249081Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.12.0)	Complete job	﻿2026-11-30T15:46:38.3690056Z Cleaning up orphan processes
+nodeenv (1.11.1)	Set up job	﻿2026-11-30T15:46:15.0451960Z Current runner version: '2.338.2'
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0477177Z ##[group]Runner Image Provisioner
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0478283Z Hosted Compute Agent
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0478883Z Version: 20261111.635
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0479939Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0480801Z Build Date: 2026-11-11T01:49:01Z
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0481481Z Worker ID: {6d59928f-4016-4602-8102-4b65bd957455}
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0482267Z Region: eastus
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0482851Z Cloud: Azure
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0483384Z ##[endgroup]
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0484932Z ##[group]Operating System
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0485584Z Ubuntu
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0486164Z 26.04.1
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0486692Z LTS
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0487238Z ##[endgroup]
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0487868Z ##[group]Runner Image
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0488467Z Image: ubuntu-26.04
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0489369Z Version: 20261122.9.1
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0490523Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0492275Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0493243Z ##[endgroup]
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0494731Z ##[group]GITHUB_TOKEN Permissions
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0496930Z Contents: read
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0497615Z Metadata: read
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0498192Z Packages: read
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0498739Z ##[endgroup]
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0501602Z Secret source: Actions
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0502634Z Cache mode: write
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0503789Z Prepare workflow directory
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0828858Z Prepare all required actions
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.0875611Z Getting action download info
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.2728214Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.3615574Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+nodeenv (1.11.1)	Set up job	2026-11-30T15:46:15.5368669Z Complete job name: nodeenv (1.11.1)
+nodeenv (1.11.1)	Run actions/checkout@v5	﻿2026-11-30T15:46:15.6255695Z ##[group]Run actions/checkout@v5
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6256614Z with:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6257081Z   repository: nils44344/nk-repro
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6261090Z   token: ***
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6261545Z   ssh-strict: true
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6261994Z   ssh-user: git
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6262466Z   persist-credentials: true
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6262964Z   clean: true
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6263430Z   sparse-checkout-cone-mode: true
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6263968Z   fetch-depth: 1
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6264415Z   fetch-tags: false
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6264874Z   show-progress: true
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6265340Z   lfs: false
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6265756Z   submodules: false
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6266219Z   set-safe-directory: true
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6266736Z   allow-unsafe-pr-checkout: false
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.6267510Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9292416Z Syncing repository: nils44344/nk-repro
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9295778Z ##[group]Getting Git version info
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9296965Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9298350Z [command]/usr/bin/git version
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9299334Z git version 2.56.1
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9320728Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9334950Z Temporarily overriding HOME='/home/runner/work/_temp/a39089d4-fcb1-4f93-ae49-299746dd0d70' before making global git config changes
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9337658Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9341826Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9410827Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9414086Z ##[group]Initializing the repository
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9419474Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9539243Z hint: Using 'master' as the name for the initial branch. This default branch name
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9541154Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9542820Z hint: to use in all of your new repositories, which will suppress this warning,
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9543942Z hint: call:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9544754Z hint:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9545515Z hint: 	git config --global init.defaultBranch <name>
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9546352Z hint:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9547171Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9548660Z hint: 'development'. The just-created branch can be renamed via this command:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9549988Z hint:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9550603Z hint: 	git branch -m <name>
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9551325Z hint:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9552725Z hint: Disable this message with "git config set advice.defaultBranchName false"
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9555148Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9569372Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9626681Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9628338Z ##[group]Disabling automatic garbage collection
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9631337Z [command]/usr/bin/git config --local gc.auto 0
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9690504Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9691422Z ##[group]Setting up auth
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9692238Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:15.9728577Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.0258075Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.0312012Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.0607575Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.0654253Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.0954259Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.1009672Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.1010775Z ##[group]Fetching the repository
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.1025853Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7:refs/remotes/origin/main
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4388419Z From https://github.com/nils44344/nk-repro
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4390289Z  * [new ref]         ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7 -> origin/main
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4394442Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4395906Z ##[group]Determining the checkout info
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4397443Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4403686Z [command]/usr/bin/git sparse-checkout disable
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4463018Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4495492Z ##[group]Checking out the ref
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.4499707Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.5132628Z Switched to a new branch 'main'
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.5137073Z branch 'main' set up to track 'origin/main'.
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.5147447Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.5200197Z [command]/usr/bin/git log -1 --format=%H
+nodeenv (1.11.1)	Run actions/checkout@v5	2026-11-30T15:46:16.5227614Z ecf3e64313563d5bccb8b8ec2cd40e2b4650dac7
+nodeenv (1.11.1)	Run actions/setup-python@v6	﻿2026-11-30T15:46:16.5567486Z ##[group]Run actions/setup-python@v6
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5568294Z with:
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5568830Z   python-version: 3.13
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5569618Z   check-latest: false
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5574831Z   token: ***
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5575390Z   update-environment: true
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5576059Z   allow-prereleases: false
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5576710Z   freethreaded: false
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.5577516Z ##[endgroup]
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.6934719Z ##[group]Installed versions
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.7052964Z Successfully set up CPython (3.13.18)
+nodeenv (1.11.1)	Run actions/setup-python@v6	2026-11-30T15:46:16.7054937Z ##[endgroup]
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	﻿2026-11-30T15:46:16.7256862Z ##[group]Run bash node27-alpha/nodeenv.sh 1.11.1
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7257874Z ^[[36;1mbash node27-alpha/nodeenv.sh 1.11.1^[[0m
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7491273Z shell: /usr/bin/bash -e {0}
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7492055Z env:
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7492757Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7493949Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7495132Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7496180Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7497232Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7498308Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:16.7499385Z ##[endgroup]
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:21.4099234Z 
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:21.4100067Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:21.4100728Z [notice] To update, run: pip install --upgrade pip
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:21.5296450Z === python Python 3.13.18 nodeenv 1.11.1
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:21.5310189Z $ nodeenv --prebuilt /tmp/env-1.11.1-DEFAULT
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:25.4826407Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:25.4878244Z RESULT nodeenv=1.11.1 node=DEFAULT exit=0 installed=v26.13.1
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:25.4890989Z $ nodeenv --prebuilt --node=latest /tmp/env-1.11.1-latest
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:29.5784905Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:29.5835996Z RESULT nodeenv=1.11.1 node=latest exit=0 installed=v26.13.1
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:29.5848178Z $ nodeenv --prebuilt --node=lts /tmp/env-1.11.1-lts
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:33.5819873Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:33.5870878Z RESULT nodeenv=1.11.1 node=lts exit=0 installed=v26.13.1
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:33.5883773Z $ nodeenv --prebuilt --node=26.13.1 /tmp/env-1.11.1-26.13.1
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:37.4728632Z  * Install prebuilt node (26.13.1) ..... done.
+nodeenv (1.11.1)	Run bash node27-alpha/nodeenv.sh 1.11.1	2026-11-30T15:46:37.4781134Z RESULT nodeenv=1.11.1 node=26.13.1 exit=0 installed=v26.13.1
+nodeenv (1.11.1)	Post Run actions/setup-python@v6	﻿2026-11-30T15:46:37.4902204Z Post job cleanup.
+nodeenv (1.11.1)	Post Run actions/checkout@v5	﻿2026-11-30T15:46:37.6394230Z Post job cleanup.
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7316133Z [command]/usr/bin/git version
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7365155Z git version 2.56.1
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7411638Z Temporarily overriding HOME='/home/runner/work/_temp/da138c77-bdc8-4373-9500-562644230091' before making global git config changes
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7422397Z Adding repository directory to the temporary git global config as a safe directory
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7423993Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7468506Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7508822Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7844328Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7875877Z http.https://github.com/.extraheader
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7902383Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.7952987Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.8284507Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+nodeenv (1.11.1)	Post Run actions/checkout@v5	2026-11-30T15:46:37.8328558Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+nodeenv (1.11.1)	Complete job	﻿2026-11-30T15:46:37.8774124Z Cleaning up orphan processes
+setup-node (26)	Set up job	﻿2026-11-30T15:46:15.3011135Z Current runner version: '2.338.2'
+setup-node (26)	Set up job	2026-11-30T15:46:15.3032398Z ##[group]Runner Image Provisioner
+setup-node (26)	Set up job	2026-11-30T15:46:15.3033023Z Hosted Compute Agent
+setup-node (26)	Set up job	2026-11-30T15:46:15.3033392Z Version: 20261111.635
+setup-node (26)	Set up job	2026-11-30T15:46:15.3033831Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node (26)	Set up job	2026-11-30T15:46:15.3034285Z Build Date: 2026-11-11T01:49:01Z
+setup-node (26)	Set up job	2026-11-30T15:46:15.3034737Z Worker ID: {8f81ee6d-766f-447b-928d-7cabb7a48a9f}
+setup-node (26)	Set up job	2026-11-30T15:46:15.3035252Z Region: southcentralus
+setup-node (26)	Set up job	2026-11-30T15:46:15.3035616Z Cloud: Azure
+setup-node (26)	Set up job	2026-11-30T15:46:15.3036000Z ##[endgroup]
+setup-node (26)	Set up job	2026-11-30T15:46:15.3036832Z ##[group]Operating System
+setup-node (26)	Set up job	2026-11-30T15:46:15.3037261Z Ubuntu
+setup-node (26)	Set up job	2026-11-30T15:46:15.3037647Z 26.04.1
+setup-node (26)	Set up job	2026-11-30T15:46:15.3037973Z LTS
+setup-node (26)	Set up job	2026-11-30T15:46:15.3038330Z ##[endgroup]
+setup-node (26)	Set up job	2026-11-30T15:46:15.3038693Z ##[group]Runner Image
+setup-node (26)	Set up job	2026-11-30T15:46:15.3039114Z Image: ubuntu-26.04
+setup-node (26)	Set up job	2026-11-30T15:46:15.3039533Z Version: 20261122.9.1
+setup-node (26)	Set up job	2026-11-30T15:46:15.3040168Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node (26)	Set up job	2026-11-30T15:46:15.3041259Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node (26)	Set up job	2026-11-30T15:46:15.3042020Z ##[endgroup]
+setup-node (26)	Set up job	2026-11-30T15:46:15.3043408Z ##[group]GITHUB_TOKEN Permissions
+setup-node (26)	Set up job	2026-11-30T15:46:15.3044999Z Contents: read
+setup-node (26)	Set up job	2026-11-30T15:46:15.3045564Z Metadata: read
+setup-node (26)	Set up job	2026-11-30T15:46:15.3046015Z Packages: read
+setup-node (26)	Set up job	2026-11-30T15:46:15.3046459Z ##[endgroup]
+setup-node (26)	Set up job	2026-11-30T15:46:15.3048102Z Secret source: Actions
+setup-node (26)	Set up job	2026-11-30T15:46:15.3049091Z Cache mode: write
+setup-node (26)	Set up job	2026-11-30T15:46:15.3049683Z Prepare workflow directory
+setup-node (26)	Set up job	2026-11-30T15:46:15.3292998Z Prepare all required actions
+setup-node (26)	Set up job	2026-11-30T15:46:15.3329612Z Getting action download info
+setup-node (26)	Set up job	2026-11-30T15:46:15.5483169Z Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node (26)	Set up job	2026-11-30T15:46:15.7493063Z Complete job name: setup-node (26)
+setup-node (26)	preinstalled node	﻿2026-11-30T15:46:15.8117737Z ##[group]Run echo "PREINSTALLED $(node -v)"
+setup-node (26)	preinstalled node	2026-11-30T15:46:15.8118225Z ^[[36;1mecho "PREINSTALLED $(node -v)"^[[0m
+setup-node (26)	preinstalled node	2026-11-30T15:46:15.8149309Z shell: /usr/bin/bash -e {0}
+setup-node (26)	preinstalled node	2026-11-30T15:46:15.8149768Z ##[endgroup]
+setup-node (26)	preinstalled node	2026-11-30T15:46:15.8695724Z PREINSTALLED v24.22.3
+setup-node (26)	Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:15.8846220Z ##[group]Run actions/setup-node@v7.1.0
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.8846628Z with:
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.8846886Z   node-version: 26
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.8847163Z   check-latest: false
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.8849406Z   token: ***
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.8849678Z   package-manager-cache: true
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:15.8849983Z ##[endgroup]
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.1555537Z Found in cache @ /opt/hostedtoolcache/node/26.13.1/x64
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.2303596Z ##[group]Environment details
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.4868737Z node: v26.13.1
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.4869282Z npm: 11.20.0
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.4869553Z yarn: 1.22.22
+setup-node (26)	Run actions/setup-node@v7.1.0	2026-11-30T15:46:16.4870519Z ##[endgroup]
+setup-node (26)	result	﻿2026-11-30T15:46:16.5028124Z ##[group]Run echo "RESULT setup-node node-version=26 node=$(node -v) npm=$(npm -v)"
+setup-node (26)	result	2026-11-30T15:46:16.5028794Z ^[[36;1mecho "RESULT setup-node node-version=26 node=$(node -v) npm=$(npm -v)"^[[0m
+setup-node (26)	result	2026-11-30T15:46:16.5059895Z shell: /usr/bin/bash -e {0}
+setup-node (26)	result	2026-11-30T15:46:16.5060225Z ##[endgroup]
+setup-node (26)	result	2026-11-30T15:46:16.5824051Z RESULT setup-node node-version=26 node=v26.13.1 npm=11.20.0
+setup-node (26)	Post Run actions/setup-node@v7.1.0	﻿2026-11-30T15:46:16.5904755Z Post job cleanup.
+setup-node (26)	Complete job	﻿2026-11-30T15:46:16.6884556Z Cleaning up orphan processes
+setup-node (lts/*)	UNKNOWN STEP	﻿2026-11-30T15:46:16.0608411Z Current runner version: '2.338.2'
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0636675Z ##[group]Runner Image Provisioner
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0637613Z Hosted Compute Agent
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0638355Z Version: 20261111.635
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0639099Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0639860Z Build Date: 2026-11-11T01:49:01Z
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0640647Z Worker ID: {7aa50643-cfb7-4c73-a27f-d2aebeffe06f}
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0641399Z Region: westus
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0641995Z Cloud: Azure
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0642626Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0644558Z ##[group]Operating System
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0645507Z Ubuntu
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0646111Z 26.04.1
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0646622Z LTS
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0647237Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0647815Z ##[group]Runner Image
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0648481Z Image: ubuntu-26.04
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0649100Z Version: 20261122.9.1
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0650579Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0652213Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0653247Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0654588Z ##[group]GITHUB_TOKEN Permissions
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0657521Z Contents: read
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0658195Z Metadata: read
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0658812Z Packages: read
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0659469Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0662033Z Secret source: Actions
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0663735Z Cache mode: write
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.0664696Z Prepare workflow directory
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.1080920Z Prepare all required actions
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.1139390Z Getting action download info
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.4474269Z Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.7202917Z Complete job name: setup-node (lts/*)
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.8156370Z ##[group]Run echo "PREINSTALLED $(node -v)"
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.8157161Z ^[[36;1mecho "PREINSTALLED $(node -v)"^[[0m
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.8196948Z shell: /usr/bin/bash -e {0}
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.8197818Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9702430Z PREINSTALLED v24.22.3
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9944058Z ##[group]Run actions/setup-node@v7.1.0
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9944760Z with:
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9945495Z   node-version: lts/*
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9946009Z   check-latest: false
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9949670Z   token: ***
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9950142Z   package-manager-cache: true
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:16.9950676Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:17.6787966Z Attempt to resolve LTS alias from manifest...
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.4771692Z Found in cache @ /opt/hostedtoolcache/node/26.13.1/x64
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.5433667Z ##[group]Environment details
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9033443Z node: v26.13.1
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9034082Z npm: 11.20.0
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9034520Z yarn: 1.22.22
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9036308Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9261828Z ##[group]Run echo "RESULT setup-node node-version=lts/* node=$(node -v) npm=$(npm -v)"
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9262595Z ^[[36;1mecho "RESULT setup-node node-version=lts/* node=$(node -v) npm=$(npm -v)"^[[0m
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9300779Z shell: /usr/bin/bash -e {0}
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:18.9301121Z ##[endgroup]
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:19.0308808Z RESULT setup-node node-version=lts/* node=v26.13.1 npm=11.20.0
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:19.0418110Z Post job cleanup.
+setup-node (lts/*)	UNKNOWN STEP	2026-11-30T15:46:19.1869714Z Cleaning up orphan processes
