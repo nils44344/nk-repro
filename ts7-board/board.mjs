@@ -132,7 +132,9 @@ function install(proj, dir, ts) {
   pkg.devDependencies = { ...(pkg.devDependencies || {}), typescript: ts };
   fs.writeFileSync(pj, JSON.stringify(pkg, null, 2));
   let r = run(`npm install ${Q}`, dir, 300);
-  const res = { strict: r.code === 0 ? "ok" : "refused", error: r.code === 0 ? null : r.timedOut ? "npm install timed out" : firstError(r.out),
+  // npm's useful line is "peer typescript@"<range>" from <package>@<version>", not its first "code ERESOLVE" line.
+  const peer = (r.out.match(/peer typescript@("[^"]*"|\S+) from \S+/) || [])[0];
+  const res = { strict: r.code === 0 ? "ok" : "refused", error: r.code === 0 ? null : r.timedOut ? "npm install timed out" : peer || firstError(r.out),
     method: "npm install", secs: r.secs };
   for (const flag of ["--force", "--legacy-peer-deps"]) {
     if (r.code === 0) break;
@@ -140,7 +142,7 @@ function install(proj, dir, ts) {
     fs.rmSync(path.join(dir, "package-lock.json"), { force: true });
     r = run(`npm install ${flag} ${Q}`, dir, 240);
     res.method = `npm install ${flag}`;
-    res.secs += r.secs;
+    res.secs = Math.round((res.secs + r.secs) * 10) / 10;
   }
   const got = pkgJson(dir, "typescript")?.version;
   if (r.code !== 0 || got !== ts) res.fail = r.timedOut ? "npm install timed out" : r.code !== 0 ? firstError(r.out) : `installed typescript ${got}`;

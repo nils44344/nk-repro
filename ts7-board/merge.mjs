@@ -173,7 +173,11 @@ function readme(L) {
     "- **The control column must pass.** A row that fails on TypeScript 6 is a broken test project, not a TypeScript 7 result; " +
     "`control_ok` in latest.json says which.",
     "- ts-morph bundles its own TypeScript, so its row should pass everywhere; it is here because the posts list it.",
-    "- `Jest with jest.config.ts` runs a plain JavaScript test: it shows only whether Jest can read a TypeScript config file.", "",
+    "- `Jest with jest.config.ts` runs a plain JavaScript test: it shows only whether Jest can read a TypeScript config file. " +
+    "Jest 30 tries Node's own type stripping first and falls back to ts-node only if that fails, so this row passes on " +
+    "TypeScript 7 in a package without `\"type\": \"commonjs\"`. With that field (which `npm init -y` writes on npm 11) and " +
+    "`export default` in the config, Node's attempt fails, Jest falls back to ts-node, and ts-node crashes on TypeScript 7 " +
+    "(seen in a trial run of this board).", "",
     "## Method", "",
     "- One GitHub Actions job per group (tools, Next.js, Angular + NestJS, Vue + Nuxt + SvelteKit + Astro) on `ubuntu-latest`, " +
     "Node LTS (`lts/*`) and the npm that ships with it.",
