@@ -1,0 +1,88 @@
+name: gradle-java25-ubuntu2604
+on: workflow_dispatch
+
+jobs:
+  # A real Gradle 8.5 wrapper (gradlew + gradle-wrapper.jar), generated on ubuntu-24.04 (default JDK 17).
+  prep:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: generate 8.5 wrapper
+        run: |
+          java -version 2>&1
+          curl -sSLo /tmp/g.zip https://services.gradle.org/distributions/gradle-8.5-bin.zip
+          unzip -q /tmp/g.zip -d /tmp
+          cd gradle-java25-ubuntu2604/project
+          /tmp/gradle-8.5/bin/gradle wrapper --gradle-version 8.5 --no-daemon -q
+          cat gradle/wrapper/gradle-wrapper.properties
+          ls -la . gradle/wrapper
+      - uses: actions/upload-artifact@v7
+        with:
+          name: project
+          path: gradle-java25-ubuntu2604/project
+
+  # Cases: Gradle versions x runner labels, no setup-java (the image default JDK).
+  cases:
+    needs: prep
+    name: cases ${{ matrix.os }} gradle ${{ matrix.gv }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-26.04, ubuntu-24.04]
+        gv: ['8.5', '8.10.2', '8.14.3', '8.14.8', '9.0.0', '9.1.0', '9.9.3']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: project, path: work }
+      - run: bash gradle-java25-ubuntu2604/run.sh "cases-${{ matrix.os }}" "${{ matrix.gv }}"
+
+  # Fix 1: actions/setup-java (temurin) 17 or 21 on ubuntu-latest, old wrapper unchanged.
+  fix-setup-java:
+    needs: prep
+    name: setup-java ${{ matrix.java }} gradle ${{ matrix.gv }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        java: ['17', '21']
+        gv: ['8.5', '8.14.3']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: project, path: work }
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - run: bash gradle-java25-ubuntu2604/run.sh "setup-java-${{ matrix.java }}" "${{ matrix.gv }}"
+
+  # Variants on ubuntu-latest with Gradle 8.5 and no setup-java:
+  #  jdk17env  = JAVA_HOME pointed at the image's JAVA_HOME_17_X64 (if the image has one)
+  #  toolchain = java { toolchain { languageVersion = 17 } } in build.gradle (expected NOT to help)
+  #  kts       = Kotlin DSL build.gradle.kts instead of Groovy build.gradle
+  variants:
+    needs: prep
+    name: variant ${{ matrix.v }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        v: [jdk17env, toolchain, kts]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: project, path: work }
+      - name: variant
+        run: |
+          case "${{ matrix.v }}" in
+            jdk17env)
+              if [ -n "${JAVA_HOME_17_X64:-}" ]; then echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"; echo "PATH_PREPEND=$JAVA_HOME_17_X64/bin" >> "$GITHUB_ENV"; echo "using $JAVA_HOME_17_X64"; else echo "NO JAVA_HOME_17_X64 on this image"; fi ;;
+            toolchain)
+              printf '\njava {\n    toolchain {\n        languageVersion = JavaLanguageVersion.of(17)\n    }\n}\n' >> work/build.gradle; cat work/build.gradle ;;
+            kts)
+              rm work/build.gradle; printf 'plugins {\n    java\n}\n' > work/build.gradle.kts; cat work/build.gradle.kts ;;
+          esac
+      - run: |
+          [ -n "${PATH_PREPEND:-}" ] && export PATH="$PATH_PREPEND:$PATH"
+          bash gradle-java25-ubuntu2604/run.sh "variant-${{ matrix.v }}" 8.5
