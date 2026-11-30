@@ -1,0 +1,96 @@
+# TypeScript 7 readiness board: every tool and framework the blog's TypeScript 7 posts tested, run daily on the newest
+# TypeScript 6 (control), TypeScript 7 `latest`, the 7.x beta/rc and the `next` nightly. Results are committed to
+# ts7-board/ (latest.json, README.md, CHANGES.md).
+# The test jobs install and run third-party packages, so they get a read-only token and no credentials; only the
+# publish job can write, and it only reads the JSON the test jobs produced.
+# Schedule: off the top of the hour, like py315-board (30 20), because GitHub drops or delays :00 schedules under load.
+name: ts7-board
+
+on:
+  schedule:
+    - cron: '50 20 * * *'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Trial run, nothing is published: comma-separated row or project ids, or all'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ts7-board
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: ${{ !inputs.only }}
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [tools, next, ng-nest, vue-family]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - run: node ts7-board/board.mjs --group ${{ matrix.group }} --out board-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ts7-${{ matrix.group }}
+          path: board-out/*.json
+          retention-days: 14
+
+  trial:
+    if: ${{ inputs.only }}
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [tools, next, ng-nest, vue-family]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - run: node ts7-board/board.mjs --group ${{ matrix.group }} --only "$ONLY" --out board-out
+        env:
+          ONLY: ${{ inputs.only }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trial-${{ matrix.group }}
+          path: board-out/*.json
+          retention-days: 3
+          if-no-files-found: ignore
+
+  publish:
+    needs: test
+    if: ${{ !cancelled() && !inputs.only }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ts7-*
+          path: board-in
+          merge-multiple: true
+      - run: node ts7-board/merge.mjs board-in
+      - name: Commit the results
+        run: |
+          git config user.name "nk-board"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ts7-board/latest.json ts7-board/README.md ts7-board/CHANGES.md
+          git diff --cached --quiet && exit 0
+          git commit -m "ts7-board: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push && exit 0; sleep 5; done
+          exit 1
