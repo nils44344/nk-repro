@@ -1,0 +1,83 @@
+name: node27-alpha
+on:
+  workflow_dispatch:
+jobs:
+  setup-node:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        spec: ['latest', 'current', 'node', 'lts/*', '26']
+    steps:
+      - name: preinstalled node
+        run: echo "PREINSTALLED $(node -v)"
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: ${{ matrix.spec }}
+      - name: result
+        run: echo "RESULT setup-node node-version=${{ matrix.spec }} node=$(node -v) npm=$(npm -v)"
+  nodeenv:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        nv: ['1.10.0', '1.11.0', '1.11.1', '1.12.0']
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - run: bash node27-alpha/nodeenv.sh ${{ matrix.nv }}
+  pyright:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - run: bash node27-alpha/pyright.sh 1.10.0 ''
+      - run: bash node27-alpha/pyright.sh 1.10.0 lts
+      - run: bash node27-alpha/pyright.sh 1.10.0 26.13.1
+      - run: bash node27-alpha/pyright.sh 1.10.0 '' nodejs
+      - run: bash node27-alpha/pyright.sh 1.12.0 ''
+  pre-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - name: remove system node so pre-commit builds a nodeenv
+        run: |
+          echo "system node before: $(command -v node) $(node -v)"
+          sudo rm -f "$(command -v node)" "$(command -v npm)" "$(command -v npx)"
+          hash -r; command -v node || echo "no node on PATH"
+          echo "RMNODE=1" >> "$GITHUB_ENV"
+      - run: |
+          sudo rm -f "$(command -v node)" "$(command -v npm)" 2>/dev/null; hash -r
+          bash node27-alpha/precommit.sh 1.10.0 ''
+      - run: |
+          hash -r
+          bash node27-alpha/precommit.sh 1.10.0 lts
+      - run: bash node27-alpha/precommit.sh 1.10.0 26.13.1
+      - run: bash node27-alpha/precommit.sh 1.12.0 ''
+  nvm-and-n:
+    runs-on: ubuntu-latest
+    steps:
+      - name: nvm v0.41.0
+        run: |
+          export NVM_DIR="$HOME/.nvm-test"; mkdir -p "$NVM_DIR"
+          curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | PROFILE=/dev/null bash >/dev/null
+          . "$NVM_DIR/nvm.sh"; echo "nvm $(nvm --version)"
+          echo '$ nvm ls-remote | tail -n 3'; nvm ls-remote --no-colors | tail -n 3
+          echo '$ nvm version-remote node'; nvm version-remote node
+          echo '$ nvm install node'; nvm install node 2>&1 | tail -n 5
+          echo "RESULT nvm install node -> $(node -v)"
+          echo '$ nvm install --lts'; nvm install --lts 2>&1 | tail -n 3
+          echo "RESULT nvm install --lts -> $(node -v)"
+      - name: n v12.0.0
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/tj/n/v12.0.0/bin/n -o /tmp/n; chmod +x /tmp/n
+          export N_PREFIX="$HOME/n-test"; echo "n $(/tmp/n --version)"
+          echo '$ n lsr latest'; /tmp/n lsr latest
+          echo '$ n lsr current'; /tmp/n lsr current
+          echo '$ n install latest'; /tmp/n install latest 2>&1 | tail -n 5
+          echo "RESULT n install latest -> $($N_PREFIX/bin/node -v)"
+          echo '$ n lsr lts'; /tmp/n lsr lts
