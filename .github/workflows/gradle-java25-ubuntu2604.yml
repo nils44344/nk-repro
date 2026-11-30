@@ -1,5 +1,12 @@
 name: gradle-java25-ubuntu2604
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: 'full = all cases; patch = only the 8.13 / 8.14.x patch sweep on ubuntu-latest'
+        default: full
+        type: choice
+        options: [full, patch]
 
 jobs:
   # A real Gradle 8.5 wrapper (gradlew + gradle-wrapper.jar), generated on ubuntu-24.04 (default JDK 17).
@@ -24,6 +31,7 @@ jobs:
   # Cases: Gradle versions x runner labels, no setup-java (the image default JDK).
   cases:
     needs: prep
+    if: inputs.set != 'patch'
     name: cases ${{ matrix.os }} gradle ${{ matrix.gv }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -40,6 +48,7 @@ jobs:
   # Fix 1: actions/setup-java (temurin) 17 or 21 on ubuntu-latest, old wrapper unchanged.
   fix-setup-java:
     needs: prep
+    if: inputs.set != 'patch'
     name: setup-java ${{ matrix.java }} gradle ${{ matrix.gv }}
     runs-on: ubuntu-latest
     strategy:
@@ -63,6 +72,7 @@ jobs:
   #  kts       = Kotlin DSL build.gradle.kts instead of Groovy build.gradle
   variants:
     needs: prep
+    if: inputs.set != 'patch'
     name: variant ${{ matrix.v }}
     runs-on: ubuntu-latest
     strategy:
@@ -86,3 +96,19 @@ jobs:
       - run: |
           [ -n "${PATH_PREPEND:-}" ] && export PATH="$PATH_PREPEND:$PATH"
           bash gradle-java25-ubuntu2604/run.sh "variant-${{ matrix.v }}" 8.5
+
+  # Patch sweep: which 8.14.x is the first to run on the image default JDK 25 (no setup-java).
+  patch:
+    needs: prep
+    if: inputs.set == 'patch'
+    name: patch ubuntu-latest gradle ${{ matrix.gv }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        gv: ['8.13', '8.14', '8.14.3', '8.14.4', '8.14.5', '8.14.6', '8.14.7', '8.14.8']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: project, path: work }
+      - run: bash gradle-java25-ubuntu2604/run.sh "patch-ubuntu-latest" "${{ matrix.gv }}"
