@@ -1,0 +1,366 @@
+ubuntu-latest Node 24	Set up job	﻿2026-12-01T09:29:00.8066938Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {b5cbea09-b03b-4aff-8748-cfc236ca7840}
+Region: centralus
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261122.9.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+Complete job name: ubuntu-latest Node 24
+ubuntu-latest Node 24	Run actions/checkout@v5	﻿2026-12-01T09:29:01.5303088Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/home/runner/work/nk-repro/nk-repro'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/b9a56a82-f2a9-4473-8181-3be0bff7c81d' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+[command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +62d3ebb69238d42eebfd0fd13550a101c60570ed:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         62d3ebb69238d42eebfd0fd13550a101c60570ed -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+62d3ebb69238d42eebfd0fd13550a101c60570ed
+ubuntu-latest Node 24	Run actions/setup-node@v4	﻿2026-12-01T09:29:02.7899993Z ##[group]Run actions/setup-node@v4
+with:
+  node-version: 24
+  always-auth: false
+  check-latest: false
+  token: ***
+##[endgroup]
+Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+(node:2175) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+##[group]Environment details
+node: v24.22.3
+npm: 11.19.1
+yarn: 1.22.22
+##[endgroup]
+ubuntu-latest Node 24	Run lsb_release -ds; node -v; npm -v	﻿2026-12-01T09:29:03.2828116Z ##[group]Run lsb_release -ds; node -v; npm -v
+^[[36;1mlsb_release -ds; node -v; npm -v^[[0m
+shell: /usr/bin/bash -e {0}
+##[endgroup]
+Ubuntu 26.04.1 LTS
+v24.22.3
+11.19.1
+ubuntu-latest Node 24	Run bash nestjs-ts7/cases.sh	﻿2026-12-01T09:29:03.3946211Z ##[group]Run bash nestjs-ts7/cases.sh
+^[[36;1mbash nestjs-ts7/cases.sh^[[0m
+shell: /usr/bin/bash -e {0}
+##[endgroup]
+===== node v24.22.3, npm 11.19.1
+$ npm view typescript dist-tags
+{
+  dev: '3.9.4',
+  'tag-for-publishing-older-releases': '4.1.6',
+  insiders: '4.6.2-insiders.20220225',
+  rc: '7.0.1-rc',
+  latest: '7.0.2',
+  beta: '7.1.0-beta',
+  next: '7.1.0-dev.20261201.1'
+}
+$ npm view @nestjs/cli version
+12.0.15
+nest new exit=0
+                                         
+                   ^[[1m🍷  Donate:^[[22m ^[[4mhttps://opencollective.com/nest^[[24m
+                                         
+as generated: {"typescript":"^6.0.2","cli":"^12.0.0","core":"^12.0.1"}
+
+----- CASE as-generated
+$ npx tsc -v
+Version 6.0.3
+exit=0
+$ npx nest build
+exit=0
+built entry: dist/main.js
+GET / -> Hello World!
+^[[32m[Nest] 2436  - ^[[39m12/01/2026, 9:29:28 AM ^[[32m    LOG^[[39m ^[[38;5;3m[NestApplication] ^[[39m^[[32mNest application successfully started^[[39m^[[38;5;3m +1ms^[[39m
+$ npm test
+^[[2m Test Files ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m      Tests ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m   Start at ^[[22m 09:29:33
+^[[2m   Duration ^[[22m 358ms^[[2m (transform 29ms, setup 0ms, import 205ms, tests 47ms, environment 0ms)^[[22m
+exit=0
+$ npm run test:e2e
+^[[2m Test Files ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m      Tests ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m   Start at ^[[22m 09:29:34
+^[[2m   Duration ^[[22m 511ms^[[2m (transform 49ms, setup 0ms, import 320ms, tests 87ms, environment 0ms)^[[22m
+exit=0
+
+----- CASE ts7
+$ npm i -D typescript@7 --no-audit --no-fund
+npm error   dev @nestjs/schematics@"^12.0.0" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/runner/.npm/_logs/2026-12-01T09_29_35_616Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T09_29_35_616Z-debug-0.log
+exit=1
+$ npx tsc -v
+Version 6.0.3
+exit=0
+$ npx nest build
+exit=0
+$ npx nest build --webpack
+^[[48;2;210;0;75m^[[1m^[[38;2;0;0;0m Error ^[[39m^[[22m^[[49m The webpack compiler does not support ESM projects ("type": "module" in package.json). Please use rspack instead by setting "builder": "rspack" in your nest-cli.json compilerOptions, or use --builder rspack on the command line.
+exit=1
+$ npx tsc -p tsconfig.build.json
+exit=0
+built entry: dist/main.js
+GET / -> Hello World!
+^[[32m[Nest] 2655  - ^[[39m12/01/2026, 9:29:40 AM ^[[32m    LOG^[[39m ^[[38;5;3m[NestApplication] ^[[39m^[[32mNest application successfully started^[[39m^[[38;5;3m +0ms^[[39m
+$ npm test
+> base@0.0.1 test
+> vitest run
+^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.12 ^[[39m^[[90m/tmp/nest/ts7^[[39m
+ ^[[32m✓^[[39m src/app.controller.spec.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 48^[[2mms^[[22m^[[39m
+^[[2m Test Files ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m      Tests ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m   Start at ^[[22m 09:29:45
+^[[2m   Duration ^[[22m 308ms^[[2m (transform 29ms, setup 0ms, import 173ms, tests 48ms, environment 0ms)^[[22m
+exit=0
+
+----- CASE ts7-swc
+$ npm i -D typescript@7 @swc/cli @swc/core --no-audit --no-fund
+npm error   dev @nestjs/schematics@"^12.0.0" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/runner/.npm/_logs/2026-12-01T09_29_46_305Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T09_29_46_305Z-debug-0.log
+exit=1
+$ npx tsc -v
+Version 6.0.3
+exit=0
+$ npx nest build -b swc
+^[[48;2;210;0;75m^[[1m^[[38;2;0;0;0m Error ^[[39m^[[22m^[[49m Failed to load "@swc/cli" and/or "@swc/core" required packages. Please, make sure to install them as development dependencies.
+exit=1
+find: ‘dist’: No such file or directory
+built entry: 
+START: no main.js
+$ npx nest build -b swc --type-check
+- ^[[46m^[[1m TSC ^[[22m^[[49m^[[36m Initializing type checker...^[[39m
+^[[32m✔^[[39m ^[[46m^[[1m TSC ^[[22m^[[49m^[[36m Initializing type checker...^[[39m
+^[[48;2;210;0;75m^[[1m^[[38;2;0;0;0m Error ^[[39m^[[22m^[[49m Failed to load "@swc/cli" and/or "@swc/core" required packages. Please, make sure to install them as development dependencies.
+exit=1
+$ npx tsc --noEmit -p tsconfig.json
+exit=0
+
+----- CASE ts7-swc-jest
+$ npm i -D typescript@7 @swc/core @swc/jest --no-audit --no-fund
+npm error   dev @nestjs/schematics@"^12.0.0" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/runner/.npm/_logs/2026-12-01T09_29_51_862Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T09_29_51_862Z-debug-0.log
+exit=1
+[eval]:1
+const fs=require('fs');const p=require('./package.json');p.jest.transform={'^.+\.(t|j)s$':'@swc/jest'};fs.writeFileSync('package.json',JSON.stringify(p,null,2))
+                                                                         ^
+
+TypeError: Cannot set properties of undefined (setting 'transform')
+    at [eval]:1:74
+    at runScriptInThisContext (node:internal/vm:219:10)
+    at node:internal/process/execution:451:12
+    at [eval]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:449:60)
+    at evalFunction (node:internal/process/execution:283:30)
+    at evalTypeScript (node:internal/process/execution:295:3)
+    at node:internal/main/eval_string:71:3
+
+Node.js v24.22.3
+$ npm test
+^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.12 ^[[39m^[[90m/tmp/nest/ts7-swc-jest^[[39m
+ ^[[32m✓^[[39m src/app.controller.spec.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 48^[[2mms^[[22m^[[39m
+^[[2m Test Files ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m      Tests ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m   Start at ^[[22m 09:29:52
+^[[2m   Duration ^[[22m 359ms^[[2m (transform 29ms, setup 0ms, import 216ms, tests 48ms, environment 0ms)^[[22m
+exit=0
+node:fs:621
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open 'test/jest-e2e.json'
+    at Object.openSync (node:fs:621:18)
+    at Object.readFileSync (node:fs:487:35)
+    at [eval]:1:75
+    at runScriptInThisContext (node:internal/vm:219:10)
+    at node:internal/process/execution:451:12
+    at [eval]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:449:60)
+    at evalFunction (node:internal/process/execution:283:30)
+    at evalTypeScript (node:internal/process/execution:295:3)
+    at node:internal/main/eval_string:71:3 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'test/jest-e2e.json'
+}
+
+Node.js v24.22.3
+$ npm run test:e2e
+^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.12 ^[[39m^[[90m/tmp/nest/ts7-swc-jest^[[39m
+ ^[[32m✓^[[39m test/app.e2e-spec.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 71^[[2mms^[[22m^[[39m
+^[[2m Test Files ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m      Tests ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m   Start at ^[[22m 09:29:53
+^[[2m   Duration ^[[22m 428ms^[[2m (transform 39ms, setup 0ms, import 261ms, tests 71ms, environment 0ms)^[[22m
+exit=0
+
+----- CASE ts-next
+$ npm i -D typescript@next @swc/cli @swc/core --no-audit --no-fund
+npm error   dev @nestjs/schematics@"^12.0.0" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/runner/.npm/_logs/2026-12-01T09_29_54_786Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T09_29_54_786Z-debug-0.log
+exit=1
+$ npx tsc -v
+Version 6.0.3
+exit=0
+$ npx nest build
+exit=0
+$ npx nest build -b swc
+^[[48;2;210;0;75m^[[1m^[[38;2;0;0;0m Error ^[[39m^[[22m^[[49m Failed to load "@swc/cli" and/or "@swc/core" required packages. Please, make sure to install them as development dependencies.
+exit=1
+find: ‘dist’: No such file or directory
+built entry: 
+START: no main.js
+
+----- CASE side-by-side
+$ npm i -D "@typescript/native@npm:typescript@7" "typescript@npm:@typescript/typescript6@^6.0.2" --no-audit --no-fund
+added 3 packages, and changed 1 package in 1s
+exit=0
+$ rm -rf node_modules && npm i --no-audit --no-fund
+added 340 packages in 2s
+exit=0
+$ npx tsc -v
+Version 7.0.2
+exit=0
+$ npx nest build
+exit=0
+built entry: dist/main.js
+GET / -> Hello World!
+^[[32m[Nest] 3141  - ^[[39m12/01/2026, 9:30:04 AM ^[[32m    LOG^[[39m ^[[38;5;3m[NestApplication] ^[[39m^[[32mNest application successfully started^[[39m^[[38;5;3m +1ms^[[39m
+$ npm test
+^[[2m Test Files ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m      Tests ^[[22m ^[[1m^[[32m1 passed^[[39m^[[22m^[[90m (1)^[[39m
+^[[2m   Start at ^[[22m 09:30:09
+^[[2m   Duration ^[[22m 383ms^[[2m (transform 32ms, setup 0ms, import 208ms, tests 68ms, environment 0ms)^[[22m
+exit=0
+===== END
+ubuntu-latest Node 24	Post Run actions/setup-node@v4	﻿2026-12-01T09:30:09.9609625Z Post job cleanup.
+(node:3197) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ubuntu-latest Node 24	Post Run actions/checkout@v5	﻿2026-12-01T09:30:10.0872207Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/a7ea3f31-4c28-4f60-a66f-c7379a9e6183' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ubuntu-latest Node 24	Complete job	﻿2026-12-01T09:30:10.3348710Z Cleaning up orphan processes
+##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
