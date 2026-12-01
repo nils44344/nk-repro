@@ -1,0 +1,53 @@
+name: openssl4-tlsv1
+on:
+  workflow_dispatch:
+
+jobs:
+  brew:
+    name: macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: runner
+        run: |
+          sw_vers; uname -m
+          echo "ImageOS=$ImageOS ImageVersion=$ImageVersion"
+          echo "\$ openssl version"; openssl version
+          brew --version | head -1
+      - name: install
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: |
+          brew install python@3.14 python@3.13 2>&1 | tail -5
+          brew info --json=v2 python@3.14 python@3.13 openssl@4 openssl@3 | python3 -c "import sys,json;[print(f['name'],f['installed'][0]['version'] if f['installed'] else '-', 'deps:', f['dependencies']) for f in json.load(sys.stdin)['formulae']]"
+          echo "\$ otool -L _ssl (3.14)"
+          otool -L $(brew --prefix python@3.14)/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_ssl*.so
+      - name: brew python@3.14
+        run: openssl4-tlsv1/cases.sh "$(brew --prefix python@3.14)/bin/python3.14" brew314
+      - name: brew python@3.13
+        run: openssl4-tlsv1/cases.sh "$(brew --prefix python@3.13)/bin/python3.13" brew313
+
+  setup-python:
+    name: macos-latest actions/setup-python 3.14
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        id: sp
+        with:
+          python-version: '3.14'
+      - name: setup-python 3.14
+        run: openssl4-tlsv1/cases.sh "${{ steps.sp.outputs.python-path }}" setuppy314
+
+  uv:
+    name: macos-latest uv-managed 3.14
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+      - name: uv python 3.14
+        run: |
+          uv --version
+          uv python install 3.14
+          openssl4-tlsv1/cases.sh "$(uv python find 3.14)" uv314
