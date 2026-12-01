@@ -1,0 +1,32 @@
+name: ansible-py315
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.15', '3.14']
+    name: ubuntu-latest Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: lsb_release -ds; python -VV
+      - run: ansible-py315/cases.sh py${{ matrix.python }}
+  uvtool:
+    name: ubuntu-latest uv tool install --python 3.14 (system default 3.15)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.15'
+      - uses: astral-sh/setup-uv@v6
+      - run: |
+          python -VV
+          uv tool install --python 3.14 "ansible-core==2.21.7"
+          ansible --version | head -8
+          ansible-playbook ansible-py315/play.yml | grep -E "msg|ok="

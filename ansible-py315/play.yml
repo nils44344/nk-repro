@@ -1,0 +1,7 @@
+- hosts: localhost
+  connection: local
+  gather_facts: true
+  tasks:
+    - name: say hello
+      ansible.builtin.debug:
+        msg: "ok on {{ ansible_python_version }}"
