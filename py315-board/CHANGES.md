@@ -2,6 +2,19 @@
 
 One line each time a package changes state on an operating system.
 
+## 2026-12-01
+
+- 2026-12-01 Windows: **lxml** fails-both -> ready (6.2.1)
+- 2026-12-01 Linux: **lxml** fails -> ready (6.2.1)
+- 2026-12-01 Windows: **python-docx** fails-both -> ready (1.2.0)
+- 2026-12-01 Linux: **python-docx** fails -> ready (1.2.0)
+- 2026-12-01 macOS: **python-docx** builds -> ready (1.2.0)
+- 2026-12-01 Windows: **python-pptx** fails-both -> ready (1.0.2)
+- 2026-12-01 Linux: **python-pptx** fails -> ready (1.0.2)
+- 2026-12-01 macOS: **python-pptx** builds -> ready (1.0.2)
+- 2026-12-01 Windows: **redshift-connector** fails-both -> ready (2.2.0)
+- 2026-12-01 Linux: **redshift-connector** fails -> ready (2.2.0)
+
 ## 2026-11-30
 
 - 2026-11-30 Windows: **lxml** ready -> fails-both (6.2.1)
