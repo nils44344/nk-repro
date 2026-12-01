@@ -2,7 +2,7 @@
 
 `npm error EBADDEVENGINES` from a `devEngines.packageManager` entry in package.json: (a) in `actions/setup-node`'s cache lookup (`npm config get cache`) when the bundled npm is older than the pinned one, (b) on `npx` / `npm exec` in a project that pins pnpm.
 
-Runs (December 1, 2026, UTC, `ubuntu-latest` = Ubuntu 26.04.1, `actions/setup-node@v7.1.0`): [46576444962](https://github.com/nils44344/nk-repro/actions/runs/46576444962) and [46576603919](https://github.com/nils44344/nk-repro/actions/runs/46576603919) (adds `package-manager-cache: false` and a second setup-node). Logs in [out/](out/). Projects: one folder per `devEngines` value, each with an empty package-lock.json.
+Runs (December 1, 2026, UTC, `ubuntu-latest` = Ubuntu 26.04.1, `actions/setup-node@v7.1.0`): [46576444962](https://github.com/nils44344/nk-repro/actions/runs/46576444962) and [46576603919](https://github.com/nils44344/nk-repro/actions/runs/46576603919) (adds `package-manager-cache: false` and a second setup-node). Logs in [out/](out/). Projects: one folder per `devEngines` value, each with a package-lock.json that has no dependencies.
 
 ## (a) setup-node
 
