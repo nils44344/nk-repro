@@ -1,0 +1,1960 @@
+npx in a pnpm-pinned project, npm 10	Set up job	﻿2026-12-01T04:32:20.7535771Z Current runner version: '2.338.2'
+npx in a pnpm-pinned project, npm 10 | ##[group]Runner Image Provisioner
+npx in a pnpm-pinned project, npm 10 | Hosted Compute Agent
+npx in a pnpm-pinned project, npm 10 | Version: 20261111.635
+npx in a pnpm-pinned project, npm 10 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+npx in a pnpm-pinned project, npm 10 | Build Date: 2026-11-11T01:49:01Z
+npx in a pnpm-pinned project, npm 10 | Worker ID: {bc35fe77-7e6a-4402-be36-4ed5a03fbf6c}
+npx in a pnpm-pinned project, npm 10 | Region: northcentralus
+npx in a pnpm-pinned project, npm 10 | Cloud: Azure
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]Operating System
+npx in a pnpm-pinned project, npm 10 | Ubuntu
+npx in a pnpm-pinned project, npm 10 | 26.04.1
+npx in a pnpm-pinned project, npm 10 | LTS
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]Runner Image
+npx in a pnpm-pinned project, npm 10 | Image: ubuntu-26.04
+npx in a pnpm-pinned project, npm 10 | Version: 20261122.9.1
+npx in a pnpm-pinned project, npm 10 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+npx in a pnpm-pinned project, npm 10 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]GITHUB_TOKEN Permissions
+npx in a pnpm-pinned project, npm 10 | Contents: read
+npx in a pnpm-pinned project, npm 10 | Metadata: read
+npx in a pnpm-pinned project, npm 10 | Packages: read
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | Secret source: Actions
+npx in a pnpm-pinned project, npm 10 | Cache mode: write
+npx in a pnpm-pinned project, npm 10 | Prepare workflow directory
+npx in a pnpm-pinned project, npm 10 | Prepare all required actions
+npx in a pnpm-pinned project, npm 10 | Getting action download info
+npx in a pnpm-pinned project, npm 10 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+npx in a pnpm-pinned project, npm 10 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+npx in a pnpm-pinned project, npm 10 | Complete job name: npx in a pnpm-pinned project, npm 10
+npx in a pnpm-pinned project, npm 10	Run actions/checkout@v5	﻿2026-12-01T04:32:21.5206591Z ##[group]Run actions/checkout@v5
+npx in a pnpm-pinned project, npm 10 | with:
+npx in a pnpm-pinned project, npm 10 |   repository: nils44344/nk-repro
+npx in a pnpm-pinned project, npm 10 |   token: ***
+npx in a pnpm-pinned project, npm 10 |   ssh-strict: true
+npx in a pnpm-pinned project, npm 10 |   ssh-user: git
+npx in a pnpm-pinned project, npm 10 |   persist-credentials: true
+npx in a pnpm-pinned project, npm 10 |   clean: true
+npx in a pnpm-pinned project, npm 10 |   sparse-checkout-cone-mode: true
+npx in a pnpm-pinned project, npm 10 |   fetch-depth: 1
+npx in a pnpm-pinned project, npm 10 |   fetch-tags: false
+npx in a pnpm-pinned project, npm 10 |   show-progress: true
+npx in a pnpm-pinned project, npm 10 |   lfs: false
+npx in a pnpm-pinned project, npm 10 |   submodules: false
+npx in a pnpm-pinned project, npm 10 |   set-safe-directory: true
+npx in a pnpm-pinned project, npm 10 |   allow-unsafe-pr-checkout: false
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | Syncing repository: nils44344/nk-repro
+npx in a pnpm-pinned project, npm 10 | ##[group]Getting Git version info
+npx in a pnpm-pinned project, npm 10 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git version
+npx in a pnpm-pinned project, npm 10 | git version 2.56.1
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | Temporarily overriding HOME='/home/runner/work/_temp/04839323-14ab-4247-8986-e799fe9ceea2' before making global git config changes
+npx in a pnpm-pinned project, npm 10 | Adding repository directory to the temporary git global config as a safe directory
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 10 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+npx in a pnpm-pinned project, npm 10 | ##[group]Initializing the repository
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 10 | hint: Using 'master' as the name for the initial branch. This default branch name
+npx in a pnpm-pinned project, npm 10 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+npx in a pnpm-pinned project, npm 10 | hint: to use in all of your new repositories, which will suppress this warning,
+npx in a pnpm-pinned project, npm 10 | hint: call:
+npx in a pnpm-pinned project, npm 10 | hint:
+npx in a pnpm-pinned project, npm 10 | hint: 	git config --global init.defaultBranch <name>
+npx in a pnpm-pinned project, npm 10 | hint:
+npx in a pnpm-pinned project, npm 10 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+npx in a pnpm-pinned project, npm 10 | hint: 'development'. The just-created branch can be renamed via this command:
+npx in a pnpm-pinned project, npm 10 | hint:
+npx in a pnpm-pinned project, npm 10 | hint: 	git branch -m <name>
+npx in a pnpm-pinned project, npm 10 | hint:
+npx in a pnpm-pinned project, npm 10 | hint: Disable this message with "git config set advice.defaultBranchName false"
+npx in a pnpm-pinned project, npm 10 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]Disabling automatic garbage collection
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local gc.auto 0
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]Setting up auth
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]Fetching the repository
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+npx in a pnpm-pinned project, npm 10 | From https://github.com/nils44344/nk-repro
+npx in a pnpm-pinned project, npm 10 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | ##[group]Determining the checkout info
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git sparse-checkout disable
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+npx in a pnpm-pinned project, npm 10 | ##[group]Checking out the ref
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+npx in a pnpm-pinned project, npm 10 | Switched to a new branch 'main'
+npx in a pnpm-pinned project, npm 10 | branch 'main' set up to track 'origin/main'.
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git log -1 --format=%H
+npx in a pnpm-pinned project, npm 10 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+npx in a pnpm-pinned project, npm 10	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:22.6045195Z ##[group]Run actions/setup-node@v7.1.0
+npx in a pnpm-pinned project, npm 10 | with:
+npx in a pnpm-pinned project, npm 10 |   node-version: 24
+npx in a pnpm-pinned project, npm 10 |   check-latest: false
+npx in a pnpm-pinned project, npm 10 |   token: ***
+npx in a pnpm-pinned project, npm 10 |   package-manager-cache: true
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+npx in a pnpm-pinned project, npm 10 | ##[group]Environment details
+npx in a pnpm-pinned project, npm 10 | node: v24.22.3
+npx in a pnpm-pinned project, npm 10 | npm: 11.19.1
+npx in a pnpm-pinned project, npm 10 | yarn: 1.22.22
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10	Run npm install -g npm@10 >/dev/null 2>&1; node -v; npm -v	﻿2026-12-01T04:32:26.9378443Z ##[group]Run npm install -g npm@10 >/dev/null 2>&1; node -v; npm -v
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mnpm install -g npm@10 >/dev/null 2>&1; node -v; npm -v^[[0m
+npx in a pnpm-pinned project, npm 10 | shell: /usr/bin/bash -e {0}
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | v24.22.3
+npx in a pnpm-pinned project, npm 10 | 10.9.11
+npx in a pnpm-pinned project, npm 10	cases	﻿2026-12-01T04:32:32.3338643Z ##[group]Run set +e
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mset +e^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mfor P in pnpm pnpm-warn; do^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1m  cd "$GITHUB_WORKSPACE/npm-ebaddevengines/$P"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1m  echo "--- [$P] devEngines: $(node -p 'JSON.stringify(require("./package.json").devEngines)')"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1m  echo "\$ npx -y cowsay@1.6.0 hi"; npx -y cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1m  echo "\$ npm exec -y -- cowsay@1.6.0 hi"; npm exec -y -- cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1m  echo "\$ npm -v"; npm -v 2>&1 | tail -4; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mdone^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mcd "$GITHUB_WORKSPACE/npm-ebaddevengines/pnpm"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mecho "--- [pnpm] npx --prefix /tmp"; npx -y --prefix /tmp cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 10 | ^[[36;1mecho "--- [pnpm] from another directory"; (cd /tmp && npx -y cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}")^[[0m
+npx in a pnpm-pinned project, npm 10 | shell: /usr/bin/bash -e {0}
+npx in a pnpm-pinned project, npm 10 | ##[endgroup]
+npx in a pnpm-pinned project, npm 10 | --- [pnpm] devEngines: {"packageManager":{"name":"pnpm","version":"^10.0.0"}}
+npx in a pnpm-pinned project, npm 10 | $ npx -y cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES Invalid name "pnpm" does not match "npm" for "packageManager"
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES {
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES   current: { name: 'npm', version: '10.9.11' },
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES   required: { name: 'pnpm', version: '^10.0.0' }
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES }
+npx in a pnpm-pinned project, npm 10 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_32_454Z-debug-0.log
+npx in a pnpm-pinned project, npm 10 | exit=1
+npx in a pnpm-pinned project, npm 10 | $ npm exec -y -- cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES Invalid name "pnpm" does not match "npm" for "packageManager"
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES {
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES   current: { name: 'npm', version: '10.9.11' },
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES   required: { name: 'pnpm', version: '^10.0.0' }
+npx in a pnpm-pinned project, npm 10 | npm error EBADDEVENGINES }
+npx in a pnpm-pinned project, npm 10 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_32_774Z-debug-0.log
+npx in a pnpm-pinned project, npm 10 | exit=1
+npx in a pnpm-pinned project, npm 10 | $ npm -v
+npx in a pnpm-pinned project, npm 10 | 10.9.11
+npx in a pnpm-pinned project, npm 10 | exit=0
+npx in a pnpm-pinned project, npm 10 | --- [pnpm-warn] devEngines: {"packageManager":{"name":"pnpm","version":"^10.0.0","onFail":"warn"}}
+npx in a pnpm-pinned project, npm 10 | $ npx -y cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 10 |  ----
+npx in a pnpm-pinned project, npm 10 |         \   ^__^
+npx in a pnpm-pinned project, npm 10 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 10 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 10 |                 ||----w |
+npx in a pnpm-pinned project, npm 10 |                 ||     ||
+npx in a pnpm-pinned project, npm 10 | exit=0
+npx in a pnpm-pinned project, npm 10 | $ npm exec -y -- cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 10 |  ----
+npx in a pnpm-pinned project, npm 10 |         \   ^__^
+npx in a pnpm-pinned project, npm 10 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 10 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 10 |                 ||----w |
+npx in a pnpm-pinned project, npm 10 |                 ||     ||
+npx in a pnpm-pinned project, npm 10 | exit=0
+npx in a pnpm-pinned project, npm 10 | $ npm -v
+npx in a pnpm-pinned project, npm 10 | 10.9.11
+npx in a pnpm-pinned project, npm 10 | exit=0
+npx in a pnpm-pinned project, npm 10 | --- [pnpm] npx --prefix /tmp
+npx in a pnpm-pinned project, npm 10 |  ----
+npx in a pnpm-pinned project, npm 10 |         \   ^__^
+npx in a pnpm-pinned project, npm 10 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 10 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 10 |                 ||----w |
+npx in a pnpm-pinned project, npm 10 |                 ||     ||
+npx in a pnpm-pinned project, npm 10 | exit=0
+npx in a pnpm-pinned project, npm 10 | --- [pnpm] from another directory
+npx in a pnpm-pinned project, npm 10 |  ----
+npx in a pnpm-pinned project, npm 10 |         \   ^__^
+npx in a pnpm-pinned project, npm 10 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 10 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 10 |                 ||----w |
+npx in a pnpm-pinned project, npm 10 |                 ||     ||
+npx in a pnpm-pinned project, npm 10 | exit=0
+npx in a pnpm-pinned project, npm 10	Post Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:35.9897276Z Post job cleanup.
+npx in a pnpm-pinned project, npm 10	Post Run actions/checkout@v5	﻿2026-12-01T04:32:36.1301211Z Post job cleanup.
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git version
+npx in a pnpm-pinned project, npm 10 | git version 2.56.1
+npx in a pnpm-pinned project, npm 10 | Temporarily overriding HOME='/home/runner/work/_temp/6e3adf58-5443-401a-9731-7a7194c1c3b2' before making global git config changes
+npx in a pnpm-pinned project, npm 10 | Adding repository directory to the temporary git global config as a safe directory
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+npx in a pnpm-pinned project, npm 10 | http.https://github.com/.extraheader
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+npx in a pnpm-pinned project, npm 10 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+npx in a pnpm-pinned project, npm 10	Complete job	﻿2026-12-01T04:32:36.3992654Z Cleaning up orphan processes
+setup-node 24 cache npm, devEngines npm12-warn	Set up job	﻿2026-12-01T04:32:20.7787511Z Current runner version: '2.338.2'
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Runner Image Provisioner
+setup-node 24 cache npm, devEngines npm12-warn | Hosted Compute Agent
+setup-node 24 cache npm, devEngines npm12-warn | Version: 20261111.635
+setup-node 24 cache npm, devEngines npm12-warn | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 24 cache npm, devEngines npm12-warn | Build Date: 2026-11-11T01:49:01Z
+setup-node 24 cache npm, devEngines npm12-warn | Worker ID: {84f2a36a-8524-46b4-84e1-53814451ef41}
+setup-node 24 cache npm, devEngines npm12-warn | Region: centralus
+setup-node 24 cache npm, devEngines npm12-warn | Cloud: Azure
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Operating System
+setup-node 24 cache npm, devEngines npm12-warn | Ubuntu
+setup-node 24 cache npm, devEngines npm12-warn | 26.04.1
+setup-node 24 cache npm, devEngines npm12-warn | LTS
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Runner Image
+setup-node 24 cache npm, devEngines npm12-warn | Image: ubuntu-26.04
+setup-node 24 cache npm, devEngines npm12-warn | Version: 20261122.9.1
+setup-node 24 cache npm, devEngines npm12-warn | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 24 cache npm, devEngines npm12-warn | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]GITHUB_TOKEN Permissions
+setup-node 24 cache npm, devEngines npm12-warn | Contents: read
+setup-node 24 cache npm, devEngines npm12-warn | Metadata: read
+setup-node 24 cache npm, devEngines npm12-warn | Packages: read
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | Secret source: Actions
+setup-node 24 cache npm, devEngines npm12-warn | Cache mode: write
+setup-node 24 cache npm, devEngines npm12-warn | Prepare workflow directory
+setup-node 24 cache npm, devEngines npm12-warn | Prepare all required actions
+setup-node 24 cache npm, devEngines npm12-warn | Getting action download info
+setup-node 24 cache npm, devEngines npm12-warn | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 24 cache npm, devEngines npm12-warn | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 24 cache npm, devEngines npm12-warn | Complete job name: setup-node 24 cache npm, devEngines npm12-warn
+setup-node 24 cache npm, devEngines npm12-warn	Run actions/checkout@v5	﻿2026-12-01T04:32:21.4491307Z ##[group]Run actions/checkout@v5
+setup-node 24 cache npm, devEngines npm12-warn | with:
+setup-node 24 cache npm, devEngines npm12-warn |   repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn |   token: ***
+setup-node 24 cache npm, devEngines npm12-warn |   ssh-strict: true
+setup-node 24 cache npm, devEngines npm12-warn |   ssh-user: git
+setup-node 24 cache npm, devEngines npm12-warn |   persist-credentials: true
+setup-node 24 cache npm, devEngines npm12-warn |   clean: true
+setup-node 24 cache npm, devEngines npm12-warn |   sparse-checkout-cone-mode: true
+setup-node 24 cache npm, devEngines npm12-warn |   fetch-depth: 1
+setup-node 24 cache npm, devEngines npm12-warn |   fetch-tags: false
+setup-node 24 cache npm, devEngines npm12-warn |   show-progress: true
+setup-node 24 cache npm, devEngines npm12-warn |   lfs: false
+setup-node 24 cache npm, devEngines npm12-warn |   submodules: false
+setup-node 24 cache npm, devEngines npm12-warn |   set-safe-directory: true
+setup-node 24 cache npm, devEngines npm12-warn |   allow-unsafe-pr-checkout: false
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | Syncing repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Getting Git version info
+setup-node 24 cache npm, devEngines npm12-warn | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm12-warn | git version 2.56.1
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | Temporarily overriding HOME='/home/runner/work/_temp/0594f918-291f-403a-b6b3-c8d2e47d343d' before making global git config changes
+setup-node 24 cache npm, devEngines npm12-warn | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Initializing the repository
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 24 cache npm, devEngines npm12-warn | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 24 cache npm, devEngines npm12-warn | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 24 cache npm, devEngines npm12-warn | hint: call:
+setup-node 24 cache npm, devEngines npm12-warn | hint:
+setup-node 24 cache npm, devEngines npm12-warn | hint: 	git config --global init.defaultBranch <name>
+setup-node 24 cache npm, devEngines npm12-warn | hint:
+setup-node 24 cache npm, devEngines npm12-warn | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 24 cache npm, devEngines npm12-warn | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 24 cache npm, devEngines npm12-warn | hint:
+setup-node 24 cache npm, devEngines npm12-warn | hint: 	git branch -m <name>
+setup-node 24 cache npm, devEngines npm12-warn | hint:
+setup-node 24 cache npm, devEngines npm12-warn | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 24 cache npm, devEngines npm12-warn | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Disabling automatic garbage collection
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local gc.auto 0
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Setting up auth
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Fetching the repository
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm12-warn | From https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Determining the checkout info
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git sparse-checkout disable
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Checking out the ref
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm12-warn | Switched to a new branch 'main'
+setup-node 24 cache npm, devEngines npm12-warn | branch 'main' set up to track 'origin/main'.
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git log -1 --format=%H
+setup-node 24 cache npm, devEngines npm12-warn | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 24 cache npm, devEngines npm12-warn	Run cp npm-ebaddevengines/npm12-warn/package.json npm-ebaddevengines/npm12-warn/package-lock.json . && cat package.json	﻿2026-12-01T04:32:22.4185180Z ##[group]Run cp npm-ebaddevengines/npm12-warn/package.json npm-ebaddevengines/npm12-warn/package-lock.json . && cat package.json
+setup-node 24 cache npm, devEngines npm12-warn | ^[[36;1mcp npm-ebaddevengines/npm12-warn/package.json npm-ebaddevengines/npm12-warn/package-lock.json . && cat package.json^[[0m
+setup-node 24 cache npm, devEngines npm12-warn | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | {
+setup-node 24 cache npm, devEngines npm12-warn |   "name": "devengines-npm12-warn",
+setup-node 24 cache npm, devEngines npm12-warn |   "version": "1.0.0",
+setup-node 24 cache npm, devEngines npm12-warn |   "private": true,
+setup-node 24 cache npm, devEngines npm12-warn |   "devEngines": { "packageManager": { "name": "npm", "version": "^12.0.0", "onFail": "warn" } }
+setup-node 24 cache npm, devEngines npm12-warn | }
+setup-node 24 cache npm, devEngines npm12-warn	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:22.4485664Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 24 cache npm, devEngines npm12-warn | with:
+setup-node 24 cache npm, devEngines npm12-warn |   node-version: 24
+setup-node 24 cache npm, devEngines npm12-warn |   cache: npm
+setup-node 24 cache npm, devEngines npm12-warn |   check-latest: false
+setup-node 24 cache npm, devEngines npm12-warn |   token: ***
+setup-node 24 cache npm, devEngines npm12-warn |   package-manager-cache: true
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+setup-node 24 cache npm, devEngines npm12-warn | ##[group]Environment details
+setup-node 24 cache npm, devEngines npm12-warn | node: v24.22.3
+setup-node 24 cache npm, devEngines npm12-warn | npm: 11.19.1
+setup-node 24 cache npm, devEngines npm12-warn | yarn: 1.22.22
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | [command]/opt/hostedtoolcache/node/24.22.3/x64/bin/npm config get cache
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.19.1" for "packageManager"
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES {
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES   current: { name: 'npm', version: '11.19.1' },
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0', onFail: 'warn' }
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES }
+setup-node 24 cache npm, devEngines npm12-warn | /home/runner/.npm
+setup-node 24 cache npm, devEngines npm12-warn | npm cache is not found
+setup-node 24 cache npm, devEngines npm12-warn	Run node -v; npm -v; npm ci; echo "npm ci exit=$?"	﻿2026-12-01T04:32:23.4136551Z ##[group]Run node -v; npm -v; npm ci; echo "npm ci exit=$?"
+setup-node 24 cache npm, devEngines npm12-warn | ^[[36;1mnode -v; npm -v; npm ci; echo "npm ci exit=$?"^[[0m
+setup-node 24 cache npm, devEngines npm12-warn | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm12-warn | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-warn | v24.22.3
+setup-node 24 cache npm, devEngines npm12-warn | 11.19.1
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.19.1" for "packageManager"
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES {
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES   current: { name: 'npm', version: '11.19.1' },
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0', onFail: 'warn' }
+setup-node 24 cache npm, devEngines npm12-warn | npm warn EBADDEVENGINES }
+setup-node 24 cache npm, devEngines npm12-warn | 
+setup-node 24 cache npm, devEngines npm12-warn | up to date, audited 1 package in 1s
+setup-node 24 cache npm, devEngines npm12-warn | 
+setup-node 24 cache npm, devEngines npm12-warn | found 0 vulnerabilities
+setup-node 24 cache npm, devEngines npm12-warn | npm ci exit=0
+setup-node 24 cache npm, devEngines npm12-warn	Post Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:24.9137800Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/nk-repro/nk-repro --files-from manifest.txt --use-compress-program zstdmt
+setup-node 24 cache npm, devEngines npm12-warn | Sent 1140 of 1140 (100.0%), 0.0 MBs/sec
+setup-node 24 cache npm, devEngines npm12-warn | Cache saved with the key: node-cache-Linux-x64-npm-eb6e0f99ce6cf6298969fbd1938fe90fef72fdb6da4229bee5ff58199d0a007a
+setup-node 24 cache npm, devEngines npm12-warn	Post Run actions/checkout@v5	﻿2026-12-01T04:32:25.5279029Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm12-warn | git version 2.56.1
+setup-node 24 cache npm, devEngines npm12-warn | Temporarily overriding HOME='/home/runner/work/_temp/96e81518-5b03-4a8e-98f5-f5f4cf3635ad' before making global git config changes
+setup-node 24 cache npm, devEngines npm12-warn | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm12-warn | http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm12-warn | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm12-warn	Complete job	﻿2026-12-01T04:32:25.7082997Z Cleaning up orphan processes
+setup-node 24 no cache, npm@12 first, devEngines npm12	Set up job	﻿2026-12-01T04:32:21.3632641Z Current runner version: '2.338.2'
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Runner Image Provisioner
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Hosted Compute Agent
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Version: 20261111.635
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Build Date: 2026-11-11T01:49:01Z
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Worker ID: {bb0489fc-b16f-488b-ae48-faaacc433acc}
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Region: westcentralus
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Cloud: Azure
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Operating System
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Ubuntu
+setup-node 24 no cache, npm@12 first, devEngines npm12 | 26.04.1
+setup-node 24 no cache, npm@12 first, devEngines npm12 | LTS
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Runner Image
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Image: ubuntu-26.04
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Version: 20261122.9.1
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]GITHUB_TOKEN Permissions
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Contents: read
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Metadata: read
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Packages: read
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Secret source: Actions
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Cache mode: write
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Prepare workflow directory
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Prepare all required actions
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Getting action download info
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Complete job name: setup-node 24 no cache, npm@12 first, devEngines npm12
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/checkout@v5	﻿2026-12-01T04:32:22.2190092Z ##[group]Run actions/checkout@v5
+setup-node 24 no cache, npm@12 first, devEngines npm12 | with:
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   repository: nils44344/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   token: ***
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   ssh-strict: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   ssh-user: git
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   persist-credentials: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   clean: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   sparse-checkout-cone-mode: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   fetch-depth: 1
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   fetch-tags: false
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   show-progress: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   lfs: false
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   submodules: false
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   set-safe-directory: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   allow-unsafe-pr-checkout: false
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Syncing repository: nils44344/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Getting Git version info
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git version
+setup-node 24 no cache, npm@12 first, devEngines npm12 | git version 2.56.1
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Temporarily overriding HOME='/home/runner/work/_temp/cc2c82a3-8b75-4828-ba94-8be3260199f2' before making global git config changes
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Initializing the repository
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: call:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: 	git config --global init.defaultBranch <name>
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: 	git branch -m <name>
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Disabling automatic garbage collection
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local gc.auto 0
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Setting up auth
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Fetching the repository
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 24 no cache, npm@12 first, devEngines npm12 | From https://github.com/nils44344/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Determining the checkout info
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git sparse-checkout disable
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Checking out the ref
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Switched to a new branch 'main'
+setup-node 24 no cache, npm@12 first, devEngines npm12 | branch 'main' set up to track 'origin/main'.
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git log -1 --format=%H
+setup-node 24 no cache, npm@12 first, devEngines npm12 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run cp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json .	﻿2026-12-01T04:32:23.3864380Z ##[group]Run cp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json .
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ^[[36;1mcp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json .^[[0m
+setup-node 24 no cache, npm@12 first, devEngines npm12 | shell: /usr/bin/bash -e {0}
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:23.4200805Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 24 no cache, npm@12 first, devEngines npm12 | with:
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   node-version: 24
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   check-latest: false
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   token: ***
+setup-node 24 no cache, npm@12 first, devEngines npm12 |   package-manager-cache: true
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[group]Environment details
+setup-node 24 no cache, npm@12 first, devEngines npm12 | node: v24.22.3
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm: 11.19.1
+setup-node 24 no cache, npm@12 first, devEngines npm12 | yarn: 1.22.22
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[endgroup]
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Detected npm as the package manager from package.json's packageManager field. Auto caching has been enabled for npm. If you want to disable it, set package-manager-cache input to false
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/opt/hostedtoolcache/node/24.22.3/x64/bin/npm config get cache
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error code EBADDEVENGINES
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.19.1" for "packageManager"
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES {
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES   current: { name: 'npm', version: '11.19.1' },
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0' }
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error EBADDEVENGINES }
+setup-node 24 no cache, npm@12 first, devEngines npm12 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_26_865Z-debug-0.log
+setup-node 24 no cache, npm@12 first, devEngines npm12 | ##[error]npm error code EBADDEVENGINES
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.19.1" for "packageManager"
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES {
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   current: { name: 'npm', version: '11.19.1' },
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0' }
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES }
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_26_865Z-debug-0.log
+setup-node 24 no cache, npm@12 first, devEngines npm12	Run actions/setup-node@v7.1.0	
+setup-node 24 no cache, npm@12 first, devEngines npm12	Post Run actions/checkout@v5	﻿2026-12-01T04:32:27.1337415Z Post job cleanup.
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git version
+setup-node 24 no cache, npm@12 first, devEngines npm12 | git version 2.56.1
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Temporarily overriding HOME='/home/runner/work/_temp/cb6085c0-17ff-43ac-9e78-411f2d5499d7' before making global git config changes
+setup-node 24 no cache, npm@12 first, devEngines npm12 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 no cache, npm@12 first, devEngines npm12 | http.https://github.com/.extraheader
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 no cache, npm@12 first, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 no cache, npm@12 first, devEngines npm12	Complete job	﻿2026-12-01T04:32:27.3349126Z Cleaning up orphan processes
+setup-node 26 cache npm, devEngines npm12	Set up job	﻿2026-12-01T04:32:20.9009691Z Current runner version: '2.338.2'
+setup-node 26 cache npm, devEngines npm12 | ##[group]Runner Image Provisioner
+setup-node 26 cache npm, devEngines npm12 | Hosted Compute Agent
+setup-node 26 cache npm, devEngines npm12 | Version: 20261111.635
+setup-node 26 cache npm, devEngines npm12 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 26 cache npm, devEngines npm12 | Build Date: 2026-11-11T01:49:01Z
+setup-node 26 cache npm, devEngines npm12 | Worker ID: {0712aa90-1504-4e8e-a467-9424513b5311}
+setup-node 26 cache npm, devEngines npm12 | Region: centralus
+setup-node 26 cache npm, devEngines npm12 | Cloud: Azure
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]Operating System
+setup-node 26 cache npm, devEngines npm12 | Ubuntu
+setup-node 26 cache npm, devEngines npm12 | 26.04.1
+setup-node 26 cache npm, devEngines npm12 | LTS
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]Runner Image
+setup-node 26 cache npm, devEngines npm12 | Image: ubuntu-26.04
+setup-node 26 cache npm, devEngines npm12 | Version: 20261122.9.1
+setup-node 26 cache npm, devEngines npm12 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 26 cache npm, devEngines npm12 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]GITHUB_TOKEN Permissions
+setup-node 26 cache npm, devEngines npm12 | Contents: read
+setup-node 26 cache npm, devEngines npm12 | Metadata: read
+setup-node 26 cache npm, devEngines npm12 | Packages: read
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | Secret source: Actions
+setup-node 26 cache npm, devEngines npm12 | Cache mode: write
+setup-node 26 cache npm, devEngines npm12 | Prepare workflow directory
+setup-node 26 cache npm, devEngines npm12 | Prepare all required actions
+setup-node 26 cache npm, devEngines npm12 | Getting action download info
+setup-node 26 cache npm, devEngines npm12 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 26 cache npm, devEngines npm12 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 26 cache npm, devEngines npm12 | Complete job name: setup-node 26 cache npm, devEngines npm12
+setup-node 26 cache npm, devEngines npm12	Run actions/checkout@v5	﻿2026-12-01T04:32:21.4725589Z ##[group]Run actions/checkout@v5
+setup-node 26 cache npm, devEngines npm12 | with:
+setup-node 26 cache npm, devEngines npm12 |   repository: nils44344/nk-repro
+setup-node 26 cache npm, devEngines npm12 |   token: ***
+setup-node 26 cache npm, devEngines npm12 |   ssh-strict: true
+setup-node 26 cache npm, devEngines npm12 |   ssh-user: git
+setup-node 26 cache npm, devEngines npm12 |   persist-credentials: true
+setup-node 26 cache npm, devEngines npm12 |   clean: true
+setup-node 26 cache npm, devEngines npm12 |   sparse-checkout-cone-mode: true
+setup-node 26 cache npm, devEngines npm12 |   fetch-depth: 1
+setup-node 26 cache npm, devEngines npm12 |   fetch-tags: false
+setup-node 26 cache npm, devEngines npm12 |   show-progress: true
+setup-node 26 cache npm, devEngines npm12 |   lfs: false
+setup-node 26 cache npm, devEngines npm12 |   submodules: false
+setup-node 26 cache npm, devEngines npm12 |   set-safe-directory: true
+setup-node 26 cache npm, devEngines npm12 |   allow-unsafe-pr-checkout: false
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | Syncing repository: nils44344/nk-repro
+setup-node 26 cache npm, devEngines npm12 | ##[group]Getting Git version info
+setup-node 26 cache npm, devEngines npm12 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git version
+setup-node 26 cache npm, devEngines npm12 | git version 2.56.1
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | Temporarily overriding HOME='/home/runner/work/_temp/b1f4e2a6-b88e-4b47-9dfa-8fadce97e913' before making global git config changes
+setup-node 26 cache npm, devEngines npm12 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 26 cache npm, devEngines npm12 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 26 cache npm, devEngines npm12 | ##[group]Initializing the repository
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 26 cache npm, devEngines npm12 | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 26 cache npm, devEngines npm12 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 26 cache npm, devEngines npm12 | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 26 cache npm, devEngines npm12 | hint: call:
+setup-node 26 cache npm, devEngines npm12 | hint:
+setup-node 26 cache npm, devEngines npm12 | hint: 	git config --global init.defaultBranch <name>
+setup-node 26 cache npm, devEngines npm12 | hint:
+setup-node 26 cache npm, devEngines npm12 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 26 cache npm, devEngines npm12 | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 26 cache npm, devEngines npm12 | hint:
+setup-node 26 cache npm, devEngines npm12 | hint: 	git branch -m <name>
+setup-node 26 cache npm, devEngines npm12 | hint:
+setup-node 26 cache npm, devEngines npm12 | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 26 cache npm, devEngines npm12 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]Disabling automatic garbage collection
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local gc.auto 0
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]Setting up auth
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]Fetching the repository
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 26 cache npm, devEngines npm12 | From https://github.com/nils44344/nk-repro
+setup-node 26 cache npm, devEngines npm12 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | ##[group]Determining the checkout info
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git sparse-checkout disable
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 26 cache npm, devEngines npm12 | ##[group]Checking out the ref
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 26 cache npm, devEngines npm12 | Switched to a new branch 'main'
+setup-node 26 cache npm, devEngines npm12 | branch 'main' set up to track 'origin/main'.
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git log -1 --format=%H
+setup-node 26 cache npm, devEngines npm12 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 26 cache npm, devEngines npm12	Run cp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json . && cat package.json	﻿2026-12-01T04:32:22.4370708Z ##[group]Run cp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json . && cat package.json
+setup-node 26 cache npm, devEngines npm12 | ^[[36;1mcp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json . && cat package.json^[[0m
+setup-node 26 cache npm, devEngines npm12 | shell: /usr/bin/bash -e {0}
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | {
+setup-node 26 cache npm, devEngines npm12 |   "name": "devengines-npm12",
+setup-node 26 cache npm, devEngines npm12 |   "version": "1.0.0",
+setup-node 26 cache npm, devEngines npm12 |   "private": true,
+setup-node 26 cache npm, devEngines npm12 |   "devEngines": { "packageManager": { "name": "npm", "version": "^12.0.0" } }
+setup-node 26 cache npm, devEngines npm12 | }
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:22.4616445Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 26 cache npm, devEngines npm12 | with:
+setup-node 26 cache npm, devEngines npm12 |   node-version: 26
+setup-node 26 cache npm, devEngines npm12 |   cache: npm
+setup-node 26 cache npm, devEngines npm12 |   check-latest: false
+setup-node 26 cache npm, devEngines npm12 |   token: ***
+setup-node 26 cache npm, devEngines npm12 |   package-manager-cache: true
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | Found in cache @ /opt/hostedtoolcache/node/26.13.1/x64
+setup-node 26 cache npm, devEngines npm12 | ##[group]Environment details
+setup-node 26 cache npm, devEngines npm12 | node: v26.13.1
+setup-node 26 cache npm, devEngines npm12 | npm: 11.20.0
+setup-node 26 cache npm, devEngines npm12 | yarn: 1.22.22
+setup-node 26 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 26 cache npm, devEngines npm12 | [command]/opt/hostedtoolcache/node/26.13.1/x64/bin/npm config get cache
+setup-node 26 cache npm, devEngines npm12 | npm error code EBADDEVENGINES
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.20.0" for "packageManager"
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES {
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES   current: { name: 'npm', version: '11.20.0' },
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0' }
+setup-node 26 cache npm, devEngines npm12 | npm error EBADDEVENGINES }
+setup-node 26 cache npm, devEngines npm12 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_22_879Z-debug-0.log
+setup-node 26 cache npm, devEngines npm12 | ##[error]npm error code EBADDEVENGINES
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.20.0" for "packageManager"
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES {
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   current: { name: 'npm', version: '11.20.0' },
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0' }
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES }
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_22_879Z-debug-0.log
+setup-node 26 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	
+setup-node 26 cache npm, devEngines npm12	Post Run actions/checkout@v5	﻿2026-12-01T04:32:22.9994124Z Post job cleanup.
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git version
+setup-node 26 cache npm, devEngines npm12 | git version 2.56.1
+setup-node 26 cache npm, devEngines npm12 | Temporarily overriding HOME='/home/runner/work/_temp/f587a0ab-d563-4700-8502-12c6ede4d617' before making global git config changes
+setup-node 26 cache npm, devEngines npm12 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 26 cache npm, devEngines npm12 | http.https://github.com/.extraheader
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 26 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 26 cache npm, devEngines npm12	Complete job	﻿2026-12-01T04:32:23.1650393Z Cleaning up orphan processes
+npx in a pnpm-pinned project, npm 11	Set up job	﻿2026-12-01T04:32:20.9527424Z Current runner version: '2.338.2'
+npx in a pnpm-pinned project, npm 11 | ##[group]Runner Image Provisioner
+npx in a pnpm-pinned project, npm 11 | Hosted Compute Agent
+npx in a pnpm-pinned project, npm 11 | Version: 20261111.635
+npx in a pnpm-pinned project, npm 11 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+npx in a pnpm-pinned project, npm 11 | Build Date: 2026-11-11T01:49:01Z
+npx in a pnpm-pinned project, npm 11 | Worker ID: {ea8750a9-030f-475b-8789-7955c2dc22bd}
+npx in a pnpm-pinned project, npm 11 | Region: eastus
+npx in a pnpm-pinned project, npm 11 | Cloud: Azure
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]Operating System
+npx in a pnpm-pinned project, npm 11 | Ubuntu
+npx in a pnpm-pinned project, npm 11 | 26.04.1
+npx in a pnpm-pinned project, npm 11 | LTS
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]Runner Image
+npx in a pnpm-pinned project, npm 11 | Image: ubuntu-26.04
+npx in a pnpm-pinned project, npm 11 | Version: 20261122.9.1
+npx in a pnpm-pinned project, npm 11 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+npx in a pnpm-pinned project, npm 11 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]GITHUB_TOKEN Permissions
+npx in a pnpm-pinned project, npm 11 | Contents: read
+npx in a pnpm-pinned project, npm 11 | Metadata: read
+npx in a pnpm-pinned project, npm 11 | Packages: read
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | Secret source: Actions
+npx in a pnpm-pinned project, npm 11 | Cache mode: write
+npx in a pnpm-pinned project, npm 11 | Prepare workflow directory
+npx in a pnpm-pinned project, npm 11 | Prepare all required actions
+npx in a pnpm-pinned project, npm 11 | Getting action download info
+npx in a pnpm-pinned project, npm 11 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+npx in a pnpm-pinned project, npm 11 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+npx in a pnpm-pinned project, npm 11 | Complete job name: npx in a pnpm-pinned project, npm 11
+npx in a pnpm-pinned project, npm 11	Run actions/checkout@v5	﻿2026-12-01T04:32:21.6542910Z ##[group]Run actions/checkout@v5
+npx in a pnpm-pinned project, npm 11 | with:
+npx in a pnpm-pinned project, npm 11 |   repository: nils44344/nk-repro
+npx in a pnpm-pinned project, npm 11 |   token: ***
+npx in a pnpm-pinned project, npm 11 |   ssh-strict: true
+npx in a pnpm-pinned project, npm 11 |   ssh-user: git
+npx in a pnpm-pinned project, npm 11 |   persist-credentials: true
+npx in a pnpm-pinned project, npm 11 |   clean: true
+npx in a pnpm-pinned project, npm 11 |   sparse-checkout-cone-mode: true
+npx in a pnpm-pinned project, npm 11 |   fetch-depth: 1
+npx in a pnpm-pinned project, npm 11 |   fetch-tags: false
+npx in a pnpm-pinned project, npm 11 |   show-progress: true
+npx in a pnpm-pinned project, npm 11 |   lfs: false
+npx in a pnpm-pinned project, npm 11 |   submodules: false
+npx in a pnpm-pinned project, npm 11 |   set-safe-directory: true
+npx in a pnpm-pinned project, npm 11 |   allow-unsafe-pr-checkout: false
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | Syncing repository: nils44344/nk-repro
+npx in a pnpm-pinned project, npm 11 | ##[group]Getting Git version info
+npx in a pnpm-pinned project, npm 11 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git version
+npx in a pnpm-pinned project, npm 11 | git version 2.56.1
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | Temporarily overriding HOME='/home/runner/work/_temp/8399bf0f-fa58-4c13-b39d-b22b9d3a7ebe' before making global git config changes
+npx in a pnpm-pinned project, npm 11 | Adding repository directory to the temporary git global config as a safe directory
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 11 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+npx in a pnpm-pinned project, npm 11 | ##[group]Initializing the repository
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 11 | hint: Using 'master' as the name for the initial branch. This default branch name
+npx in a pnpm-pinned project, npm 11 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+npx in a pnpm-pinned project, npm 11 | hint: to use in all of your new repositories, which will suppress this warning,
+npx in a pnpm-pinned project, npm 11 | hint: call:
+npx in a pnpm-pinned project, npm 11 | hint:
+npx in a pnpm-pinned project, npm 11 | hint: 	git config --global init.defaultBranch <name>
+npx in a pnpm-pinned project, npm 11 | hint:
+npx in a pnpm-pinned project, npm 11 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+npx in a pnpm-pinned project, npm 11 | hint: 'development'. The just-created branch can be renamed via this command:
+npx in a pnpm-pinned project, npm 11 | hint:
+npx in a pnpm-pinned project, npm 11 | hint: 	git branch -m <name>
+npx in a pnpm-pinned project, npm 11 | hint:
+npx in a pnpm-pinned project, npm 11 | hint: Disable this message with "git config set advice.defaultBranchName false"
+npx in a pnpm-pinned project, npm 11 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]Disabling automatic garbage collection
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local gc.auto 0
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]Setting up auth
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]Fetching the repository
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+npx in a pnpm-pinned project, npm 11 | From https://github.com/nils44344/nk-repro
+npx in a pnpm-pinned project, npm 11 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | ##[group]Determining the checkout info
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git sparse-checkout disable
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+npx in a pnpm-pinned project, npm 11 | ##[group]Checking out the ref
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+npx in a pnpm-pinned project, npm 11 | Switched to a new branch 'main'
+npx in a pnpm-pinned project, npm 11 | branch 'main' set up to track 'origin/main'.
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git log -1 --format=%H
+npx in a pnpm-pinned project, npm 11 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+npx in a pnpm-pinned project, npm 11	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:22.5758117Z ##[group]Run actions/setup-node@v7.1.0
+npx in a pnpm-pinned project, npm 11 | with:
+npx in a pnpm-pinned project, npm 11 |   node-version: 24
+npx in a pnpm-pinned project, npm 11 |   check-latest: false
+npx in a pnpm-pinned project, npm 11 |   token: ***
+npx in a pnpm-pinned project, npm 11 |   package-manager-cache: true
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+npx in a pnpm-pinned project, npm 11 | ##[group]Environment details
+npx in a pnpm-pinned project, npm 11 | node: v24.22.3
+npx in a pnpm-pinned project, npm 11 | npm: 11.19.1
+npx in a pnpm-pinned project, npm 11 | yarn: 1.22.22
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11	Run npm install -g npm@11 >/dev/null 2>&1; node -v; npm -v	﻿2026-12-01T04:32:23.2265331Z ##[group]Run npm install -g npm@11 >/dev/null 2>&1; node -v; npm -v
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mnpm install -g npm@11 >/dev/null 2>&1; node -v; npm -v^[[0m
+npx in a pnpm-pinned project, npm 11 | shell: /usr/bin/bash -e {0}
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | v24.22.3
+npx in a pnpm-pinned project, npm 11 | 11.21.3
+npx in a pnpm-pinned project, npm 11	cases	﻿2026-12-01T04:32:27.0687863Z ##[group]Run set +e
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mset +e^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mfor P in pnpm pnpm-warn; do^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1m  cd "$GITHUB_WORKSPACE/npm-ebaddevengines/$P"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1m  echo "--- [$P] devEngines: $(node -p 'JSON.stringify(require("./package.json").devEngines)')"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1m  echo "\$ npx -y cowsay@1.6.0 hi"; npx -y cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1m  echo "\$ npm exec -y -- cowsay@1.6.0 hi"; npm exec -y -- cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1m  echo "\$ npm -v"; npm -v 2>&1 | tail -4; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mdone^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mcd "$GITHUB_WORKSPACE/npm-ebaddevengines/pnpm"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mecho "--- [pnpm] npx --prefix /tmp"; npx -y --prefix /tmp cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 11 | ^[[36;1mecho "--- [pnpm] from another directory"; (cd /tmp && npx -y cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}")^[[0m
+npx in a pnpm-pinned project, npm 11 | shell: /usr/bin/bash -e {0}
+npx in a pnpm-pinned project, npm 11 | ##[endgroup]
+npx in a pnpm-pinned project, npm 11 | --- [pnpm] devEngines: {"packageManager":{"name":"pnpm","version":"^10.0.0"}}
+npx in a pnpm-pinned project, npm 11 | $ npx -y cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES Invalid name "pnpm" does not match "npm" for "packageManager"
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES {
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES   current: { name: 'npm', version: '11.21.3' },
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES   required: { name: 'pnpm', version: '^10.0.0' }
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES }
+npx in a pnpm-pinned project, npm 11 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_27_166Z-debug-0.log
+npx in a pnpm-pinned project, npm 11 | exit=1
+npx in a pnpm-pinned project, npm 11 | $ npm exec -y -- cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES Invalid name "pnpm" does not match "npm" for "packageManager"
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES {
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES   current: { name: 'npm', version: '11.21.3' },
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES   required: { name: 'pnpm', version: '^10.0.0' }
+npx in a pnpm-pinned project, npm 11 | npm error EBADDEVENGINES }
+npx in a pnpm-pinned project, npm 11 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_27_455Z-debug-0.log
+npx in a pnpm-pinned project, npm 11 | exit=1
+npx in a pnpm-pinned project, npm 11 | $ npm -v
+npx in a pnpm-pinned project, npm 11 | 11.21.3
+npx in a pnpm-pinned project, npm 11 | exit=0
+npx in a pnpm-pinned project, npm 11 | --- [pnpm-warn] devEngines: {"packageManager":{"name":"pnpm","version":"^10.0.0","onFail":"warn"}}
+npx in a pnpm-pinned project, npm 11 | $ npx -y cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 11 |  ----
+npx in a pnpm-pinned project, npm 11 |         \   ^__^
+npx in a pnpm-pinned project, npm 11 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 11 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 11 |                 ||----w |
+npx in a pnpm-pinned project, npm 11 |                 ||     ||
+npx in a pnpm-pinned project, npm 11 | exit=0
+npx in a pnpm-pinned project, npm 11 | $ npm exec -y -- cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 11 |  ----
+npx in a pnpm-pinned project, npm 11 |         \   ^__^
+npx in a pnpm-pinned project, npm 11 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 11 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 11 |                 ||----w |
+npx in a pnpm-pinned project, npm 11 |                 ||     ||
+npx in a pnpm-pinned project, npm 11 | exit=0
+npx in a pnpm-pinned project, npm 11 | $ npm -v
+npx in a pnpm-pinned project, npm 11 | 11.21.3
+npx in a pnpm-pinned project, npm 11 | exit=0
+npx in a pnpm-pinned project, npm 11 | --- [pnpm] npx --prefix /tmp
+npx in a pnpm-pinned project, npm 11 |  ----
+npx in a pnpm-pinned project, npm 11 |         \   ^__^
+npx in a pnpm-pinned project, npm 11 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 11 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 11 |                 ||----w |
+npx in a pnpm-pinned project, npm 11 |                 ||     ||
+npx in a pnpm-pinned project, npm 11 | exit=0
+npx in a pnpm-pinned project, npm 11 | --- [pnpm] from another directory
+npx in a pnpm-pinned project, npm 11 |  ----
+npx in a pnpm-pinned project, npm 11 |         \   ^__^
+npx in a pnpm-pinned project, npm 11 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 11 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 11 |                 ||----w |
+npx in a pnpm-pinned project, npm 11 |                 ||     ||
+npx in a pnpm-pinned project, npm 11 | exit=0
+npx in a pnpm-pinned project, npm 11	Post Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:30.3712598Z Post job cleanup.
+npx in a pnpm-pinned project, npm 11	Post Run actions/checkout@v5	﻿2026-12-01T04:32:30.5097220Z Post job cleanup.
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git version
+npx in a pnpm-pinned project, npm 11 | git version 2.56.1
+npx in a pnpm-pinned project, npm 11 | Temporarily overriding HOME='/home/runner/work/_temp/d7718211-a8c1-4ff9-b241-ea23334abe03' before making global git config changes
+npx in a pnpm-pinned project, npm 11 | Adding repository directory to the temporary git global config as a safe directory
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+npx in a pnpm-pinned project, npm 11 | http.https://github.com/.extraheader
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+npx in a pnpm-pinned project, npm 11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+npx in a pnpm-pinned project, npm 11	Complete job	﻿2026-12-01T04:32:30.7549999Z Cleaning up orphan processes
+setup-node 22 no cache, npm@11 first, devEngines npm11	Set up job	﻿2026-12-01T04:32:21.8022781Z Current runner version: '2.338.2'
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Runner Image Provisioner
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Hosted Compute Agent
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Version: 20261111.635
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Build Date: 2026-11-11T01:49:01Z
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Worker ID: {2c0dcb4e-7f1a-4390-bbbe-8ae43ab66695}
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Region: westus
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Cloud: Azure
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Operating System
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Ubuntu
+setup-node 22 no cache, npm@11 first, devEngines npm11 | 26.04.1
+setup-node 22 no cache, npm@11 first, devEngines npm11 | LTS
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Runner Image
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Image: ubuntu-26.04
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Version: 20261122.9.1
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]GITHUB_TOKEN Permissions
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Contents: read
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Metadata: read
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Packages: read
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Secret source: Actions
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Cache mode: write
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Prepare workflow directory
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Prepare all required actions
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Getting action download info
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Complete job name: setup-node 22 no cache, npm@11 first, devEngines npm11
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/checkout@v5	﻿2026-12-01T04:32:22.6587219Z ##[group]Run actions/checkout@v5
+setup-node 22 no cache, npm@11 first, devEngines npm11 | with:
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   repository: nils44344/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   token: ***
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   ssh-strict: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   ssh-user: git
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   persist-credentials: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   clean: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   sparse-checkout-cone-mode: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   fetch-depth: 1
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   fetch-tags: false
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   show-progress: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   lfs: false
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   submodules: false
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   set-safe-directory: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   allow-unsafe-pr-checkout: false
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Syncing repository: nils44344/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Getting Git version info
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git version
+setup-node 22 no cache, npm@11 first, devEngines npm11 | git version 2.56.1
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Temporarily overriding HOME='/home/runner/work/_temp/4f895512-ae12-4aa7-a3e5-fa8bceac12d3' before making global git config changes
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Initializing the repository
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: call:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: 	git config --global init.defaultBranch <name>
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: 	git branch -m <name>
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Disabling automatic garbage collection
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local gc.auto 0
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Setting up auth
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Fetching the repository
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 22 no cache, npm@11 first, devEngines npm11 | From https://github.com/nils44344/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Determining the checkout info
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git sparse-checkout disable
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Checking out the ref
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Switched to a new branch 'main'
+setup-node 22 no cache, npm@11 first, devEngines npm11 | branch 'main' set up to track 'origin/main'.
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git log -1 --format=%H
+setup-node 22 no cache, npm@11 first, devEngines npm11 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run cp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json .	﻿2026-12-01T04:32:23.7799698Z ##[group]Run cp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json .
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ^[[36;1mcp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json .^[[0m
+setup-node 22 no cache, npm@11 first, devEngines npm11 | shell: /usr/bin/bash -e {0}
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:23.8183513Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 22 no cache, npm@11 first, devEngines npm11 | with:
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   node-version: 22
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   check-latest: false
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   token: ***
+setup-node 22 no cache, npm@11 first, devEngines npm11 |   package-manager-cache: true
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[group]Environment details
+setup-node 22 no cache, npm@11 first, devEngines npm11 | node: v22.23.5
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm: 10.9.9
+setup-node 22 no cache, npm@11 first, devEngines npm11 | yarn: 1.22.22
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[endgroup]
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Detected npm as the package manager from package.json's packageManager field. Auto caching has been enabled for npm. If you want to disable it, set package-manager-cache input to false
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error code EBADDEVENGINES
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES Invalid semver version "^11.10.0" does not match "10.9.9" for "packageManager"
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES {
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES   current: { name: 'npm', version: '10.9.9' },
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES   required: { name: 'npm', version: '^11.10.0' }
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error EBADDEVENGINES }
+setup-node 22 no cache, npm@11 first, devEngines npm11 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_27_404Z-debug-0.log
+setup-node 22 no cache, npm@11 first, devEngines npm11 | ##[error]npm error code EBADDEVENGINES
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid semver version "^11.10.0" does not match "10.9.9" for "packageManager"
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES {
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   current: { name: 'npm', version: '10.9.9' },
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   required: { name: 'npm', version: '^11.10.0' }
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES }
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_27_404Z-debug-0.log
+setup-node 22 no cache, npm@11 first, devEngines npm11	Run actions/setup-node@v7.1.0	
+setup-node 22 no cache, npm@11 first, devEngines npm11	Post Run actions/checkout@v5	﻿2026-12-01T04:32:27.8049524Z Post job cleanup.
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git version
+setup-node 22 no cache, npm@11 first, devEngines npm11 | git version 2.56.1
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Temporarily overriding HOME='/home/runner/work/_temp/3d11760e-ac0c-4d22-a6a9-0359e0d10005' before making global git config changes
+setup-node 22 no cache, npm@11 first, devEngines npm11 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 22 no cache, npm@11 first, devEngines npm11 | http.https://github.com/.extraheader
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 22 no cache, npm@11 first, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 22 no cache, npm@11 first, devEngines npm11	Complete job	﻿2026-12-01T04:32:28.0609771Z Cleaning up orphan processes
+setup-node 22 cache npm, devEngines npm11	Set up job	﻿2026-12-01T04:32:21.9888950Z Current runner version: '2.338.2'
+setup-node 22 cache npm, devEngines npm11 | ##[group]Runner Image Provisioner
+setup-node 22 cache npm, devEngines npm11 | Hosted Compute Agent
+setup-node 22 cache npm, devEngines npm11 | Version: 20261111.635
+setup-node 22 cache npm, devEngines npm11 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 22 cache npm, devEngines npm11 | Build Date: 2026-11-11T01:49:01Z
+setup-node 22 cache npm, devEngines npm11 | Worker ID: {3ed9aeb8-3cb3-48ee-8da0-e6f8eca4037d}
+setup-node 22 cache npm, devEngines npm11 | Region: us-west-2
+setup-node 22 cache npm, devEngines npm11 | Cloud: AWS
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]Operating System
+setup-node 22 cache npm, devEngines npm11 | Ubuntu
+setup-node 22 cache npm, devEngines npm11 | 26.04.1
+setup-node 22 cache npm, devEngines npm11 | LTS
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]Runner Image
+setup-node 22 cache npm, devEngines npm11 | Image: ubuntu-26.04
+setup-node 22 cache npm, devEngines npm11 | Version: 20261122.9.1
+setup-node 22 cache npm, devEngines npm11 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 22 cache npm, devEngines npm11 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]GITHUB_TOKEN Permissions
+setup-node 22 cache npm, devEngines npm11 | Contents: read
+setup-node 22 cache npm, devEngines npm11 | Metadata: read
+setup-node 22 cache npm, devEngines npm11 | Packages: read
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | Secret source: Actions
+setup-node 22 cache npm, devEngines npm11 | Cache mode: write
+setup-node 22 cache npm, devEngines npm11 | Prepare workflow directory
+setup-node 22 cache npm, devEngines npm11 | Prepare all required actions
+setup-node 22 cache npm, devEngines npm11 | Getting action download info
+setup-node 22 cache npm, devEngines npm11 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 22 cache npm, devEngines npm11 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 22 cache npm, devEngines npm11 | Complete job name: setup-node 22 cache npm, devEngines npm11
+setup-node 22 cache npm, devEngines npm11	Run actions/checkout@v5	﻿2026-12-01T04:32:23.8076500Z ##[group]Run actions/checkout@v5
+setup-node 22 cache npm, devEngines npm11 | with:
+setup-node 22 cache npm, devEngines npm11 |   repository: nils44344/nk-repro
+setup-node 22 cache npm, devEngines npm11 |   token: ***
+setup-node 22 cache npm, devEngines npm11 |   ssh-strict: true
+setup-node 22 cache npm, devEngines npm11 |   ssh-user: git
+setup-node 22 cache npm, devEngines npm11 |   persist-credentials: true
+setup-node 22 cache npm, devEngines npm11 |   clean: true
+setup-node 22 cache npm, devEngines npm11 |   sparse-checkout-cone-mode: true
+setup-node 22 cache npm, devEngines npm11 |   fetch-depth: 1
+setup-node 22 cache npm, devEngines npm11 |   fetch-tags: false
+setup-node 22 cache npm, devEngines npm11 |   show-progress: true
+setup-node 22 cache npm, devEngines npm11 |   lfs: false
+setup-node 22 cache npm, devEngines npm11 |   submodules: false
+setup-node 22 cache npm, devEngines npm11 |   set-safe-directory: true
+setup-node 22 cache npm, devEngines npm11 |   allow-unsafe-pr-checkout: false
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | Syncing repository: nils44344/nk-repro
+setup-node 22 cache npm, devEngines npm11 | ##[group]Getting Git version info
+setup-node 22 cache npm, devEngines npm11 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git version
+setup-node 22 cache npm, devEngines npm11 | git version 2.56.1
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | Temporarily overriding HOME='/home/runner/work/_temp/47d82f25-b6f1-41a2-8fe2-a86df27379fd' before making global git config changes
+setup-node 22 cache npm, devEngines npm11 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 22 cache npm, devEngines npm11 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 22 cache npm, devEngines npm11 | ##[group]Initializing the repository
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 22 cache npm, devEngines npm11 | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 22 cache npm, devEngines npm11 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 22 cache npm, devEngines npm11 | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 22 cache npm, devEngines npm11 | hint: call:
+setup-node 22 cache npm, devEngines npm11 | hint:
+setup-node 22 cache npm, devEngines npm11 | hint: 	git config --global init.defaultBranch <name>
+setup-node 22 cache npm, devEngines npm11 | hint:
+setup-node 22 cache npm, devEngines npm11 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 22 cache npm, devEngines npm11 | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 22 cache npm, devEngines npm11 | hint:
+setup-node 22 cache npm, devEngines npm11 | hint: 	git branch -m <name>
+setup-node 22 cache npm, devEngines npm11 | hint:
+setup-node 22 cache npm, devEngines npm11 | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 22 cache npm, devEngines npm11 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]Disabling automatic garbage collection
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local gc.auto 0
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]Setting up auth
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]Fetching the repository
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 22 cache npm, devEngines npm11 | From https://github.com/nils44344/nk-repro
+setup-node 22 cache npm, devEngines npm11 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | ##[group]Determining the checkout info
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git sparse-checkout disable
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 22 cache npm, devEngines npm11 | ##[group]Checking out the ref
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 22 cache npm, devEngines npm11 | Switched to a new branch 'main'
+setup-node 22 cache npm, devEngines npm11 | branch 'main' set up to track 'origin/main'.
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git log -1 --format=%H
+setup-node 22 cache npm, devEngines npm11 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 22 cache npm, devEngines npm11	Run cp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json . && cat package.json	﻿2026-12-01T04:32:28.2823894Z ##[group]Run cp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json . && cat package.json
+setup-node 22 cache npm, devEngines npm11 | ^[[36;1mcp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json . && cat package.json^[[0m
+setup-node 22 cache npm, devEngines npm11 | shell: /usr/bin/bash -e {0}
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | {
+setup-node 22 cache npm, devEngines npm11 |   "name": "devengines-npm11",
+setup-node 22 cache npm, devEngines npm11 |   "version": "1.0.0",
+setup-node 22 cache npm, devEngines npm11 |   "private": true,
+setup-node 22 cache npm, devEngines npm11 |   "devEngines": { "packageManager": { "name": "npm", "version": "^11.10.0" } }
+setup-node 22 cache npm, devEngines npm11 | }
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:28.5665648Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 22 cache npm, devEngines npm11 | with:
+setup-node 22 cache npm, devEngines npm11 |   node-version: 22
+setup-node 22 cache npm, devEngines npm11 |   cache: npm
+setup-node 22 cache npm, devEngines npm11 |   check-latest: false
+setup-node 22 cache npm, devEngines npm11 |   token: ***
+setup-node 22 cache npm, devEngines npm11 |   package-manager-cache: true
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+setup-node 22 cache npm, devEngines npm11 | ##[group]Environment details
+setup-node 22 cache npm, devEngines npm11 | node: v22.23.5
+setup-node 22 cache npm, devEngines npm11 | npm: 10.9.9
+setup-node 22 cache npm, devEngines npm11 | yarn: 1.22.22
+setup-node 22 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 22 cache npm, devEngines npm11 | [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+setup-node 22 cache npm, devEngines npm11 | npm error code EBADDEVENGINES
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES Invalid semver version "^11.10.0" does not match "10.9.9" for "packageManager"
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES {
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES   current: { name: 'npm', version: '10.9.9' },
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES   required: { name: 'npm', version: '^11.10.0' }
+setup-node 22 cache npm, devEngines npm11 | npm error EBADDEVENGINES }
+setup-node 22 cache npm, devEngines npm11 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_33_178Z-debug-0.log
+setup-node 22 cache npm, devEngines npm11 | ##[error]npm error code EBADDEVENGINES
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid semver version "^11.10.0" does not match "10.9.9" for "packageManager"
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES {
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   current: { name: 'npm', version: '10.9.9' },
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   required: { name: 'npm', version: '^11.10.0' }
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES }
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_33_178Z-debug-0.log
+setup-node 22 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	
+setup-node 22 cache npm, devEngines npm11	Post Run actions/checkout@v5	﻿2026-12-01T04:32:33.4898630Z Post job cleanup.
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git version
+setup-node 22 cache npm, devEngines npm11 | git version 2.56.1
+setup-node 22 cache npm, devEngines npm11 | Temporarily overriding HOME='/home/runner/work/_temp/7c8e9f7d-444a-4244-9d36-18201e856592' before making global git config changes
+setup-node 22 cache npm, devEngines npm11 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 22 cache npm, devEngines npm11 | http.https://github.com/.extraheader
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 22 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 22 cache npm, devEngines npm11	Complete job	﻿2026-12-01T04:32:33.6413317Z Cleaning up orphan processes
+setup-node 24 cache npm, devEngines npm12	Set up job	﻿2026-12-01T04:32:21.0367632Z Current runner version: '2.338.2'
+setup-node 24 cache npm, devEngines npm12 | ##[group]Runner Image Provisioner
+setup-node 24 cache npm, devEngines npm12 | Hosted Compute Agent
+setup-node 24 cache npm, devEngines npm12 | Version: 20261111.635
+setup-node 24 cache npm, devEngines npm12 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 24 cache npm, devEngines npm12 | Build Date: 2026-11-11T01:49:01Z
+setup-node 24 cache npm, devEngines npm12 | Worker ID: {dfa77e9c-389f-419a-be43-b32afb1acc5d}
+setup-node 24 cache npm, devEngines npm12 | Region: centralus
+setup-node 24 cache npm, devEngines npm12 | Cloud: Azure
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]Operating System
+setup-node 24 cache npm, devEngines npm12 | Ubuntu
+setup-node 24 cache npm, devEngines npm12 | 26.04.1
+setup-node 24 cache npm, devEngines npm12 | LTS
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]Runner Image
+setup-node 24 cache npm, devEngines npm12 | Image: ubuntu-26.04
+setup-node 24 cache npm, devEngines npm12 | Version: 20261122.9.1
+setup-node 24 cache npm, devEngines npm12 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 24 cache npm, devEngines npm12 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]GITHUB_TOKEN Permissions
+setup-node 24 cache npm, devEngines npm12 | Contents: read
+setup-node 24 cache npm, devEngines npm12 | Metadata: read
+setup-node 24 cache npm, devEngines npm12 | Packages: read
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | Secret source: Actions
+setup-node 24 cache npm, devEngines npm12 | Cache mode: write
+setup-node 24 cache npm, devEngines npm12 | Prepare workflow directory
+setup-node 24 cache npm, devEngines npm12 | Prepare all required actions
+setup-node 24 cache npm, devEngines npm12 | Getting action download info
+setup-node 24 cache npm, devEngines npm12 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 24 cache npm, devEngines npm12 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 24 cache npm, devEngines npm12 | Complete job name: setup-node 24 cache npm, devEngines npm12
+setup-node 24 cache npm, devEngines npm12	Run actions/checkout@v5	﻿2026-12-01T04:32:21.6637019Z ##[group]Run actions/checkout@v5
+setup-node 24 cache npm, devEngines npm12 | with:
+setup-node 24 cache npm, devEngines npm12 |   repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12 |   token: ***
+setup-node 24 cache npm, devEngines npm12 |   ssh-strict: true
+setup-node 24 cache npm, devEngines npm12 |   ssh-user: git
+setup-node 24 cache npm, devEngines npm12 |   persist-credentials: true
+setup-node 24 cache npm, devEngines npm12 |   clean: true
+setup-node 24 cache npm, devEngines npm12 |   sparse-checkout-cone-mode: true
+setup-node 24 cache npm, devEngines npm12 |   fetch-depth: 1
+setup-node 24 cache npm, devEngines npm12 |   fetch-tags: false
+setup-node 24 cache npm, devEngines npm12 |   show-progress: true
+setup-node 24 cache npm, devEngines npm12 |   lfs: false
+setup-node 24 cache npm, devEngines npm12 |   submodules: false
+setup-node 24 cache npm, devEngines npm12 |   set-safe-directory: true
+setup-node 24 cache npm, devEngines npm12 |   allow-unsafe-pr-checkout: false
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | Syncing repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12 | ##[group]Getting Git version info
+setup-node 24 cache npm, devEngines npm12 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm12 | git version 2.56.1
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | Temporarily overriding HOME='/home/runner/work/_temp/603c301d-1599-4d48-9db9-5607b96c47ea' before making global git config changes
+setup-node 24 cache npm, devEngines npm12 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm12 | ##[group]Initializing the repository
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12 | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 24 cache npm, devEngines npm12 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 24 cache npm, devEngines npm12 | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 24 cache npm, devEngines npm12 | hint: call:
+setup-node 24 cache npm, devEngines npm12 | hint:
+setup-node 24 cache npm, devEngines npm12 | hint: 	git config --global init.defaultBranch <name>
+setup-node 24 cache npm, devEngines npm12 | hint:
+setup-node 24 cache npm, devEngines npm12 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 24 cache npm, devEngines npm12 | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 24 cache npm, devEngines npm12 | hint:
+setup-node 24 cache npm, devEngines npm12 | hint: 	git branch -m <name>
+setup-node 24 cache npm, devEngines npm12 | hint:
+setup-node 24 cache npm, devEngines npm12 | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 24 cache npm, devEngines npm12 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]Disabling automatic garbage collection
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local gc.auto 0
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]Setting up auth
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]Fetching the repository
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm12 | From https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | ##[group]Determining the checkout info
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git sparse-checkout disable
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 24 cache npm, devEngines npm12 | ##[group]Checking out the ref
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm12 | Switched to a new branch 'main'
+setup-node 24 cache npm, devEngines npm12 | branch 'main' set up to track 'origin/main'.
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git log -1 --format=%H
+setup-node 24 cache npm, devEngines npm12 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 24 cache npm, devEngines npm12	Run cp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json . && cat package.json	﻿2026-12-01T04:32:22.6926289Z ##[group]Run cp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json . && cat package.json
+setup-node 24 cache npm, devEngines npm12 | ^[[36;1mcp npm-ebaddevengines/npm12/package.json npm-ebaddevengines/npm12/package-lock.json . && cat package.json^[[0m
+setup-node 24 cache npm, devEngines npm12 | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | {
+setup-node 24 cache npm, devEngines npm12 |   "name": "devengines-npm12",
+setup-node 24 cache npm, devEngines npm12 |   "version": "1.0.0",
+setup-node 24 cache npm, devEngines npm12 |   "private": true,
+setup-node 24 cache npm, devEngines npm12 |   "devEngines": { "packageManager": { "name": "npm", "version": "^12.0.0" } }
+setup-node 24 cache npm, devEngines npm12 | }
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:22.7237426Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 24 cache npm, devEngines npm12 | with:
+setup-node 24 cache npm, devEngines npm12 |   node-version: 24
+setup-node 24 cache npm, devEngines npm12 |   cache: npm
+setup-node 24 cache npm, devEngines npm12 |   check-latest: false
+setup-node 24 cache npm, devEngines npm12 |   token: ***
+setup-node 24 cache npm, devEngines npm12 |   package-manager-cache: true
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+setup-node 24 cache npm, devEngines npm12 | ##[group]Environment details
+setup-node 24 cache npm, devEngines npm12 | node: v24.22.3
+setup-node 24 cache npm, devEngines npm12 | npm: 11.19.1
+setup-node 24 cache npm, devEngines npm12 | yarn: 1.22.22
+setup-node 24 cache npm, devEngines npm12 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12 | [command]/opt/hostedtoolcache/node/24.22.3/x64/bin/npm config get cache
+setup-node 24 cache npm, devEngines npm12 | npm error code EBADDEVENGINES
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.19.1" for "packageManager"
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES {
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES   current: { name: 'npm', version: '11.19.1' },
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0' }
+setup-node 24 cache npm, devEngines npm12 | npm error EBADDEVENGINES }
+setup-node 24 cache npm, devEngines npm12 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_23_198Z-debug-0.log
+setup-node 24 cache npm, devEngines npm12 | ##[error]npm error code EBADDEVENGINES
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES The developer of this package has specified the following through devEngines
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid devEngines.packageManager
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES Invalid semver version "^12.0.0" does not match "11.19.1" for "packageManager"
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES {
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   current: { name: 'npm', version: '11.19.1' },
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES   required: { name: 'npm', version: '^12.0.0' }
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error EBADDEVENGINES }
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_23_198Z-debug-0.log
+setup-node 24 cache npm, devEngines npm12	Run actions/setup-node@v7.1.0	
+setup-node 24 cache npm, devEngines npm12	Post Run actions/checkout@v5	﻿2026-12-01T04:32:23.3350374Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm12 | git version 2.56.1
+setup-node 24 cache npm, devEngines npm12 | Temporarily overriding HOME='/home/runner/work/_temp/cff5e6a1-4da8-4e36-8f1d-c1d5b223266f' before making global git config changes
+setup-node 24 cache npm, devEngines npm12 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm12 | http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm12	Complete job	﻿2026-12-01T04:32:23.5190511Z Cleaning up orphan processes
+setup-node 24 cache npm, devEngines npm12-ignore	Set up job	﻿2026-12-01T04:32:21.8120936Z Current runner version: '2.338.2'
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Runner Image Provisioner
+setup-node 24 cache npm, devEngines npm12-ignore | Hosted Compute Agent
+setup-node 24 cache npm, devEngines npm12-ignore | Version: 20261111.635
+setup-node 24 cache npm, devEngines npm12-ignore | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 24 cache npm, devEngines npm12-ignore | Build Date: 2026-11-11T01:49:01Z
+setup-node 24 cache npm, devEngines npm12-ignore | Worker ID: {50580946-227c-4920-8881-0d1b2eb61955}
+setup-node 24 cache npm, devEngines npm12-ignore | Region: us-west-2
+setup-node 24 cache npm, devEngines npm12-ignore | Cloud: AWS
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Operating System
+setup-node 24 cache npm, devEngines npm12-ignore | Ubuntu
+setup-node 24 cache npm, devEngines npm12-ignore | 26.04.1
+setup-node 24 cache npm, devEngines npm12-ignore | LTS
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Runner Image
+setup-node 24 cache npm, devEngines npm12-ignore | Image: ubuntu-26.04
+setup-node 24 cache npm, devEngines npm12-ignore | Version: 20261122.9.1
+setup-node 24 cache npm, devEngines npm12-ignore | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 24 cache npm, devEngines npm12-ignore | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]GITHUB_TOKEN Permissions
+setup-node 24 cache npm, devEngines npm12-ignore | Contents: read
+setup-node 24 cache npm, devEngines npm12-ignore | Metadata: read
+setup-node 24 cache npm, devEngines npm12-ignore | Packages: read
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | Secret source: Actions
+setup-node 24 cache npm, devEngines npm12-ignore | Cache mode: write
+setup-node 24 cache npm, devEngines npm12-ignore | Prepare workflow directory
+setup-node 24 cache npm, devEngines npm12-ignore | Prepare all required actions
+setup-node 24 cache npm, devEngines npm12-ignore | Getting action download info
+setup-node 24 cache npm, devEngines npm12-ignore | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 24 cache npm, devEngines npm12-ignore | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 24 cache npm, devEngines npm12-ignore | Complete job name: setup-node 24 cache npm, devEngines npm12-ignore
+setup-node 24 cache npm, devEngines npm12-ignore	Run actions/checkout@v5	﻿2026-12-01T04:32:24.0340106Z ##[group]Run actions/checkout@v5
+setup-node 24 cache npm, devEngines npm12-ignore | with:
+setup-node 24 cache npm, devEngines npm12-ignore |   repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore |   token: ***
+setup-node 24 cache npm, devEngines npm12-ignore |   ssh-strict: true
+setup-node 24 cache npm, devEngines npm12-ignore |   ssh-user: git
+setup-node 24 cache npm, devEngines npm12-ignore |   persist-credentials: true
+setup-node 24 cache npm, devEngines npm12-ignore |   clean: true
+setup-node 24 cache npm, devEngines npm12-ignore |   sparse-checkout-cone-mode: true
+setup-node 24 cache npm, devEngines npm12-ignore |   fetch-depth: 1
+setup-node 24 cache npm, devEngines npm12-ignore |   fetch-tags: false
+setup-node 24 cache npm, devEngines npm12-ignore |   show-progress: true
+setup-node 24 cache npm, devEngines npm12-ignore |   lfs: false
+setup-node 24 cache npm, devEngines npm12-ignore |   submodules: false
+setup-node 24 cache npm, devEngines npm12-ignore |   set-safe-directory: true
+setup-node 24 cache npm, devEngines npm12-ignore |   allow-unsafe-pr-checkout: false
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | Syncing repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Getting Git version info
+setup-node 24 cache npm, devEngines npm12-ignore | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm12-ignore | git version 2.56.1
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | Temporarily overriding HOME='/home/runner/work/_temp/4aeead4d-e77b-45eb-9687-b561476625d9' before making global git config changes
+setup-node 24 cache npm, devEngines npm12-ignore | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Initializing the repository
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 24 cache npm, devEngines npm12-ignore | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 24 cache npm, devEngines npm12-ignore | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 24 cache npm, devEngines npm12-ignore | hint: call:
+setup-node 24 cache npm, devEngines npm12-ignore | hint:
+setup-node 24 cache npm, devEngines npm12-ignore | hint: 	git config --global init.defaultBranch <name>
+setup-node 24 cache npm, devEngines npm12-ignore | hint:
+setup-node 24 cache npm, devEngines npm12-ignore | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 24 cache npm, devEngines npm12-ignore | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 24 cache npm, devEngines npm12-ignore | hint:
+setup-node 24 cache npm, devEngines npm12-ignore | hint: 	git branch -m <name>
+setup-node 24 cache npm, devEngines npm12-ignore | hint:
+setup-node 24 cache npm, devEngines npm12-ignore | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 24 cache npm, devEngines npm12-ignore | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Disabling automatic garbage collection
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local gc.auto 0
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Setting up auth
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Fetching the repository
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm12-ignore | From https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Determining the checkout info
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git sparse-checkout disable
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Checking out the ref
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm12-ignore | Switched to a new branch 'main'
+setup-node 24 cache npm, devEngines npm12-ignore | branch 'main' set up to track 'origin/main'.
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git log -1 --format=%H
+setup-node 24 cache npm, devEngines npm12-ignore | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 24 cache npm, devEngines npm12-ignore	Run cp npm-ebaddevengines/npm12-ignore/package.json npm-ebaddevengines/npm12-ignore/package-lock.json . && cat package.json	﻿2026-12-01T04:32:28.3447010Z ##[group]Run cp npm-ebaddevengines/npm12-ignore/package.json npm-ebaddevengines/npm12-ignore/package-lock.json . && cat package.json
+setup-node 24 cache npm, devEngines npm12-ignore | ^[[36;1mcp npm-ebaddevengines/npm12-ignore/package.json npm-ebaddevengines/npm12-ignore/package-lock.json . && cat package.json^[[0m
+setup-node 24 cache npm, devEngines npm12-ignore | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | {
+setup-node 24 cache npm, devEngines npm12-ignore |   "name": "devengines-npm12-ignore",
+setup-node 24 cache npm, devEngines npm12-ignore |   "version": "1.0.0",
+setup-node 24 cache npm, devEngines npm12-ignore |   "private": true,
+setup-node 24 cache npm, devEngines npm12-ignore |   "devEngines": { "packageManager": { "name": "npm", "version": "^12.0.0", "onFail": "ignore" } }
+setup-node 24 cache npm, devEngines npm12-ignore | }
+setup-node 24 cache npm, devEngines npm12-ignore	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:28.8802592Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 24 cache npm, devEngines npm12-ignore | with:
+setup-node 24 cache npm, devEngines npm12-ignore |   node-version: 24
+setup-node 24 cache npm, devEngines npm12-ignore |   cache: npm
+setup-node 24 cache npm, devEngines npm12-ignore |   check-latest: false
+setup-node 24 cache npm, devEngines npm12-ignore |   token: ***
+setup-node 24 cache npm, devEngines npm12-ignore |   package-manager-cache: true
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+setup-node 24 cache npm, devEngines npm12-ignore | ##[group]Environment details
+setup-node 24 cache npm, devEngines npm12-ignore | node: v24.22.3
+setup-node 24 cache npm, devEngines npm12-ignore | npm: 11.19.1
+setup-node 24 cache npm, devEngines npm12-ignore | yarn: 1.22.22
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/opt/hostedtoolcache/node/24.22.3/x64/bin/npm config get cache
+setup-node 24 cache npm, devEngines npm12-ignore | /home/runner/.npm
+setup-node 24 cache npm, devEngines npm12-ignore | npm cache is not found
+setup-node 24 cache npm, devEngines npm12-ignore	Run node -v; npm -v; npm ci; echo "npm ci exit=$?"	﻿2026-12-01T04:32:33.7780225Z ##[group]Run node -v; npm -v; npm ci; echo "npm ci exit=$?"
+setup-node 24 cache npm, devEngines npm12-ignore | ^[[36;1mnode -v; npm -v; npm ci; echo "npm ci exit=$?"^[[0m
+setup-node 24 cache npm, devEngines npm12-ignore | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm12-ignore | ##[endgroup]
+setup-node 24 cache npm, devEngines npm12-ignore | v24.22.3
+setup-node 24 cache npm, devEngines npm12-ignore | 11.19.1
+setup-node 24 cache npm, devEngines npm12-ignore | 
+setup-node 24 cache npm, devEngines npm12-ignore | up to date, audited 1 package in 1s
+setup-node 24 cache npm, devEngines npm12-ignore | 
+setup-node 24 cache npm, devEngines npm12-ignore | found 0 vulnerabilities
+setup-node 24 cache npm, devEngines npm12-ignore | npm ci exit=0
+setup-node 24 cache npm, devEngines npm12-ignore	Post Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:35.3662282Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/nk-repro/nk-repro --files-from manifest.txt --use-compress-program zstdmt
+setup-node 24 cache npm, devEngines npm12-ignore | Sent 866 of 866 (100.0%), 0.0 MBs/sec
+setup-node 24 cache npm, devEngines npm12-ignore | Cache saved with the key: node-cache-Linux-x64-npm-8e1bd63c20513a49b9e1cf10d449365d5b223f7037e9bbb30f71d8dd9c575842
+setup-node 24 cache npm, devEngines npm12-ignore	Post Run actions/checkout@v5	﻿2026-12-01T04:32:36.4003073Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm12-ignore | git version 2.56.1
+setup-node 24 cache npm, devEngines npm12-ignore | Temporarily overriding HOME='/home/runner/work/_temp/a3841e27-7971-4c1c-addf-215e3906f220' before making global git config changes
+setup-node 24 cache npm, devEngines npm12-ignore | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm12-ignore | http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm12-ignore | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm12-ignore	Complete job	﻿2026-12-01T04:32:36.5526867Z Cleaning up orphan processes
+setup-node 24 cache npm, devEngines npm11	Set up job	﻿2026-12-01T04:32:21.3876573Z Current runner version: '2.338.2'
+setup-node 24 cache npm, devEngines npm11 | ##[group]Runner Image Provisioner
+setup-node 24 cache npm, devEngines npm11 | Hosted Compute Agent
+setup-node 24 cache npm, devEngines npm11 | Version: 20261111.635
+setup-node 24 cache npm, devEngines npm11 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+setup-node 24 cache npm, devEngines npm11 | Build Date: 2026-11-11T01:49:01Z
+setup-node 24 cache npm, devEngines npm11 | Worker ID: {13c1ca12-2b63-4501-bffa-d134400a2d00}
+setup-node 24 cache npm, devEngines npm11 | Region: westus2
+setup-node 24 cache npm, devEngines npm11 | Cloud: Azure
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]Operating System
+setup-node 24 cache npm, devEngines npm11 | Ubuntu
+setup-node 24 cache npm, devEngines npm11 | 26.04.1
+setup-node 24 cache npm, devEngines npm11 | LTS
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]Runner Image
+setup-node 24 cache npm, devEngines npm11 | Image: ubuntu-26.04
+setup-node 24 cache npm, devEngines npm11 | Version: 20261122.9.1
+setup-node 24 cache npm, devEngines npm11 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+setup-node 24 cache npm, devEngines npm11 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]GITHUB_TOKEN Permissions
+setup-node 24 cache npm, devEngines npm11 | Contents: read
+setup-node 24 cache npm, devEngines npm11 | Metadata: read
+setup-node 24 cache npm, devEngines npm11 | Packages: read
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | Secret source: Actions
+setup-node 24 cache npm, devEngines npm11 | Cache mode: write
+setup-node 24 cache npm, devEngines npm11 | Prepare workflow directory
+setup-node 24 cache npm, devEngines npm11 | Prepare all required actions
+setup-node 24 cache npm, devEngines npm11 | Getting action download info
+setup-node 24 cache npm, devEngines npm11 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+setup-node 24 cache npm, devEngines npm11 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+setup-node 24 cache npm, devEngines npm11 | Complete job name: setup-node 24 cache npm, devEngines npm11
+setup-node 24 cache npm, devEngines npm11	Run actions/checkout@v5	﻿2026-12-01T04:32:22.2070664Z ##[group]Run actions/checkout@v5
+setup-node 24 cache npm, devEngines npm11 | with:
+setup-node 24 cache npm, devEngines npm11 |   repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm11 |   token: ***
+setup-node 24 cache npm, devEngines npm11 |   ssh-strict: true
+setup-node 24 cache npm, devEngines npm11 |   ssh-user: git
+setup-node 24 cache npm, devEngines npm11 |   persist-credentials: true
+setup-node 24 cache npm, devEngines npm11 |   clean: true
+setup-node 24 cache npm, devEngines npm11 |   sparse-checkout-cone-mode: true
+setup-node 24 cache npm, devEngines npm11 |   fetch-depth: 1
+setup-node 24 cache npm, devEngines npm11 |   fetch-tags: false
+setup-node 24 cache npm, devEngines npm11 |   show-progress: true
+setup-node 24 cache npm, devEngines npm11 |   lfs: false
+setup-node 24 cache npm, devEngines npm11 |   submodules: false
+setup-node 24 cache npm, devEngines npm11 |   set-safe-directory: true
+setup-node 24 cache npm, devEngines npm11 |   allow-unsafe-pr-checkout: false
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | Syncing repository: nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm11 | ##[group]Getting Git version info
+setup-node 24 cache npm, devEngines npm11 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm11 | git version 2.56.1
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | Temporarily overriding HOME='/home/runner/work/_temp/543b6d57-dbf5-4811-90d4-fdbdeac72198' before making global git config changes
+setup-node 24 cache npm, devEngines npm11 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm11 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+setup-node 24 cache npm, devEngines npm11 | ##[group]Initializing the repository
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm11 | hint: Using 'master' as the name for the initial branch. This default branch name
+setup-node 24 cache npm, devEngines npm11 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+setup-node 24 cache npm, devEngines npm11 | hint: to use in all of your new repositories, which will suppress this warning,
+setup-node 24 cache npm, devEngines npm11 | hint: call:
+setup-node 24 cache npm, devEngines npm11 | hint:
+setup-node 24 cache npm, devEngines npm11 | hint: 	git config --global init.defaultBranch <name>
+setup-node 24 cache npm, devEngines npm11 | hint:
+setup-node 24 cache npm, devEngines npm11 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+setup-node 24 cache npm, devEngines npm11 | hint: 'development'. The just-created branch can be renamed via this command:
+setup-node 24 cache npm, devEngines npm11 | hint:
+setup-node 24 cache npm, devEngines npm11 | hint: 	git branch -m <name>
+setup-node 24 cache npm, devEngines npm11 | hint:
+setup-node 24 cache npm, devEngines npm11 | hint: Disable this message with "git config set advice.defaultBranchName false"
+setup-node 24 cache npm, devEngines npm11 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]Disabling automatic garbage collection
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local gc.auto 0
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]Setting up auth
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]Fetching the repository
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm11 | From https://github.com/nils44344/nk-repro
+setup-node 24 cache npm, devEngines npm11 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | ##[group]Determining the checkout info
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git sparse-checkout disable
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+setup-node 24 cache npm, devEngines npm11 | ##[group]Checking out the ref
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+setup-node 24 cache npm, devEngines npm11 | Switched to a new branch 'main'
+setup-node 24 cache npm, devEngines npm11 | branch 'main' set up to track 'origin/main'.
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git log -1 --format=%H
+setup-node 24 cache npm, devEngines npm11 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+setup-node 24 cache npm, devEngines npm11	Run cp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json . && cat package.json	﻿2026-12-01T04:32:23.0408700Z ##[group]Run cp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json . && cat package.json
+setup-node 24 cache npm, devEngines npm11 | ^[[36;1mcp npm-ebaddevengines/npm11/package.json npm-ebaddevengines/npm11/package-lock.json . && cat package.json^[[0m
+setup-node 24 cache npm, devEngines npm11 | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | {
+setup-node 24 cache npm, devEngines npm11 |   "name": "devengines-npm11",
+setup-node 24 cache npm, devEngines npm11 |   "version": "1.0.0",
+setup-node 24 cache npm, devEngines npm11 |   "private": true,
+setup-node 24 cache npm, devEngines npm11 |   "devEngines": { "packageManager": { "name": "npm", "version": "^11.10.0" } }
+setup-node 24 cache npm, devEngines npm11 | }
+setup-node 24 cache npm, devEngines npm11	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:23.0683130Z ##[group]Run actions/setup-node@v7.1.0
+setup-node 24 cache npm, devEngines npm11 | with:
+setup-node 24 cache npm, devEngines npm11 |   node-version: 24
+setup-node 24 cache npm, devEngines npm11 |   cache: npm
+setup-node 24 cache npm, devEngines npm11 |   check-latest: false
+setup-node 24 cache npm, devEngines npm11 |   token: ***
+setup-node 24 cache npm, devEngines npm11 |   package-manager-cache: true
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+setup-node 24 cache npm, devEngines npm11 | ##[group]Environment details
+setup-node 24 cache npm, devEngines npm11 | node: v24.22.3
+setup-node 24 cache npm, devEngines npm11 | npm: 11.19.1
+setup-node 24 cache npm, devEngines npm11 | yarn: 1.22.22
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | [command]/opt/hostedtoolcache/node/24.22.3/x64/bin/npm config get cache
+setup-node 24 cache npm, devEngines npm11 | /home/runner/.npm
+setup-node 24 cache npm, devEngines npm11 | npm cache is not found
+setup-node 24 cache npm, devEngines npm11	Run node -v; npm -v; npm ci; echo "npm ci exit=$?"	﻿2026-12-01T04:32:26.4962814Z ##[group]Run node -v; npm -v; npm ci; echo "npm ci exit=$?"
+setup-node 24 cache npm, devEngines npm11 | ^[[36;1mnode -v; npm -v; npm ci; echo "npm ci exit=$?"^[[0m
+setup-node 24 cache npm, devEngines npm11 | shell: /usr/bin/bash -e {0}
+setup-node 24 cache npm, devEngines npm11 | ##[endgroup]
+setup-node 24 cache npm, devEngines npm11 | v24.22.3
+setup-node 24 cache npm, devEngines npm11 | 11.19.1
+setup-node 24 cache npm, devEngines npm11 | 
+setup-node 24 cache npm, devEngines npm11 | up to date, audited 1 package in 1s
+setup-node 24 cache npm, devEngines npm11 | 
+setup-node 24 cache npm, devEngines npm11 | found 0 vulnerabilities
+setup-node 24 cache npm, devEngines npm11 | npm ci exit=0
+setup-node 24 cache npm, devEngines npm11	Post Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:27.9493599Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/nk-repro/nk-repro --files-from manifest.txt --use-compress-program zstdmt
+setup-node 24 cache npm, devEngines npm11 | Sent 887 of 887 (100.0%), 0.0 MBs/sec
+setup-node 24 cache npm, devEngines npm11 | Cache saved with the key: node-cache-Linux-x64-npm-086f9ebc2b72536f4225e7563b308c0841a3ffa94789e080e98bd907a1a43458
+setup-node 24 cache npm, devEngines npm11	Post Run actions/checkout@v5	﻿2026-12-01T04:32:28.9071829Z Post job cleanup.
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git version
+setup-node 24 cache npm, devEngines npm11 | git version 2.56.1
+setup-node 24 cache npm, devEngines npm11 | Temporarily overriding HOME='/home/runner/work/_temp/00388fae-66cb-4d7b-819b-0a225adea96b' before making global git config changes
+setup-node 24 cache npm, devEngines npm11 | Adding repository directory to the temporary git global config as a safe directory
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+setup-node 24 cache npm, devEngines npm11 | http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+setup-node 24 cache npm, devEngines npm11 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+setup-node 24 cache npm, devEngines npm11	Complete job	﻿2026-12-01T04:32:29.0954083Z Cleaning up orphan processes
+npx in a pnpm-pinned project, npm 12	Set up job	﻿2026-12-01T04:32:21.9786199Z Current runner version: '2.338.2'
+npx in a pnpm-pinned project, npm 12 | ##[group]Runner Image Provisioner
+npx in a pnpm-pinned project, npm 12 | Hosted Compute Agent
+npx in a pnpm-pinned project, npm 12 | Version: 20261111.635
+npx in a pnpm-pinned project, npm 12 | Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+npx in a pnpm-pinned project, npm 12 | Build Date: 2026-11-11T01:49:01Z
+npx in a pnpm-pinned project, npm 12 | Worker ID: {eabcc690-0459-4efb-8661-b1c7447c975c}
+npx in a pnpm-pinned project, npm 12 | Region: us-west-2
+npx in a pnpm-pinned project, npm 12 | Cloud: AWS
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]Operating System
+npx in a pnpm-pinned project, npm 12 | Ubuntu
+npx in a pnpm-pinned project, npm 12 | 26.04.1
+npx in a pnpm-pinned project, npm 12 | LTS
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]Runner Image
+npx in a pnpm-pinned project, npm 12 | Image: ubuntu-26.04
+npx in a pnpm-pinned project, npm 12 | Version: 20261122.9.1
+npx in a pnpm-pinned project, npm 12 | Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+npx in a pnpm-pinned project, npm 12 | Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]GITHUB_TOKEN Permissions
+npx in a pnpm-pinned project, npm 12 | Contents: read
+npx in a pnpm-pinned project, npm 12 | Metadata: read
+npx in a pnpm-pinned project, npm 12 | Packages: read
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | Secret source: Actions
+npx in a pnpm-pinned project, npm 12 | Cache mode: write
+npx in a pnpm-pinned project, npm 12 | Prepare workflow directory
+npx in a pnpm-pinned project, npm 12 | Prepare all required actions
+npx in a pnpm-pinned project, npm 12 | Getting action download info
+npx in a pnpm-pinned project, npm 12 | Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+npx in a pnpm-pinned project, npm 12 | Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+npx in a pnpm-pinned project, npm 12 | Complete job name: npx in a pnpm-pinned project, npm 12
+npx in a pnpm-pinned project, npm 12	Run actions/checkout@v5	﻿2026-12-01T04:32:23.8604791Z ##[group]Run actions/checkout@v5
+npx in a pnpm-pinned project, npm 12 | with:
+npx in a pnpm-pinned project, npm 12 |   repository: nils44344/nk-repro
+npx in a pnpm-pinned project, npm 12 |   token: ***
+npx in a pnpm-pinned project, npm 12 |   ssh-strict: true
+npx in a pnpm-pinned project, npm 12 |   ssh-user: git
+npx in a pnpm-pinned project, npm 12 |   persist-credentials: true
+npx in a pnpm-pinned project, npm 12 |   clean: true
+npx in a pnpm-pinned project, npm 12 |   sparse-checkout-cone-mode: true
+npx in a pnpm-pinned project, npm 12 |   fetch-depth: 1
+npx in a pnpm-pinned project, npm 12 |   fetch-tags: false
+npx in a pnpm-pinned project, npm 12 |   show-progress: true
+npx in a pnpm-pinned project, npm 12 |   lfs: false
+npx in a pnpm-pinned project, npm 12 |   submodules: false
+npx in a pnpm-pinned project, npm 12 |   set-safe-directory: true
+npx in a pnpm-pinned project, npm 12 |   allow-unsafe-pr-checkout: false
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | Syncing repository: nils44344/nk-repro
+npx in a pnpm-pinned project, npm 12 | ##[group]Getting Git version info
+npx in a pnpm-pinned project, npm 12 | Working directory is '/home/runner/work/nk-repro/nk-repro'
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git version
+npx in a pnpm-pinned project, npm 12 | git version 2.56.1
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | Temporarily overriding HOME='/home/runner/work/_temp/2f01d0b9-93e9-43a5-938b-2d842607a293' before making global git config changes
+npx in a pnpm-pinned project, npm 12 | Adding repository directory to the temporary git global config as a safe directory
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 12 | Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+npx in a pnpm-pinned project, npm 12 | ##[group]Initializing the repository
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 12 | hint: Using 'master' as the name for the initial branch. This default branch name
+npx in a pnpm-pinned project, npm 12 | hint: will change to "main" in Git 3.0. To configure the initial branch name
+npx in a pnpm-pinned project, npm 12 | hint: to use in all of your new repositories, which will suppress this warning,
+npx in a pnpm-pinned project, npm 12 | hint: call:
+npx in a pnpm-pinned project, npm 12 | hint:
+npx in a pnpm-pinned project, npm 12 | hint: 	git config --global init.defaultBranch <name>
+npx in a pnpm-pinned project, npm 12 | hint:
+npx in a pnpm-pinned project, npm 12 | hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+npx in a pnpm-pinned project, npm 12 | hint: 'development'. The just-created branch can be renamed via this command:
+npx in a pnpm-pinned project, npm 12 | hint:
+npx in a pnpm-pinned project, npm 12 | hint: 	git branch -m <name>
+npx in a pnpm-pinned project, npm 12 | hint:
+npx in a pnpm-pinned project, npm 12 | hint: Disable this message with "git config set advice.defaultBranchName false"
+npx in a pnpm-pinned project, npm 12 | Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]Disabling automatic garbage collection
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local gc.auto 0
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]Setting up auth
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]Fetching the repository
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9047ac5408fe8fb83e9cefebd146433c07751e92:refs/remotes/origin/main
+npx in a pnpm-pinned project, npm 12 | From https://github.com/nils44344/nk-repro
+npx in a pnpm-pinned project, npm 12 |  * [new ref]         9047ac5408fe8fb83e9cefebd146433c07751e92 -> origin/main
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | ##[group]Determining the checkout info
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git sparse-checkout disable
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+npx in a pnpm-pinned project, npm 12 | ##[group]Checking out the ref
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+npx in a pnpm-pinned project, npm 12 | Switched to a new branch 'main'
+npx in a pnpm-pinned project, npm 12 | branch 'main' set up to track 'origin/main'.
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git log -1 --format=%H
+npx in a pnpm-pinned project, npm 12 | 9047ac5408fe8fb83e9cefebd146433c07751e92
+npx in a pnpm-pinned project, npm 12	Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:28.3382255Z ##[group]Run actions/setup-node@v7.1.0
+npx in a pnpm-pinned project, npm 12 | with:
+npx in a pnpm-pinned project, npm 12 |   node-version: 24
+npx in a pnpm-pinned project, npm 12 |   check-latest: false
+npx in a pnpm-pinned project, npm 12 |   token: ***
+npx in a pnpm-pinned project, npm 12 |   package-manager-cache: true
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+npx in a pnpm-pinned project, npm 12 | ##[group]Environment details
+npx in a pnpm-pinned project, npm 12 | node: v24.22.3
+npx in a pnpm-pinned project, npm 12 | npm: 11.19.1
+npx in a pnpm-pinned project, npm 12 | yarn: 1.22.22
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12	Run npm install -g npm@12 >/dev/null 2>&1; node -v; npm -v	﻿2026-12-01T04:32:31.9335745Z ##[group]Run npm install -g npm@12 >/dev/null 2>&1; node -v; npm -v
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mnpm install -g npm@12 >/dev/null 2>&1; node -v; npm -v^[[0m
+npx in a pnpm-pinned project, npm 12 | shell: /usr/bin/bash -e {0}
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | v24.22.3
+npx in a pnpm-pinned project, npm 12 | 12.2.3
+npx in a pnpm-pinned project, npm 12	cases	﻿2026-12-01T04:32:36.3315634Z ##[group]Run set +e
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mset +e^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mfor P in pnpm pnpm-warn; do^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1m  cd "$GITHUB_WORKSPACE/npm-ebaddevengines/$P"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1m  echo "--- [$P] devEngines: $(node -p 'JSON.stringify(require("./package.json").devEngines)')"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1m  echo "\$ npx -y cowsay@1.6.0 hi"; npx -y cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1m  echo "\$ npm exec -y -- cowsay@1.6.0 hi"; npm exec -y -- cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1m  echo "\$ npm -v"; npm -v 2>&1 | tail -4; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mdone^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mcd "$GITHUB_WORKSPACE/npm-ebaddevengines/pnpm"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mecho "--- [pnpm] npx --prefix /tmp"; npx -y --prefix /tmp cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}"^[[0m
+npx in a pnpm-pinned project, npm 12 | ^[[36;1mecho "--- [pnpm] from another directory"; (cd /tmp && npx -y cowsay@1.6.0 hi 2>&1 | tail -6; echo "exit=${PIPESTATUS[0]}")^[[0m
+npx in a pnpm-pinned project, npm 12 | shell: /usr/bin/bash -e {0}
+npx in a pnpm-pinned project, npm 12 | ##[endgroup]
+npx in a pnpm-pinned project, npm 12 | --- [pnpm] devEngines: {"packageManager":{"name":"pnpm","version":"^10.0.0"}}
+npx in a pnpm-pinned project, npm 12 | $ npx -y cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES Invalid name "pnpm" does not match "npm" for "packageManager"
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES {
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES   current: { name: 'npm', version: '12.2.3' },
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES   required: { name: 'pnpm', version: '^10.0.0' }
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES }
+npx in a pnpm-pinned project, npm 12 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_36_405Z-debug-0.log
+npx in a pnpm-pinned project, npm 12 | exit=1
+npx in a pnpm-pinned project, npm 12 | $ npm exec -y -- cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES Invalid name "pnpm" does not match "npm" for "packageManager"
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES {
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES   current: { name: 'npm', version: '12.2.3' },
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES   required: { name: 'pnpm', version: '^10.0.0' }
+npx in a pnpm-pinned project, npm 12 | npm error EBADDEVENGINES }
+npx in a pnpm-pinned project, npm 12 | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-01T04_32_36_622Z-debug-0.log
+npx in a pnpm-pinned project, npm 12 | exit=1
+npx in a pnpm-pinned project, npm 12 | $ npm -v
+npx in a pnpm-pinned project, npm 12 | 12.2.3
+npx in a pnpm-pinned project, npm 12 | exit=0
+npx in a pnpm-pinned project, npm 12 | --- [pnpm-warn] devEngines: {"packageManager":{"name":"pnpm","version":"^10.0.0","onFail":"warn"}}
+npx in a pnpm-pinned project, npm 12 | $ npx -y cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 12 |  ----
+npx in a pnpm-pinned project, npm 12 |         \   ^__^
+npx in a pnpm-pinned project, npm 12 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 12 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 12 |                 ||----w |
+npx in a pnpm-pinned project, npm 12 |                 ||     ||
+npx in a pnpm-pinned project, npm 12 | exit=0
+npx in a pnpm-pinned project, npm 12 | $ npm exec -y -- cowsay@1.6.0 hi
+npx in a pnpm-pinned project, npm 12 |  ----
+npx in a pnpm-pinned project, npm 12 |         \   ^__^
+npx in a pnpm-pinned project, npm 12 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 12 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 12 |                 ||----w |
+npx in a pnpm-pinned project, npm 12 |                 ||     ||
+npx in a pnpm-pinned project, npm 12 | exit=0
+npx in a pnpm-pinned project, npm 12 | $ npm -v
+npx in a pnpm-pinned project, npm 12 | 12.2.3
+npx in a pnpm-pinned project, npm 12 | exit=0
+npx in a pnpm-pinned project, npm 12 | --- [pnpm] npx --prefix /tmp
+npx in a pnpm-pinned project, npm 12 |  ----
+npx in a pnpm-pinned project, npm 12 |         \   ^__^
+npx in a pnpm-pinned project, npm 12 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 12 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 12 |                 ||----w |
+npx in a pnpm-pinned project, npm 12 |                 ||     ||
+npx in a pnpm-pinned project, npm 12 | exit=0
+npx in a pnpm-pinned project, npm 12 | --- [pnpm] from another directory
+npx in a pnpm-pinned project, npm 12 |  ----
+npx in a pnpm-pinned project, npm 12 |         \   ^__^
+npx in a pnpm-pinned project, npm 12 |          \  (oo)\_______
+npx in a pnpm-pinned project, npm 12 |             (__)\       )\/\
+npx in a pnpm-pinned project, npm 12 |                 ||----w |
+npx in a pnpm-pinned project, npm 12 |                 ||     ||
+npx in a pnpm-pinned project, npm 12 | exit=0
+npx in a pnpm-pinned project, npm 12	Post Run actions/setup-node@v7.1.0	﻿2026-12-01T04:32:38.7723698Z Post job cleanup.
+npx in a pnpm-pinned project, npm 12	Post Run actions/checkout@v5	﻿2026-12-01T04:32:38.8663833Z Post job cleanup.
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git version
+npx in a pnpm-pinned project, npm 12 | git version 2.56.1
+npx in a pnpm-pinned project, npm 12 | Temporarily overriding HOME='/home/runner/work/_temp/5ee2542a-3aab-434e-9e2c-2012fca134bf' before making global git config changes
+npx in a pnpm-pinned project, npm 12 | Adding repository directory to the temporary git global config as a safe directory
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+npx in a pnpm-pinned project, npm 12 | http.https://github.com/.extraheader
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+npx in a pnpm-pinned project, npm 12 | [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+npx in a pnpm-pinned project, npm 12	Complete job	﻿2026-12-01T04:32:39.0257967Z Cleaning up orphan processes
