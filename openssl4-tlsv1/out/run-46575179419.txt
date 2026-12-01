@@ -1,0 +1,846 @@
+macos-latest actions/setup-python 3.14	UNKNOWN STEP	﻿2026-12-01T04:21:48.4964010Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {5048fe1a-f650-40ea-8187-4d0863bbc968}
+Region: westus
+Cloud: MacCloud
+##[endgroup]
+##[group]Operating System
+macOS
+26.7.2
+25G332
+##[endgroup]
+##[group]Runner Image
+Image: macos-26-arm64
+Version: 20261123.0526.1
+Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261123.0526/images/macos/macos-26-arm64-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261123.0526
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+Complete job name: macos-latest actions/setup-python 3.14
+##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/Users/runner/work/nk-repro/nk-repro'
+[command]/opt/homebrew/bin/git version
+git version 2.56.1
+##[endgroup]
+Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/81a43e8a-7229-4536-bf08-237c4cb8b5ab/.gitconfig'
+Temporarily overriding HOME='/Users/runner/work/_temp/81a43e8a-7229-4536-bf08-237c4cb8b5ab' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/nk-repro/nk-repro
+Deleting the contents of '/Users/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/opt/homebrew/bin/git init /Users/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/runner/work/nk-repro/nk-repro/.git/
+[command]/opt/homebrew/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/opt/homebrew/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +171d73bdfc508751958847660d7d7a9bba837536:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         171d73bdfc508751958847660d7d7a9bba837536 -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/opt/homebrew/bin/git sparse-checkout disable
+[command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/opt/homebrew/bin/git log -1 --format=%H
+171d73bdfc508751958847660d7d7a9bba837536
+##[group]Run actions/setup-python@v6
+with:
+  python-version: 3.14
+  check-latest: false
+  token: ***
+  update-environment: true
+  allow-prereleases: false
+  freethreaded: false
+##[endgroup]
+##[group]Installed versions
+Successfully set up CPython (3.14.10)
+##[endgroup]
+##[group]Run openssl4-tlsv1/cases.sh "/Users/runner/hostedtoolcache/Python/3.14.10/arm64/bin/python" setuppy314
+^[[36;1mopenssl4-tlsv1/cases.sh "/Users/runner/hostedtoolcache/Python/3.14.10/arm64/bin/python" setuppy314^[[0m
+shell: /bin/bash -e {0}
+env:
+  pythonLocation: /Users/runner/hostedtoolcache/Python/3.14.10/arm64
+  PKG_CONFIG_PATH: /Users/runner/hostedtoolcache/Python/3.14.10/arm64/lib/pkgconfig
+  Python_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.14.10/arm64
+  Python2_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.14.10/arm64
+  Python3_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.14.10/arm64
+##[endgroup]
+===== CASE setuppy314 =====
+$ /Users/runner/hostedtoolcache/Python/3.14.10/arm64/bin/python -VV
+Python 3.14.10 (v3.14.10:b703b2c5e70, Oct 25 2026, 14:17:53) [Clang 21.0.0 (clang-2100.1.1.101)]
+$ /Users/runner/hostedtoolcache/Python/3.14.10/arm64/bin/python -c 'import ssl;print(ssl.OPENSSL_VERSION)'
+OpenSSL 3.5.9 29 Sep 2026
+$ /Users/runner/hostedtoolcache/Python/3.14.10/arm64/bin/python -c 'import sys;print(sys.executable)'
+/Library/Frameworks/Python.framework/Versions/3.14/bin/python
+--- [setuppy314] bare attribute
+$ python -c 'import ssl; ssl.PROTOCOL_TLSv1'
+exit=0
+$ python -c 'import ssl; print([n for n in dir(ssl) if n.startswith("PROTOCOL_")])'
+['PROTOCOL_SSLv23', 'PROTOCOL_TLS', 'PROTOCOL_TLS_CLIENT', 'PROTOCOL_TLS_SERVER', 'PROTOCOL_TLSv1', 'PROTOCOL_TLSv1_1', 'PROTOCOL_TLSv1_2']
+$ python -c 'import ssl; print(ssl.HAS_TLSv1, ssl.HAS_TLSv1_1, ssl.HAS_TLSv1_2, ssl.HAS_TLSv1_3)'
+True True True True
+--- [setuppy314] mysql-connector-python==26.7.0
+$ python -c 'import mysql.connector'
+import ok 26.7.0
+exit=0
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysqlx; print("mysqlx import ok")
+exit=1
+    ^^^^^^^^^^^^^
+--- [setuppy314] mysql-connector-python==26.10.0
+ModuleNotFoundError: No module named 'mysqlx'
+$ python -c 'import mysql.connector'
+import ok 26.10.0
+exit=0
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+exit=1
+    import mysqlx; print("mysqlx import ok")
+--- [setuppy314] elastic-transport==9.4.2
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+$ python node.py
+elastic-transport 9.4.2 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [setuppy314] elastic-transport==9.4.3
+$ python node.py
+elastic-transport 9.4.3 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [setuppy314] elastic-transport==8.19.0
+$ python node.py
+elastic-transport 8.19.0 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [setuppy314] elastic-transport==8.19.1
+$ python node.py
+elastic-transport 8.19.1 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [setuppy314] elasticsearch==9.5.1 (pulls elastic-transport)
+elastic-transport 9.4.3 elasticsearch 9.5.1
+$ python -c 'from elasticsearch import Elasticsearch; Elasticsearch("https://localhost:9200")'
+client built ok
+exit=0
+===== END setuppy314 =====
+Post job cleanup.
+Post job cleanup.
+[command]/opt/homebrew/bin/git version
+git version 2.56.1
+Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/30ec27cc-dcf7-47ab-814e-d1879ac40973/.gitconfig'
+Temporarily overriding HOME='/Users/runner/work/_temp/30ec27cc-dcf7-47ab-814e-d1879ac40973' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/nk-repro/nk-repro
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Cleaning up orphan processes
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	Set up job	﻿2026-12-01T04:21:49.0290920Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {36de1ca1-496a-4a8e-81af-db6cde028ee5}
+Region: westus
+Cloud: MacCloud
+##[endgroup]
+##[group]Operating System
+macOS
+26.7.2
+25G332
+##[endgroup]
+##[group]Runner Image
+Image: macos-26-arm64
+Version: 20261123.0526.1
+Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261123.0526/images/macos/macos-26-arm64-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261123.0526
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Complete job name: macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	Run actions/checkout@v5	﻿2026-12-01T04:21:50.1562380Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/Users/runner/work/nk-repro/nk-repro'
+[command]/opt/homebrew/bin/git version
+git version 2.56.1
+##[endgroup]
+Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/ba725a86-793b-490b-b363-fe6b05a2efe8/.gitconfig'
+Temporarily overriding HOME='/Users/runner/work/_temp/ba725a86-793b-490b-b363-fe6b05a2efe8' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/nk-repro/nk-repro
+Deleting the contents of '/Users/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/opt/homebrew/bin/git init /Users/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/runner/work/nk-repro/nk-repro/.git/
+[command]/opt/homebrew/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/opt/homebrew/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +171d73bdfc508751958847660d7d7a9bba837536:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         171d73bdfc508751958847660d7d7a9bba837536 -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/opt/homebrew/bin/git sparse-checkout disable
+[command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/opt/homebrew/bin/git log -1 --format=%H
+171d73bdfc508751958847660d7d7a9bba837536
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	runner	﻿2026-12-01T04:21:52.4922150Z ##[group]Run sw_vers; uname -m
+^[[36;1msw_vers; uname -m^[[0m
+^[[36;1mecho "ImageOS=$ImageOS ImageVersion=$ImageVersion"^[[0m
+^[[36;1mecho "\$ openssl version"; openssl version^[[0m
+^[[36;1mbrew --version | head -1^[[0m
+shell: /bin/bash -e {0}
+##[endgroup]
+ProductName:		macOS
+ProductVersion:		26.7.2
+BuildVersion:		25G332
+arm64
+ImageOS=macos26 ImageVersion=20261123.0526.1
+$ openssl version
+OpenSSL 4.1.0 23 Oct 2026 (Library: OpenSSL 4.1.0 23 Oct 2026)
+Homebrew 7.0.15
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	install	﻿2026-12-01T04:21:52.8500220Z ##[group]Run brew install python@3.14 python@3.13 2>&1 | tail -5
+^[[36;1mbrew install python@3.14 python@3.13 2>&1 | tail -5^[[0m
+^[[36;1mbrew info --json=v2 python@3.14 python@3.13 openssl@4 openssl@3 | python3 -c "import sys,json;[print(f['name'],f['installed'][0]['version'] if f['installed'] else '-', 'deps:', f['dependencies']) for f in json.load(sys.stdin)['formulae']]"^[[0m
+^[[36;1mecho "\$ otool -L _ssl (3.14)"^[[0m
+^[[36;1motool -L $(brew --prefix python@3.14)/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_ssl*.so^[[0m
+shell: /bin/bash -e {0}
+env:
+  HOMEBREW_NO_AUTO_UPDATE: 1
+  HOMEBREW_NO_INSTALL_CLEANUP: 1
+##[endgroup]
+
+`dbm.gnu` is available separately:
+  brew install python-gdbm@3.13
+
+For more information about Homebrew and Python, see: https://docs.brew.sh/Homebrew-and-Python
+python@3.14 3.14.10 deps: ['ca-certificates', 'mpdecimal', 'openssl@4', 'sqlite', 'xz', 'zstd']
+python@3.13 3.13.18 deps: ['mpdecimal', 'openssl@3', 'sqlite', 'xz']
+openssl@4 4.1.0 deps: ['ca-certificates']
+openssl@3 3.5.9 deps: ['ca-certificates']
+$ otool -L _ssl (3.14)
+/opt/homebrew/opt/python@3.14/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_ssl.cpython-314-darwin.so:
+	/opt/homebrew/opt/openssl@4/lib/libssl.4.dylib (compatibility version 4.0.0, current version 4.0.0)
+	/opt/homebrew/opt/openssl@4/lib/libcrypto.4.dylib (compatibility version 4.0.0, current version 4.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	brew python@3.14	﻿2026-12-01T04:22:08.0879280Z ##[group]Run openssl4-tlsv1/cases.sh "$(brew --prefix python@3.14)/bin/python3.14" brew314
+^[[36;1mopenssl4-tlsv1/cases.sh "$(brew --prefix python@3.14)/bin/python3.14" brew314^[[0m
+shell: /bin/bash -e {0}
+##[endgroup]
+===== CASE brew314 =====
+$ /opt/homebrew/opt/python@3.14/bin/python3.14 -VV
+Python 3.14.10 (main, Oct 25 2026, 17:12:00) [Clang 21.0.0 (clang-2100.3.34.2)]
+$ /opt/homebrew/opt/python@3.14/bin/python3.14 -c 'import ssl;print(ssl.OPENSSL_VERSION)'
+OpenSSL 4.1.0 23 Oct 2026
+$ /opt/homebrew/opt/python@3.14/bin/python3.14 -c 'import sys;print(sys.executable)'
+/opt/homebrew/opt/python@3.14/bin/python3.14
+--- [brew314] bare attribute
+$ python -c 'import ssl; ssl.PROTOCOL_TLSv1'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import ssl; ssl.PROTOCOL_TLSv1
+                ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'ssl' has no attribute 'PROTOCOL_TLSv1'. Did you mean: 'PROTOCOL_TLS'?
+exit=1
+$ python -c 'import ssl; print([n for n in dir(ssl) if n.startswith("PROTOCOL_")])'
+['PROTOCOL_SSLv23', 'PROTOCOL_TLS', 'PROTOCOL_TLS_CLIENT', 'PROTOCOL_TLS_SERVER']
+$ python -c 'import ssl; print(ssl.HAS_TLSv1, ssl.HAS_TLSv1_1, ssl.HAS_TLSv1_2, ssl.HAS_TLSv1_3)'
+False False False True
+--- [brew314] mysql-connector-python==26.7.0
+$ python -c 'import mysql.connector'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysql.connector; print("import ok", mysql.connector.__version__)
+exit=1
+    ^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/mysql/connector/__init__.py", line 40, in <module>
+$ python -c 'import mysqlx'
+    from .connection import MySQLConnection
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/mysql/connector/connection.py", line 97, in <module>
+    from .network import MySQLSocket, MySQLTCPSocket, MySQLUnixSocket
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/mysql/connector/network.py", line 46, in <module>
+    "TLSv1": ssl.PROTOCOL_TLSv1,
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'ssl' has no attribute 'PROTOCOL_TLSv1'. Did you mean: 'PROTOCOL_TLS'?
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysqlx; print("mysqlx import ok")
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+exit=1
+--- [brew314] mysql-connector-python==26.10.0
+$ python -c 'import mysql.connector'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysql.connector; print("import ok", mysql.connector.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/mysql/connector/__init__.py", line 40, in <module>
+    from .connection import MySQLConnection
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/mysql/connector/connection.py", line 97, in <module>
+    from .network import MySQLSocket, MySQLTCPSocket, MySQLUnixSocket
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/mysql/connector/network.py", line 46, in <module>
+    "TLSv1": ssl.PROTOCOL_TLSv1,
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'ssl' has no attribute 'PROTOCOL_TLSv1'. Did you mean: 'PROTOCOL_TLS'?
+exit=1
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysqlx; print("mysqlx import ok")
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+exit=1
+--- [brew314] elastic-transport==9.4.2
+$ python node.py
+elastic-transport 9.4.2 | OpenSSL 4.1.0 23 Oct 2026
+Traceback (most recent call last):
+  File "/Users/runner/work/nk-repro/nk-repro/openssl4-tlsv1/node.py", line 5, in <module>
+    Urllib3HttpNode(NodeConfig("https", "localhost", 9200))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/elastic_transport/_node/_http_urllib3.py", line 65, in __init__
+    ssl_context = ssl_context_from_node_config(config)
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/elastic_transport/_node/_base.py", line 334, in ssl_context_from_node_config
+    raise ValueError(
+    ...<2 lines>...
+    ) from None
+ValueError: Unsupported value for 'ssl_version': <TLSVersion.TLSv1_2: 771>. Must be either 'ssl.PROTOCOL_TLSvX' or 'ssl.TLSVersion.TLSvX'
+exit=1
+--- [brew314] elastic-transport==9.4.3
+$ python node.py
+elastic-transport 9.4.3 | OpenSSL 4.1.0 23 Oct 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [brew314] elastic-transport==8.19.0
+$ python node.py
+elastic-transport 8.19.0 | OpenSSL 4.1.0 23 Oct 2026
+Traceback (most recent call last):
+  File "/Users/runner/work/nk-repro/nk-repro/openssl4-tlsv1/node.py", line 5, in <module>
+    Urllib3HttpNode(NodeConfig("https", "localhost", 9200))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/elastic_transport/_node/_http_urllib3.py", line 65, in __init__
+    ssl_context = ssl_context_from_node_config(config)
+  File "/private/tmp/v-brew314/lib/python3.14/site-packages/elastic_transport/_node/_base.py", line 334, in ssl_context_from_node_config
+    raise ValueError(
+    ...<2 lines>...
+    ) from None
+ValueError: Unsupported value for 'ssl_version': <TLSVersion.TLSv1_2: 771>. Must be either 'ssl.PROTOCOL_TLSvX' or 'ssl.TLSVersion.TLSvX'
+exit=1
+--- [brew314] elastic-transport==8.19.1
+$ python node.py
+elastic-transport 8.19.1 | OpenSSL 4.1.0 23 Oct 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [brew314] elasticsearch==9.5.1 (pulls elastic-transport)
+elastic-transport 9.4.3 elasticsearch 9.5.1
+$ python -c 'from elasticsearch import Elasticsearch; Elasticsearch("https://localhost:9200")'
+client built ok
+exit=0
+===== END brew314 =====
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	brew python@3.13	﻿2026-12-01T04:22:26.6013880Z ##[group]Run openssl4-tlsv1/cases.sh "$(brew --prefix python@3.13)/bin/python3.13" brew313
+^[[36;1mopenssl4-tlsv1/cases.sh "$(brew --prefix python@3.13)/bin/python3.13" brew313^[[0m
+shell: /bin/bash -e {0}
+##[endgroup]
+===== CASE brew313 =====
+$ /opt/homebrew/opt/python@3.13/bin/python3.13 -VV
+Python 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+$ /opt/homebrew/opt/python@3.13/bin/python3.13 -c 'import ssl;print(ssl.OPENSSL_VERSION)'
+OpenSSL 3.5.9 29 Sep 2026
+$ /opt/homebrew/opt/python@3.13/bin/python3.13 -c 'import sys;print(sys.executable)'
+/opt/homebrew/opt/python@3.13/bin/python3.13
+--- [brew313] bare attribute
+$ python -c 'import ssl; ssl.PROTOCOL_TLSv1'
+exit=0
+$ python -c 'import ssl; print([n for n in dir(ssl) if n.startswith("PROTOCOL_")])'
+['PROTOCOL_SSLv23', 'PROTOCOL_TLS', 'PROTOCOL_TLS_CLIENT', 'PROTOCOL_TLS_SERVER', 'PROTOCOL_TLSv1', 'PROTOCOL_TLSv1_1', 'PROTOCOL_TLSv1_2']
+$ python -c 'import ssl; print(ssl.HAS_TLSv1, ssl.HAS_TLSv1_1, ssl.HAS_TLSv1_2, ssl.HAS_TLSv1_3)'
+True True True True
+--- [brew313] mysql-connector-python==26.7.0
+$ python -c 'import mysql.connector'
+import ok 26.7.0
+exit=0
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysqlx; print("mysqlx import ok")
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+exit=1
+--- [brew313] mysql-connector-python==26.10.0
+$ python -c 'import mysql.connector'
+import ok 26.10.0
+exit=0
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysqlx; print("mysqlx import ok")
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+exit=1
+--- [brew313] elastic-transport==9.4.2
+$ python node.py
+elastic-transport 9.4.2 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [brew313] elastic-transport==9.4.3
+$ python node.py
+elastic-transport 9.4.3 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [brew313] elastic-transport==8.19.0
+$ python node.py
+elastic-transport 8.19.0 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [brew313] elastic-transport==8.19.1
+$ python node.py
+elastic-transport 8.19.1 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [brew313] elasticsearch==9.5.1 (pulls elastic-transport)
+elastic-transport 9.4.3 elasticsearch 9.5.1
+$ python -c 'from elasticsearch import Elasticsearch; Elasticsearch("https://localhost:9200")'
+client built ok
+exit=0
+===== END brew313 =====
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	Post Run actions/checkout@v5	﻿2026-12-01T04:22:42.9254920Z Post job cleanup.
+[command]/opt/homebrew/bin/git version
+git version 2.56.1
+Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/eea2f601-5b80-4bee-898f-b61b11371e8d/.gitconfig'
+Temporarily overriding HOME='/Users/runner/work/_temp/eea2f601-5b80-4bee-898f-b61b11371e8d' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/nk-repro/nk-repro
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+macos-latest brew python@3.14 (openssl@4) and python@3.13 (openssl@3)	Complete job	﻿2026-12-01T04:22:43.6943370Z Cleaning up orphan processes
+macos-latest uv-managed 3.14	Set up job	﻿2026-12-01T04:21:48.9521150Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {0f503e54-bd6a-4874-9091-fcd9bc10a8a8}
+Region: westus
+Cloud: MacCloud
+##[endgroup]
+##[group]Operating System
+macOS
+26.7.2
+25G332
+##[endgroup]
+##[group]Runner Image
+Image: macos-26-arm64
+Version: 20261123.0526.1
+Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261123.0526/images/macos/macos-26-arm64-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261123.0526
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'astral-sh/setup-uv@v6' (SHA:d0cc045d04ccac9d8b7881df0226f9e82c39688e)
+Complete job name: macos-latest uv-managed 3.14
+macos-latest uv-managed 3.14	Run actions/checkout@v5	﻿2026-12-01T04:21:50.8496590Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/Users/runner/work/nk-repro/nk-repro'
+[command]/opt/homebrew/bin/git version
+git version 2.56.1
+##[endgroup]
+Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/8ccccce5-9954-497d-be9d-246cda867af6/.gitconfig'
+Temporarily overriding HOME='/Users/runner/work/_temp/8ccccce5-9954-497d-be9d-246cda867af6' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/nk-repro/nk-repro
+Deleting the contents of '/Users/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/opt/homebrew/bin/git init /Users/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/runner/work/nk-repro/nk-repro/.git/
+[command]/opt/homebrew/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/opt/homebrew/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +171d73bdfc508751958847660d7d7a9bba837536:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         171d73bdfc508751958847660d7d7a9bba837536 -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/opt/homebrew/bin/git sparse-checkout disable
+[command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Updating files:  87% (847/969)
+Updating files:  88% (853/969)
+Updating files:  89% (863/969)
+Updating files:  90% (873/969)
+Updating files:  91% (882/969)
+Updating files:  92% (892/969)
+Updating files:  93% (902/969)
+Updating files:  94% (911/969)
+Updating files:  95% (921/969)
+Updating files:  96% (931/969)
+Updating files:  97% (940/969)
+Updating files:  98% (950/969)
+Updating files:  99% (960/969)
+Updating files: 100% (969/969)
+Updating files: 100% (969/969), done.
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/opt/homebrew/bin/git log -1 --format=%H
+171d73bdfc508751958847660d7d7a9bba837536
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	﻿2026-12-01T04:21:55.7001380Z ##[group]Run astral-sh/setup-uv@v6
+with:
+  activate-environment: false
+  working-directory: /Users/runner/work/nk-repro/nk-repro
+  server-url: https://github.com
+  github-token: ***
+  enable-cache: auto
+  cache-dependency-glob: **/*requirements*.txt
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	**/*requirements*.in
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	**/*constraints*.txt
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	**/*constraints*.in
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	**/pyproject.toml
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	**/uv.lock
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	**/*.py.lock
+macos-latest uv-managed 3.14	Run astral-sh/setup-uv@v6	
+  restore-cache: true
+  save-cache: true
+  prune-cache: true
+  ignore-nothing-to-cache: false
+  ignore-empty-workdir: false
+  add-problem-matchers: true
+##[endgroup]
+(node:1858) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Trying to find version for uv in: /Users/runner/work/nk-repro/nk-repro/uv.toml
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Could not find file: /Users/runner/work/nk-repro/nk-repro/uv.toml
+Trying to find version for uv in: /Users/runner/work/nk-repro/nk-repro/pyproject.toml
+Could not find file: /Users/runner/work/nk-repro/nk-repro/pyproject.toml
+Could not determine uv version from uv.toml or pyproject.toml. Falling back to latest.
+Getting latest version from GitHub API...
+manifest-file not provided, reading from local file.
+manifest-file does not contain version 0.13.10, arch aarch64, platform apple-darwin. Falling back to GitHub releases.
+Downloading uv from "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-apple-darwin.tar.gz" ...
+[command]/usr/bin/tar xz -C /Users/runner/work/_temp/4e41b9db-ecd8-4b2c-b17b-65eb5c184141 -f /Users/runner/work/_temp/03244289-9c4f-46db-9e87-088d1a251e5d
+Added /Users/runner/.local/bin to the path
+Added /Users/runner/hostedtoolcache/uv/0.13.10/aarch64 to the path
+Set UV_CACHE_DIR to /Users/runner/work/_temp/setup-uv-cache
+Successfully installed uv version 0.13.10
+Searching files using cache dependency glob: /Users/runner/work/nk-repro/nk-repro/**/*requirements*.txt,/Users/runner/work/nk-repro/nk-repro/**/*requirements*.in,/Users/runner/work/nk-repro/nk-repro/**/*constraints*.txt,/Users/runner/work/nk-repro/nk-repro/**/*constraints*.in,/Users/runner/work/nk-repro/nk-repro/**/pyproject.toml,/Users/runner/work/nk-repro/nk-repro/**/uv.lock,/Users/runner/work/nk-repro/nk-repro/**/*.py.lock
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/constraints-lt3.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.13-f2-constraints-lt3.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.13-f3-upgrade-with-constraints.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.14-f2-constraints-lt3.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.14-f3-upgrade-with-constraints.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/pandas-ubuntu-latest-3.13-f5-pandas310-constraints-lt3.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/pandas-ubuntu-latest-3.14-f5-pandas310-constraints-lt3.txt
+/Users/runner/work/nk-repro/nk-repro/dateutil-3-4/out/pandas-windows-latest-3.14-f5-pandas310-constraints-lt3.txt
+/Users/runner/work/nk-repro/nk-repro/lxml-621-wheels/constraints.txt
+/Users/runner/work/nk-repro/nk-repro/lxml-621-wheels/out/transitive-ubuntu-latest-3.15-t0-requirements.txt
+/Users/runner/work/nk-repro/nk-repro/lxml-621-wheels/out/transitive-ubuntu-latest-3.15-t6-apt-dev-then-requirements.txt
+/Users/runner/work/nk-repro/nk-repro/lxml-621-wheels/out/transitive-windows-latest-3.14-t0-requirements.txt
+/Users/runner/work/nk-repro/nk-repro/lxml-621-wheels/requirements.txt
+Found 13 files to hash.
+Trying to restore uv cache from GitHub Actions cache with key: setup-uv-1-aarch64-apple-darwin-3.15.2-pruned-c118ca30ac01dee67ffce82acad2225610ebc5fc8047c65cbae78023c7ecba62
+No GitHub Actions cache found for key: setup-uv-1-aarch64-apple-darwin-3.15.2-pruned-c118ca30ac01dee67ffce82acad2225610ebc5fc8047c65cbae78023c7ecba62
+macos-latest uv-managed 3.14	uv python 3.14	﻿2026-12-01T04:21:58.8235810Z ##[group]Run uv --version
+^[[36;1muv --version^[[0m
+^[[36;1muv python install 3.14^[[0m
+^[[36;1mopenssl4-tlsv1/cases.sh "$(uv python find 3.14)" uv314^[[0m
+shell: /bin/bash -e {0}
+env:
+  UV_CACHE_DIR: /Users/runner/work/_temp/setup-uv-cache
+##[endgroup]
+uv 0.13.10 (e3e7c1eac 2026-11-24 aarch64-apple-darwin)
+Downloading cpython-3.14.10-macos-aarch64-none (download) (25.7MiB)
+ Downloaded cpython-3.14.10-macos-aarch64-none (download)
+Installed Python 3.14.10 in 3.44s
+ + cpython-3.14.10-macos-aarch64-none (python3.14)
+===== CASE uv314 =====
+$ /Users/runner/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14 -VV
+Python 3.14.10 (main, Nov 24 2026, 16:50:58) [Clang 23.1.3 ]
+$ /Users/runner/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14 -c 'import ssl;print(ssl.OPENSSL_VERSION)'
+OpenSSL 3.5.9 29 Sep 2026
+$ /Users/runner/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14 -c 'import sys;print(sys.executable)'
+/Users/runner/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14
+--- [uv314] bare attribute
+$ python -c 'import ssl; ssl.PROTOCOL_TLSv1'
+exit=0
+$ python -c 'import ssl; print([n for n in dir(ssl) if n.startswith("PROTOCOL_")])'
+['PROTOCOL_SSLv23', 'PROTOCOL_TLS', 'PROTOCOL_TLS_CLIENT', 'PROTOCOL_TLS_SERVER', 'PROTOCOL_TLSv1', 'PROTOCOL_TLSv1_1', 'PROTOCOL_TLSv1_2']
+$ python -c 'import ssl; print(ssl.HAS_TLSv1, ssl.HAS_TLSv1_1, ssl.HAS_TLSv1_2, ssl.HAS_TLSv1_3)'
+True True True True
+--- [uv314] mysql-connector-python==26.7.0
+$ python -c 'import mysql.connector'
+import ok 26.7.0
+exit=0
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import mysqlx; print("mysqlx import ok")
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+exit=1
+--- [uv314] mysql-connector-python==26.10.0
+$ python -c 'import mysql.connector'
+import ok 26.10.0
+exit=0
+$ python -c 'import mysqlx'
+Traceback (most recent call last):
+exit=1
+  File "<string>", line 1, in <module>
+--- [uv314] elastic-transport==9.4.2
+    import mysqlx; print("mysqlx import ok")
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'mysqlx'
+$ python node.py
+elastic-transport 9.4.2 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [uv314] elastic-transport==9.4.3
+$ python node.py
+elastic-transport 9.4.3 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [uv314] elastic-transport==8.19.0
+$ python node.py
+elastic-transport 8.19.0 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [uv314] elastic-transport==8.19.1
+$ python node.py
+elastic-transport 8.19.1 | OpenSSL 3.5.9 29 Sep 2026
+default https node built ok
+ssl_version=TLSVersion.TLSv1_2 node built ok
+exit=0
+--- [uv314] elasticsearch==9.5.1 (pulls elastic-transport)
+elastic-transport 9.4.3 elasticsearch 9.5.1
+$ python -c 'from elasticsearch import Elasticsearch; Elasticsearch("https://localhost:9200")'
+client built ok
+exit=0
+===== END uv314 =====
+macos-latest uv-managed 3.14	Post Run astral-sh/setup-uv@v6	﻿2026-12-01T04:22:16.4605540Z Post job cleanup.
+Pruning cache...
+(node:2257) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[command]/Users/runner/hostedtoolcache/uv/0.13.10/aarch64/uv cache prune --ci
+Pruning cache at: /Users/runner/work/_temp/setup-uv-cache
+No unused entries found
+Saving cache path: /Users/runner/work/_temp/setup-uv-cache
+[command]/opt/homebrew/bin/gtar --posix -cf cache.tzst --exclude cache.tzst -P -C /Users/runner/work/nk-repro/nk-repro --files-from manifest.txt --delay-directory-restore --use-compress-program zstdmt
+(node:2257) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Sent 1772 of 1772 (100.0%), 0.0 MBs/sec
+cache saved with the key: setup-uv-1-aarch64-apple-darwin-3.15.2-pruned-c118ca30ac01dee67ffce82acad2225610ebc5fc8047c65cbae78023c7ecba62
+macos-latest uv-managed 3.14	Post Run actions/checkout@v5	﻿2026-12-01T04:22:17.4682190Z Post job cleanup.
+[command]/opt/homebrew/bin/git version
+git version 2.56.1
+Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/d59c2932-6400-4d67-876e-303599468f98/.gitconfig'
+Temporarily overriding HOME='/Users/runner/work/_temp/d59c2932-6400-4d67-876e-303599468f98' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/nk-repro/nk-repro
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+macos-latest uv-managed 3.14	Complete job	﻿2026-12-01T04:22:17.8973310Z Cleaning up orphan processes
+##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v6. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
