@@ -1,0 +1,885 @@
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Set up job	﻿2026-12-01T04:26:48.9276063Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {2d520c74-49b2-4168-a538-26100dc405c1}
+Region: us-west-2
+Cloud: AWS
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261122.9.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+Download action repository 'astral-sh/setup-uv@v6' (SHA:d0cc045d04ccac9d8b7881df0226f9e82c39688e)
+Complete job name: ubuntu-latest uv tool install --python 3.14 (system default 3.15)
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run actions/checkout@v5	﻿2026-12-01T04:26:51.0189232Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/home/runner/work/nk-repro/nk-repro'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/f38b46ff-d761-459c-99e5-005b133bf13c' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+[command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +666446dedc0a131dec73003eb58100e23083dd2f:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         666446dedc0a131dec73003eb58100e23083dd2f -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+666446dedc0a131dec73003eb58100e23083dd2f
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run actions/setup-python@v6	﻿2026-12-01T04:26:55.1800650Z ##[group]Run actions/setup-python@v6
+with:
+  python-version: 3.15
+  check-latest: false
+  token: ***
+  update-environment: true
+  allow-prereleases: false
+  freethreaded: false
+##[endgroup]
+##[group]Installed versions
+Successfully set up CPython (3.15.2)
+##[endgroup]
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	﻿2026-12-01T04:26:55.5483676Z ##[group]Run astral-sh/setup-uv@v6
+with:
+  activate-environment: false
+  working-directory: /home/runner/work/nk-repro/nk-repro
+  server-url: https://github.com
+  github-token: ***
+  enable-cache: auto
+  cache-dependency-glob: **/*requirements*.txt
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	**/*requirements*.in
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	**/*constraints*.txt
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	**/*constraints*.in
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	**/pyproject.toml
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	**/uv.lock
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	**/*.py.lock
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run astral-sh/setup-uv@v6	
+  restore-cache: true
+  save-cache: true
+  prune-cache: true
+  ignore-nothing-to-cache: false
+  ignore-empty-workdir: false
+  add-problem-matchers: true
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.15.2/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib
+##[endgroup]
+(node:2371) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Trying to find version for uv in: /home/runner/work/nk-repro/nk-repro/uv.toml
+Could not find file: /home/runner/work/nk-repro/nk-repro/uv.toml
+Trying to find version for uv in: /home/runner/work/nk-repro/nk-repro/pyproject.toml
+Could not find file: /home/runner/work/nk-repro/nk-repro/pyproject.toml
+Could not determine uv version from uv.toml or pyproject.toml. Falling back to latest.
+Getting latest version from GitHub API...
+manifest-file not provided, reading from local file.
+manifest-file does not contain version 0.13.10, arch x86_64, platform unknown-linux-gnu. Falling back to GitHub releases.
+Downloading uv from "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/08c92181-628f-4614-afe1-78239594bb67 -f /home/runner/work/_temp/6bbae87a-d5e0-4005-9d60-c36b7ef0201e
+Added /home/runner/.local/bin to the path
+Added /opt/hostedtoolcache/uv/0.13.10/x86_64 to the path
+Set UV_CACHE_DIR to /home/runner/work/_temp/setup-uv-cache
+Successfully installed uv version 0.13.10
+Searching files using cache dependency glob: /home/runner/work/nk-repro/nk-repro/**/*requirements*.txt,/home/runner/work/nk-repro/nk-repro/**/*requirements*.in,/home/runner/work/nk-repro/nk-repro/**/*constraints*.txt,/home/runner/work/nk-repro/nk-repro/**/*constraints*.in,/home/runner/work/nk-repro/nk-repro/**/pyproject.toml,/home/runner/work/nk-repro/nk-repro/**/uv.lock,/home/runner/work/nk-repro/nk-repro/**/*.py.lock
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/constraints-lt3.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.13-f2-constraints-lt3.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.13-f3-upgrade-with-constraints.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.14-f2-constraints-lt3.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/boto-ubuntu-latest-3.14-f3-upgrade-with-constraints.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/pandas-ubuntu-latest-3.13-f5-pandas310-constraints-lt3.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/pandas-ubuntu-latest-3.14-f5-pandas310-constraints-lt3.txt
+/home/runner/work/nk-repro/nk-repro/dateutil-3-4/out/pandas-windows-latest-3.14-f5-pandas310-constraints-lt3.txt
+/home/runner/work/nk-repro/nk-repro/lxml-621-wheels/constraints.txt
+/home/runner/work/nk-repro/nk-repro/lxml-621-wheels/out/transitive-ubuntu-latest-3.15-t0-requirements.txt
+/home/runner/work/nk-repro/nk-repro/lxml-621-wheels/out/transitive-ubuntu-latest-3.15-t6-apt-dev-then-requirements.txt
+/home/runner/work/nk-repro/nk-repro/lxml-621-wheels/out/transitive-windows-latest-3.14-t0-requirements.txt
+/home/runner/work/nk-repro/nk-repro/lxml-621-wheels/requirements.txt
+Found 13 files to hash.
+Trying to restore uv cache from GitHub Actions cache with key: setup-uv-1-x86_64-unknown-linux-gnu-3.15.2-pruned-c118ca30ac01dee67ffce82acad2225610ebc5fc8047c65cbae78023c7ecba62
+No GitHub Actions cache found for key: setup-uv-1-x86_64-unknown-linux-gnu-3.15.2-pruned-c118ca30ac01dee67ffce82acad2225610ebc5fc8047c65cbae78023c7ecba62
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Run python -VV	﻿2026-12-01T04:26:58.0394427Z ##[group]Run python -VV
+^[[36;1mpython -VV^[[0m
+^[[36;1muv tool install --python 3.14 "ansible-core==2.21.7"^[[0m
+^[[36;1mansible --version | head -8^[[0m
+^[[36;1mansible-playbook ansible-py315/play.yml | grep -E "msg|ok="^[[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.15.2/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib
+  UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+##[endgroup]
+Python 3.15.2 (main, Oct 26 2026, 14:39:36) [GCC 15.2.0]
+Resolved 9 packages in 236ms
+Downloading cryptography (4.5MiB)
+Downloading ansible-core (2.3MiB)
+ Downloaded cryptography
+ Downloaded ansible-core
+Prepared 9 packages in 140ms
+Installed 9 packages in 10ms
+ + ansible-core==2.21.7
+ + cffi==2.1.1
+ + cryptography==50.0.2
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + packaging==26.4
+ + pycparser==3.12
+ + pyyaml==6.0.4
+ + resolvelib==1.2.1
+Installed 10 executables: ansible, ansible-config, ansible-console, ansible-doc, ansible-galaxy, ansible-inventory, ansible-playbook, ansible-pull, ansible-test, ansible-vault
+ansible [core 2.21.7]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/runner/.local/share/uv/tools/ansible-core/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /home/runner/.local/bin/ansible
+  python version = 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] (/home/runner/.local/share/uv/tools/ansible-core/bin/python)
+  jinja version = 3.1.6
+[WARNING]: No inventory was parsed, only implicit localhost is available
+[WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match 'all'
+[WARNING]: Deprecation warnings can be disabled by setting `deprecation_warnings=False` in ansible.cfg.
+[DEPRECATION WARNING]: INJECT_FACTS_AS_VARS default to `True` is deprecated, top-level facts will not be auto injected after the change. This feature will be removed from ansible-core version 2.24.
+Origin: /home/runner/work/nk-repro/nk-repro/ansible-py315/play.yml:7:14
+
+5     - name: say hello
+6       ansible.builtin.debug:
+7         msg: "ok on {{ ansible_python_version }}"
+               ^ column 14
+
+Use `ansible_facts["fact_name"]` (no `ansible_` prefix) instead.
+
+    "msg": "ok on 3.14.4"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Post Run astral-sh/setup-uv@v6	﻿2026-12-01T04:27:02.4085043Z Post job cleanup.
+Pruning cache...
+(node:2539) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[command]/opt/hostedtoolcache/uv/0.13.10/x86_64/uv cache prune --ci
+Pruning cache at: /home/runner/work/_temp/setup-uv-cache
+Removed 1422 files (220.0KiB)
+Saving cache path: /home/runner/work/_temp/setup-uv-cache
+[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/nk-repro/nk-repro --files-from manifest.txt --use-compress-program zstdmt
+(node:2539) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Sent 934154 of 934154 (100.0%), 1.0 MBs/sec
+cache saved with the key: setup-uv-1-x86_64-unknown-linux-gnu-3.15.2-pruned-c118ca30ac01dee67ffce82acad2225610ebc5fc8047c65cbae78023c7ecba62
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Post Run actions/setup-python@v6	﻿2026-12-01T04:27:03.8385727Z Post job cleanup.
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Post Run actions/checkout@v5	﻿2026-12-01T04:27:03.9479633Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/ccd2e7fd-36b1-4dd1-849c-3d8b7ecb4ee1' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ubuntu-latest uv tool install --python 3.14 (system default 3.15)	Complete job	﻿2026-12-01T04:27:04.1142608Z Cleaning up orphan processes
+##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v6. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+ubuntu-latest Python 3.15	Set up job	﻿2026-12-01T04:26:48.3871485Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {bf3d30c9-8e28-41c4-bef4-f968026a1870}
+Region: eastus3
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261122.9.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+Complete job name: ubuntu-latest Python 3.15
+ubuntu-latest Python 3.15	Run actions/checkout@v5	﻿2026-12-01T04:26:49.0522968Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/home/runner/work/nk-repro/nk-repro'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/91e68b40-a163-4cbd-af76-597a460d1b81' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+[command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +666446dedc0a131dec73003eb58100e23083dd2f:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         666446dedc0a131dec73003eb58100e23083dd2f -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+666446dedc0a131dec73003eb58100e23083dd2f
+ubuntu-latest Python 3.15	Run actions/setup-python@v6	﻿2026-12-01T04:26:50.0603710Z ##[group]Run actions/setup-python@v6
+with:
+  python-version: 3.15
+  check-latest: false
+  token: ***
+  update-environment: true
+  allow-prereleases: false
+  freethreaded: false
+##[endgroup]
+##[group]Installed versions
+Successfully set up CPython (3.15.2)
+##[endgroup]
+ubuntu-latest Python 3.15	Run lsb_release -ds; python -VV	﻿2026-12-01T04:26:50.2261134Z ##[group]Run lsb_release -ds; python -VV
+^[[36;1mlsb_release -ds; python -VV^[[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.15.2/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib
+##[endgroup]
+Ubuntu 26.04.1 LTS
+Python 3.15.2 (main, Oct 26 2026, 14:39:36) [GCC 15.2.0]
+ubuntu-latest Python 3.15	Run ansible-py315/cases.sh py3.15	﻿2026-12-01T04:26:50.4356627Z ##[group]Run ansible-py315/cases.sh py3.15
+^[[36;1mansible-py315/cases.sh py3.15^[[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.15.2/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.15.2/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.15.2/x64/lib
+##[endgroup]
+===== PYTHON py3.15: Python 3.15.2 (main, Oct 26 2026, 14:39:36) [GCC 15.2.0]
+--- [py3.15] core221: pip install ansible-core==2.21.7
+ansible-core 2.21.7
+$ ansible --version
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/compat/typing.py", line 25, in <module>
+    _dataclass_annotation_patch.DataclassesIsTypePatch.patch()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 50, in patch
+    if cls.is_patched():
+       ~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 40, in is_patched
+    return isinstance(cls.get_current_implementation(), PatchedTarget)  # using a protocol lets us be more resilient to module unload weirdness
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 45, in get_current_implementation
+    return getattr(cls.target_container, cls.target_attribute)
+AttributeError: module 'dataclasses' has no attribute '_is_type'
+exit=0
+$ ansible-playbook play.yml
+Traceback (most recent call last):
+  File "/tmp/v-py3.15-core221/bin/ansible-playbook", line 3, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/cli/__init__.py", line 86, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/_internal/__init__.py", line 7, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_json/__init__.py", line 9, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_json/_profiles/__init__.py", line 9, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_messages.py", line 15, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_datatag/__init__.py", line 15, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/compat/typing.py", line 25, in <module>
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 50, in patch
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 40, in is_patched
+  File "/tmp/v-py3.15-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 45, in get_current_implementation
+AttributeError: module 'dataclasses' has no attribute '_is_type'
+exit=1
+--- [py3.15] core222: pip install ansible-core==2.22.1
+ansible-core 2.22.1
+$ ansible --version
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.15-core222/lib/python3.15/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.15-core222/bin/ansible
+  python version = 3.15.2 (main, Oct 26 2026, 14:39:36) [GCC 15.2.0] (/tmp/v-py3.15-core222/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.15.2"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+--- [py3.15] ansible14: pip install ansible==14.*
+ansible      14.6.0
+ansible-core 2.21.7
+$ ansible --version
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/compat/typing.py", line 25, in <module>
+    _dataclass_annotation_patch.DataclassesIsTypePatch.patch()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 50, in patch
+    if cls.is_patched():
+       ~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 40, in is_patched
+    return isinstance(cls.get_current_implementation(), PatchedTarget)  # using a protocol lets us be more resilient to module unload weirdness
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 45, in get_current_implementation
+    return getattr(cls.target_container, cls.target_attribute)
+AttributeError: module 'dataclasses' has no attribute '_is_type'
+exit=0
+$ ansible-playbook play.yml
+Traceback (most recent call last):
+  File "/tmp/v-py3.15-ansible14/bin/ansible-playbook", line 3, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/cli/__init__.py", line 86, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/_internal/__init__.py", line 7, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_json/__init__.py", line 9, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_json/_profiles/__init__.py", line 9, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_messages.py", line 15, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_datatag/__init__.py", line 15, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/compat/typing.py", line 25, in <module>
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 50, in patch
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 40, in is_patched
+  File "/tmp/v-py3.15-ansible14/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 45, in get_current_implementation
+AttributeError: module 'dataclasses' has no attribute '_is_type'
+exit=1
+--- [py3.15] ansible15: pip install ansible==15.0.0
+ansible      15.0.0
+ansible-core 2.22.1
+$ ansible --version
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.15-ansible15/lib/python3.15/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.15-ansible15/bin/ansible
+  python version = 3.15.2 (main, Oct 26 2026, 14:39:36) [GCC 15.2.0] (/tmp/v-py3.15-ansible15/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.15.2"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+--- [py3.15] lint-core221: pip install ansible-lint==26.11.1 ansible-core==2.21.7
+ansible-compat            26.11.1
+ansible-core              2.21.7
+ansible-lint              26.11.1
+$ ansible --version
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/compat/typing.py", line 25, in <module>
+    _dataclass_annotation_patch.DataclassesIsTypePatch.patch()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 50, in patch
+    if cls.is_patched():
+       ~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 40, in is_patched
+    return isinstance(cls.get_current_implementation(), PatchedTarget)  # using a protocol lets us be more resilient to module unload weirdness
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 45, in get_current_implementation
+    return getattr(cls.target_container, cls.target_attribute)
+AttributeError: module 'dataclasses' has no attribute '_is_type'
+exit=0
+$ ansible-playbook play.yml
+Traceback (most recent call last):
+  File "/tmp/v-py3.15-lint-core221/bin/ansible-playbook", line 3, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/cli/__init__.py", line 86, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/_internal/__init__.py", line 7, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_json/__init__.py", line 9, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_json/_profiles/__init__.py", line 9, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_messages.py", line 15, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_datatag/__init__.py", line 15, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/compat/typing.py", line 25, in <module>
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 50, in patch
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 40, in is_patched
+  File "/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansible/module_utils/_internal/_patches/__init__.py", line 45, in get_current_implementation
+AttributeError: module 'dataclasses' has no attribute '_is_type'
+exit=1
+$ ansible-lint play.yml
+/tmp/v-py3.15-lint-core221/lib/python3.15/site-packages/ansiblelint/__main__.py:36: UserWarning: UNSUPPORTED: ansible-core 2.21.7 supports Python up to 3.14 and we found 3.15.2. Some features may not work.
+  from ansible_compat.prerun import get_cache_dir
+CRITICAL:root:module 'dataclasses' has no attribute '_is_type'
+exit=3
+--- [py3.15] lint-latest: pip install ansible-lint==26.11.1
+ansible-compat            26.11.1
+ansible-core              2.22.1
+ansible-lint              26.11.1
+$ ansible --version
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.15-lint-latest/lib/python3.15/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.15-lint-latest/bin/ansible
+  python version = 3.15.2 (main, Oct 26 2026, 14:39:36) [GCC 15.2.0] (/tmp/v-py3.15-lint-latest/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.15.2"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+$ ansible-lint play.yml
+name[play]: All plays should be named.
+ansible-py315/play.yml:1:3
+
+name[casing]: All names should start with an uppercase letter.
+ansible-py315/play.yml:5:13 Task/Handler: say hello
+
+exit=2
+===== END py3.15
+ubuntu-latest Python 3.15	Post Run actions/setup-python@v6	﻿2026-12-01T04:28:35.8130512Z Post job cleanup.
+ubuntu-latest Python 3.15	Post Run actions/checkout@v5	﻿2026-12-01T04:28:35.9562696Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/3cb2aa9c-b4eb-4a1e-8961-2085b27fac19' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ubuntu-latest Python 3.15	Complete job	﻿2026-12-01T04:28:36.1759209Z Cleaning up orphan processes
+ubuntu-latest Python 3.14	Set up job	﻿2026-12-01T04:26:49.3415130Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {63145b1f-3f2e-4461-9b62-45c2ddd6492a}
+Region: us-west-2
+Cloud: AWS
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261122.9.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+Complete job name: ubuntu-latest Python 3.14
+ubuntu-latest Python 3.14	Run actions/checkout@v5	﻿2026-12-01T04:26:51.5855857Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/home/runner/work/nk-repro/nk-repro'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/47851108-edde-4afe-9767-c3c86a6e4910' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+[command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +666446dedc0a131dec73003eb58100e23083dd2f:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         666446dedc0a131dec73003eb58100e23083dd2f -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+666446dedc0a131dec73003eb58100e23083dd2f
+ubuntu-latest Python 3.14	Run actions/setup-python@v6	﻿2026-12-01T04:26:56.9330739Z ##[group]Run actions/setup-python@v6
+with:
+  python-version: 3.14
+  check-latest: false
+  token: ***
+  update-environment: true
+  allow-prereleases: false
+  freethreaded: false
+##[endgroup]
+##[group]Installed versions
+Successfully set up CPython (3.14.10)
+##[endgroup]
+ubuntu-latest Python 3.14	Run lsb_release -ds; python -VV	﻿2026-12-01T04:26:57.5222429Z ##[group]Run lsb_release -ds; python -VV
+^[[36;1mlsb_release -ds; python -VV^[[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+##[endgroup]
+Ubuntu 26.04.1 LTS
+Python 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0]
+ubuntu-latest Python 3.14	Run ansible-py315/cases.sh py3.14	﻿2026-12-01T04:26:58.3152043Z ##[group]Run ansible-py315/cases.sh py3.14
+^[[36;1mansible-py315/cases.sh py3.14^[[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+##[endgroup]
+===== PYTHON py3.14: Python 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0]
+--- [py3.14] core221: pip install ansible-core==2.21.7
+ansible-core 2.21.7
+$ ansible --version
+ansible [core 2.21.7]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.14-core221/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.14-core221/bin/ansible
+  python version = 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0] (/tmp/v-py3.14-core221/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.14.10"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+--- [py3.14] core222: pip install ansible-core==2.22.1
+ansible-core 2.22.1
+$ ansible --version
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.14-core222/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.14-core222/bin/ansible
+  python version = 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0] (/tmp/v-py3.14-core222/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.14.10"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+--- [py3.14] ansible14: pip install ansible==14.*
+ansible      14.6.0
+ansible-core 2.21.7
+$ ansible --version
+ansible [core 2.21.7]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.14-ansible14/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.14-ansible14/bin/ansible
+  python version = 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0] (/tmp/v-py3.14-ansible14/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.14.10"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+--- [py3.14] ansible15: pip install ansible==15.0.0
+ansible      15.0.0
+ansible-core 2.22.1
+$ ansible --version
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.14-ansible15/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.14-ansible15/bin/ansible
+  python version = 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0] (/tmp/v-py3.14-ansible15/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.14.10"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+--- [py3.14] lint-core221: pip install ansible-lint==26.11.1 ansible-core==2.21.7
+ansible-compat            26.11.1
+ansible-core              2.21.7
+ansible-lint              26.11.1
+$ ansible --version
+ansible [core 2.21.7]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.14-lint-core221/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.14-lint-core221/bin/ansible
+  python version = 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0] (/tmp/v-py3.14-lint-core221/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.14.10"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+$ ansible-lint play.yml
+name[play]: All plays should be named.
+ansible-py315/play.yml:1:3
+
+name[casing]: All names should start with an uppercase letter.
+ansible-py315/play.yml:5:13 Task/Handler: say hello
+
+exit=2
+--- [py3.14] lint-latest: pip install ansible-lint==26.11.1
+ansible-compat            26.11.1
+ansible-core              2.22.1
+ansible-lint              26.11.1
+$ ansible --version
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/runner/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/v-py3.14-lint-latest/lib/python3.14/site-packages/ansible
+  ansible collection location = /home/runner/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/v-py3.14-lint-latest/bin/ansible
+  python version = 3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0] (/tmp/v-py3.14-lint-latest/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+exit=0
+$ ansible-playbook play.yml
+7         msg: "ok on {{ ansible_python_version }}"
+    "msg": "ok on 3.14.10"
+localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+exit=0
+$ ansible-lint play.yml
+name[play]: All plays should be named.
+ansible-py315/play.yml:1:3
+
+name[casing]: All names should start with an uppercase letter.
+ansible-py315/play.yml:5:13 Task/Handler: say hello
+
+exit=2
+===== END py3.14
+ubuntu-latest Python 3.14	Post Run actions/setup-python@v6	﻿2026-12-01T04:28:34.4912622Z Post job cleanup.
+ubuntu-latest Python 3.14	Post Run actions/checkout@v5	﻿2026-12-01T04:28:34.6051155Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/5c059c9a-6c6f-411b-bc3e-1ffe12002276' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ubuntu-latest Python 3.14	Complete job	﻿2026-12-01T04:28:34.7598699Z Cleaning up orphan processes
