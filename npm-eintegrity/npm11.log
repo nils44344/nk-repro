@@ -1,0 +1,324 @@
+node v24.22.3, npm 11.21.3, Linux 7.0.0-1020-azure
+lodash 4.17.21 integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+wrong value used (lodash 4.17.20's): sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==
+
+=================== CASE 1: wrong integrity in package-lock.json (hand edit / bad merge)
+1
+$ npm ci
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==) seems to be corrupted. Trying again.
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash/fp/toInteger.js'
+npm error code EINTEGRITY
+npm error sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA== integrity checksum failed when using sha512: wanted sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA== but got sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==. (318961 bytes)
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_06_48_110Z-debug-0.log
+exit=1
+
+=================== 1a: npm cache clean --force, then npm ci
+$ npm cache clean --force
+npm warn using --force Recommended protections disabled.
+exit=0
+$ npm ci
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==) seems to be corrupted. Trying again.
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash/fp'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash/fp'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code EINTEGRITY
+npm error sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA== integrity checksum failed when using sha512: wanted sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA== but got sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==. (318961 bytes)
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_06_49_147Z-debug-0.log
+exit=1
+
+=================== 1b: npm install (not ci) with the bad lockfile
+$ npm install
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==) seems to be corrupted. Trying again.
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash/fp'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/home/runner/work/nk-repro/nk-repro/eint-work/c1/node_modules/lodash/fp'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code EINTEGRITY
+npm error sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA== integrity checksum failed when using sha512: wanted sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA== but got sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==. (318961 bytes)
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_06_49_960Z-debug-0.log
+exit=1
+lockfile lodash integrity now: sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==
+
+=================== 1c: npm install lodash@4.17.21 (refresh that one package)
+$ npm install lodash@4.17.21 --save-exact
+
+added 1 package, and audited 2 packages in 561ms
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+lockfile lodash integrity now: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+$ npm ci
+
+added 1 package, and audited 2 packages in 468ms
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+
+=================== 1d: delete the integrity field of that entry, then npm install
+$ npm install
+
+added 1 package, and audited 2 packages in 476ms
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+lockfile lodash integrity now: undefined
+$ npm ci
+
+added 1 package, and audited 2 packages in 475ms
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+
+=================== CASE 2: corrupted file in the npm cache
+$ npm cache clean --force
+npm warn using --force Recommended protections disabled.
+exit=0
+$ npm ci
+
+added 1 package, and audited 2 packages in 532ms
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+-rw-r--r-- 1 runner runner 318961 Dec  2 11:06 /home/runner/.npm/_cacache/content-v2/sha512/bf/69/0311ee7b95e713ba568322e3533f2dd1cb880b189e99d4edef13592b81764daec43e2c54c61d5c558dc5cfb35ecb85b65519e74026ff17675b6f8f916f4a
+-rw-r--r-- 1 runner runner 318969 Dec  2 11:06 /home/runner/.npm/_cacache/content-v2/sha512/bf/69/0311ee7b95e713ba568322e3533f2dd1cb880b189e99d4edef13592b81764daec43e2c54c61d5c558dc5cfb35ecb85b65519e74026ff17675b6f8f916f4a
+
+=================== 2a: npm ci --offline (cache only)
+$ npm ci --offline
+npm warn tar zlib: incorrect header check
+npm warn tarball cached data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==) seems to be corrupted. Refreshing cache.
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==) seems to be corrupted. Trying again.
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_06_54_786Z-debug-0.log
+exit=1
+
+=================== 2b: npm ci (online)
+$ npm ci
+
+added 1 package, and audited 2 packages in 518ms
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+exit=0
+
+=================== 2c: npm cache verify, then npm ci --offline
+$ npm cache verify
+Cache verified and compressed (~/.npm/_cacache)
+Content verified: 3 (73510 bytes)
+Corrupted content removed: 1
+Content garbage-collected: 1 (318969 bytes)
+Missing content: 1
+Index entries: 3
+Finished in 0.026s
+exit=0
+$ npm ci --offline
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_06_55_960Z-debug-0.log
+exit=1
+
+=================== CASE 3: same version republished with different content (private registry, Verdaccio)
+verdaccio v7.1.3
+$ npm publish --registry http://localhost:4873
+npm notice
+npm notice 📦  eint-demo@1.0.0
+npm notice Tarball Contents
+npm notice 19B index.js
+npm notice 57B package.json
+npm notice Tarball Details
+npm notice name: eint-demo
+npm notice version: 1.0.0
+npm notice filename: eint-demo-1.0.0.tgz
+npm notice package size: 193 B
+npm notice unpacked size: 76 B
+npm notice shasum: 0de6343cf7630c1d8fb321745ac8aede1d231710
+npm notice integrity: sha512-mwZ2FT541G+fN[...]nwBAPU/dRv7pA==
+npm notice total files: 2
+npm notice
+npm notice Publishing to http://localhost:4873/ with tag latest and default access
++ eint-demo@1.0.0
+exit=0
+$ npm install eint-demo@1.0.0 --save-exact --registry http://localhost:4873
+
+added 1 package, and audited 2 packages in 565ms
+
+found 0 vulnerabilities
+exit=0
+sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA==
+$ npm unpublish eint-demo@1.0.0 --force --registry http://localhost:4873
+npm warn using --force Recommended protections disabled.
+- eint-demo
+exit=0
+$ npm publish --registry http://localhost:4873
+npm notice
+npm notice 📦  eint-demo@1.0.0
+npm notice Tarball Contents
+npm notice 19B index.js
+npm notice 57B package.json
+npm notice Tarball Details
+npm notice name: eint-demo
+npm notice version: 1.0.0
+npm notice filename: eint-demo-1.0.0.tgz
+npm notice package size: 193 B
+npm notice unpacked size: 76 B
+npm notice shasum: 355538c463a4b0412e3dd7ef740b98737df52e68
+npm notice integrity: sha512-adwex87II/oMU[...]2qzTedfRrsamw==
+npm notice total files: 2
+npm notice
+npm notice Publishing to http://localhost:4873/ with tag latest and default access
++ eint-demo@1.0.0
+exit=0
+sha512-adwex87II/oMUwet36Y66YK4IhZBbBe8gEAgCO8ly6zrqbEqpI08eZ6egWSBx8R4DitgBPGKc2qzTedfRrsamw==
+
+=================== 3a: npm ci with the old tarball still in the npm cache
+$ npm ci --registry http://localhost:4873
+
+added 1 package, and audited 2 packages in 448ms
+
+found 0 vulnerabilities
+exit=0
+installed: module.exports = 1
+
+=================== 3b: npm cache clean --force, then npm ci
+$ npm cache clean --force
+npm warn using --force Recommended protections disabled.
+exit=0
+$ npm ci --registry http://localhost:4873
+npm warn tarball tarball data for eint-demo@http://localhost:4873/eint-demo/-/eint-demo-1.0.0.tgz (sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for eint-demo@http://localhost:4873/eint-demo/-/eint-demo-1.0.0.tgz (sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA==) seems to be corrupted. Trying again.
+npm error code EINTEGRITY
+npm error sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA== integrity checksum failed when using sha512: wanted sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA== but got sha512-adwex87II/oMUwet36Y66YK4IhZBbBe8gEAgCO8ly6zrqbEqpI08eZ6egWSBx8R4DitgBPGKc2qzTedfRrsamw==. (193 bytes)
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_07_07_731Z-debug-0.log
+exit=1
+
+=================== 3c: npm install (not ci)
+$ npm install --registry http://localhost:4873
+npm warn tarball tarball data for eint-demo@http://localhost:4873/eint-demo/-/eint-demo-1.0.0.tgz (sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA==) seems to be corrupted. Trying again.
+npm warn tarball tarball data for eint-demo@http://localhost:4873/eint-demo/-/eint-demo-1.0.0.tgz (sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA==) seems to be corrupted. Trying again.
+npm error code EINTEGRITY
+npm error sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA== integrity checksum failed when using sha512: wanted sha512-mwZ2FT541G+fNlKu9feAl8lPiCKUIOmyvnhyUhzKkWnjemu7Ze9ZaV73edDpFm0YC4nAdcWA1nwBAPU/dRv7pA== but got sha512-adwex87II/oMUwet36Y66YK4IhZBbBe8gEAgCO8ly6zrqbEqpI08eZ6egWSBx8R4DitgBPGKc2qzTedfRrsamw==. (193 bytes)
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_09_28_637Z-debug-0.log
+exit=1
+
+=================== 3d: npm install eint-demo@1.0.0 (refresh)
+$ npm install eint-demo@1.0.0 --save-exact --registry http://localhost:4873
+
+added 1 package, and audited 2 packages in 593ms
+
+found 0 vulnerabilities
+exit=0
+sha512-adwex87II/oMUwet36Y66YK4IhZBbBe8gEAgCO8ly6zrqbEqpI08eZ6egWSBx8R4DitgBPGKc2qzTedfRrsamw==
+$ npm ci --registry http://localhost:4873
+
+added 1 package, and audited 2 packages in 437ms
+
+found 0 vulnerabilities
+exit=0
+installed: module.exports = 2
+
+=================== CASE 4: old lockfileVersion 1 with a wrong sha1 integrity
+$ npm cache clean --force
+npm warn using --force Recommended protections disabled.
+exit=0
+$ npm ci
+npm warn old lockfile
+npm warn old lockfile The package-lock.json file was created with an old version of npm,
+npm warn old lockfile so supplemental metadata must be fetched from the registry.
+npm warn old lockfile
+npm warn old lockfile This is a one-time fix-up, please be patient...
+npm warn old lockfile
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha1-tEqbYpe8tpjxxRo1RaKzs2jVnFI=) seems to be corrupted. Trying again.
+npm warn tarball tarball data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz (sha1-tEqbYpe8tpjxxRo1RaKzs2jVnFI=) seems to be corrupted. Trying again.
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/eint-work/c4/node_modules/lodash/fp/toUpper.js'
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '/home/runner/work/nk-repro/nk-repro/eint-work/c4/node_modules',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/home/runner/work/nk-repro/nk-repro/eint-work/c4/node_modules/lodash'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/home/runner/work/nk-repro/nk-repro/eint-work/c4/node_modules/lodash'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code EINTEGRITY
+npm error sha1-tEqbYpe8tpjxxRo1RaKzs2jVnFI= integrity checksum failed when using sha1: wanted sha1-tEqbYpe8tpjxxRo1RaKzs2jVnFI= but got sha1-Z5WRxWTDv/quhFTPCz3zcMPWkRw=. (318961 bytes)
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T11_11_51_309Z-debug-0.log
+exit=1
+lockfileVersion now: 1
+﻿2026-12-02T11:11:57.1956331Z Post job cleanup.
+﻿2026-12-02T11:11:57.3407255Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/b1f0fcbf-3daa-44ba-85af-313764a38c7e' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+﻿2026-12-02T11:11:57.5946625Z Cleaning up orphan processes
+Terminate orphan process: pid (2821) (bash)
+Terminate orphan process: pid (2822) (verdaccio)
