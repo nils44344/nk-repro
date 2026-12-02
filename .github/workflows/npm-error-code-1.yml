@@ -1,6 +1,9 @@
 name: npm-error-code-1
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        default: cases.sh
 jobs:
   run:
     strategy:
@@ -16,4 +19,4 @@ jobs:
           node-version: 24
           package-manager-cache: false
       - run: npm install -g npm@${{ matrix.npm }} && npm -v
-      - run: bash npm-error-code-1/cases.sh
+      - run: bash npm-error-code-1/${{ inputs.script }}
