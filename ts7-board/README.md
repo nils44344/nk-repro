@@ -2,38 +2,38 @@
 
 Every tool and framework that the blog's TypeScript 7 posts tested, re-tested daily on a clean GitHub runner: a minimal project per tool, installed on the newest TypeScript 6 (the control), then the same project on TypeScript 7 `latest`, the 7.x beta or rc, and the `next` nightly. Versions come from the npm dist-tags at run time. Re-run daily by [the workflow](../.github/workflows/ts7-board.yml).
 
-Last run: 2026-12-01, [run log](https://github.com/nils44344/nk-repro/actions/runs/46618264031). Runner: ubuntu-latest (ubuntu26 20261122.9.1), Node v26.13.1, npm 11.20.0.
+Last run: 2026-12-02, [run log](https://github.com/nils44344/nk-repro/actions/runs/46925717060). Runner: ubuntu-latest (ubuntu26 20261122.9.1), Node v26.13.1, npm 11.20.0.
 
 ## Columns
 
 - **TypeScript 6.0 (control)**: `typescript@6.0.3` (newest 6.x release). Every row must pass here, or the test project is broken.
 - **TypeScript 7.0 (latest)**: `typescript@7.0.2` (dist-tag latest).
 - **TypeScript 7.1 beta**: `typescript@7.1.0-beta` (dist-tag beta).
-- **TypeScript 7.1 nightly**: `typescript@7.1.0-dev.20261201.1` (dist-tag next).
+- **TypeScript 7.1 nightly**: `typescript@7.1.0-dev.20261202.1` (dist-tag next).
 
 ## Board
 
-| Tool or framework | TypeScript 6.0 (control)<br>`6.0.3` | TypeScript 7.0 (latest)<br>`7.0.2` | TypeScript 7.1 beta<br>`7.1.0-beta` | TypeScript 7.1 nightly<br>`7.1.0-dev.20261201.1` |
+| Tool or framework | TypeScript 6.0 (control)<br>`6.0.3` | TypeScript 7.0 (latest)<br>`7.0.2` | TypeScript 7.1 beta<br>`7.1.0-beta` | TypeScript 7.1 nightly<br>`7.1.0-dev.20261202.1` |
 |---|---|---|---|---|
 | **tsc (type-check)** | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **tsx**<br>tsx 4.23.15 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **Vitest**<br>vitest 5.1.2 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **ts-morph**<br>ts-morph 28.0.0 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **ts-node**<br>ts-node 10.9.2 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` |
-| **Jest + ts-jest**<br>ts-jest 29.4.15, jest 30.5.2 | ✅ pass | ❌ fail: `The TypeScript compiler "typescript" (version 7.0.2) does not expose the JavaScript compil…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.0-beta) does not expose the JavaScript c…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.0-dev.20261201.1) does not expose the Ja…` |
+| **Jest + ts-jest**<br>ts-jest 29.4.15, jest 30.5.2 | ✅ pass | ❌ fail: `The TypeScript compiler "typescript" (version 7.0.2) does not expose the JavaScript compil…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.0-beta) does not expose the JavaScript c…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.0-dev.20261202.1) does not expose the Ja…` |
 | **Jest with jest.config.ts**<br>jest 30.5.2, ts-node 10.9.2 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **typescript-eslint**<br>typescript-eslint 8.74.0, eslint 10.16.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **typescript-eslint, type-aware**<br>typescript-eslint 8.74.0, eslint 10.16.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **TypeDoc**<br>typedoc 0.28.20 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` |
 | **webpack + ts-loader**<br>ts-loader 9.6.2, webpack 5.113.0 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` |
-| **Next.js (latest)**<br>next 16.4.6, react 19.3.1 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
-| **Next.js 15**<br>next 15.5.29, react 19.3.1 | ✅ pass | ❌ fail: `TypeScript 7.0.2 is not supported by this version of Next.js. The TypeScript 7 native comp…` | ❌ fail: `TypeScript 7.1.0-beta is not supported by this version of Next.js. The TypeScript 7 native…` | ❌ fail: `TypeScript 7.1.0-dev.20261201.1 is not supported by this version of Next.js. The TypeScrip…` |
-| **Angular (ng build)**<br>@angular/core 22.3.0, @angular/cli 22.3.0 | ✅ pass | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` |
-| **NestJS (nest build)**<br>@nestjs/core 12.6.3, @nestjs/cli 12.0.15 | ✅ pass | ❌ fail: `Error  The installed TypeScript version (7.0.2) does not expose the programmatic compiler …` | ❌ fail: `Error  The installed TypeScript version (7.1.0-beta) does not expose the programmatic comp…` | ❌ fail: `Error  The installed TypeScript version (7.1.0-dev.20261201.1) does not expose the program…` |
+| **Next.js (latest)**<br>next 16.5.0, react 19.3.1 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
+| **Next.js 15**<br>next 15.5.29, react 19.3.1 | ✅ pass | ❌ fail: `TypeScript 7.0.2 is not supported by this version of Next.js. The TypeScript 7 native comp…` | ❌ fail: `TypeScript 7.1.0-beta is not supported by this version of Next.js. The TypeScript 7 native…` | ❌ fail: `TypeScript 7.1.0-dev.20261202.1 is not supported by this version of Next.js. The TypeScrip…` |
+| **Angular (ng build)**<br>@angular/core 22.3.2, @angular/cli 22.3.0 | ✅ pass | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` |
+| **NestJS (nest build)**<br>@nestjs/core 12.6.3, @nestjs/cli 12.0.15 | ✅ pass | ❌ fail: `Error  The installed TypeScript version (7.0.2) does not expose the programmatic compiler …` | ❌ fail: `Error  The installed TypeScript version (7.1.0-beta) does not expose the programmatic comp…` | ❌ fail: `Error  The installed TypeScript version (7.1.0-dev.20261202.1) does not expose the program…` |
 | **Vue (vue-tsc)**<br>vue 3.5.46, vue-tsc 3.3.14 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
 | **Nuxt (nuxi typecheck)**<br>nuxt 4.7.1, vue-tsc 3.3.14 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
 | **SvelteKit (svelte-check)**<br>@sveltejs/kit 3.4.1, svelte-check 4.7.9 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'newLine')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'newLine')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'newLine')` |
-| **Astro (astro check)**<br>astro 7.4.13, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `09:38:22 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `09:38:26 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `09:38:30 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
+| **Astro (astro check)**<br>astro 7.4.14, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `16:29:30 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `16:29:38 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `16:29:45 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
 
 | Totals | 19 pass | 6 pass, 13 fail | 6 pass, 13 fail | 6 pass, 13 fail |
 

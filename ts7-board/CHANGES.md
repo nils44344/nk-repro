@@ -2,6 +2,16 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-02
+
+- Next.js (latest): `next` 16.4.6 -> 16.5.0
+- Angular (ng build): `@angular/core` 22.3.0 -> 22.3.2
+- Angular (ng build): `@angular/compiler-cli` 22.3.0 -> 22.3.2
+- Astro (astro check): `astro` 7.4.13 -> 7.4.14
+- Column TypeScript 7.1 nightly: TypeScript 7.1.0-dev.20261201.1 -> 7.1.0-dev.20261202.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/46925717060)
+
 ## 2026-12-01
 
 - Nuxt (nuxi typecheck): `nuxt` 4.7.0 -> 4.7.1
