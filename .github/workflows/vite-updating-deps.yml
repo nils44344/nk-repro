@@ -1,6 +1,9 @@
 name: vite-updating-deps
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        default: cases.sh
 jobs:
   run:
     strategy:
@@ -15,4 +18,4 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - run: bash vite-updating-deps/cases.sh ${{ matrix.vite }}
+      - run: bash vite-updating-deps/${{ inputs.script }} ${{ matrix.vite }}

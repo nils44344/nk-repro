@@ -1,0 +1,301 @@
+node v24.22.3, npm 11.19.1, vite vite/8.4.1 linux-x64 node-v24.22.3
+
+=================== CASE broken-dep: import added while the dev server runs
+import { a as d } from 'broken-dep'; console.log(d)
+GET /node_modules/.vite/deps/broken-dep.js?v=f9a8b6b3 -> 504
+--- vite log:
+
+  VITE v8.4.1  ready in 112 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:08:32 AM [vite] (client) page reload src/main.js
+11:08:32 AM [vite] (client) page reload src/main.js
+11:08:32 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+Build failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+   ╭─[ node_modules/broken-dep/index.js:1:18 ]
+   │
+ 1 │ export const a = ;
+   │                  ┬  
+   │                  ╰── 
+───╯
+
+    at aggregateBindingErrorsIntoJsError (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+    at #build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+    at async Object.build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:30004:11)
+
+=================== CASE broken-dep: second request, same server
+GET /node_modules/.vite/deps/broken-dep.js?v=f9a8b6b3 -> 504
+--- vite log:
+^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@11:08:36 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+Build failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+   ╭─[ node_modules/broken-dep/index.js:1:18 ]
+   │
+ 1 │ export const a = ;
+   │                  ┬  
+   │                  ╰── 
+───╯
+
+    at aggregateBindingErrorsIntoJsError (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+    at #build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+    at async Object.build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:30004:11)
+
+=================== CASE broken-dep: restart with the import already there
+GET /node_modules/.vite/deps/broken-dep.js?v=42be9574 -> 504
+--- vite log:
+
+  VITE v8.4.1  ready in 100 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:08:42 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+Build failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+   ╭─[ node_modules/broken-dep/index.js:1:18 ]
+   │
+ 1 │ export const a = ;
+   │                  ┬  
+   │                  ╰── 
+───╯
+
+    at aggregateBindingErrorsIntoJsError (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+    at #build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+    at async Object.build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:30004:11)
+
+=================== CASE broken-dep: restart with --force
+--- vite log:
+11:08:49 AM [vite] (client) Forced re-optimization of dependencies
+
+  VITE v8.4.1  ready in 124 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110
+
+
+
+Error: Error during dependency optimization:
+
+Build failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+   ╭─[ node_modules/broken-dep/index.js:1:18 ]
+   │
+ 1 │ export const a = ;
+   │                  ┬  
+   │                  ╰── 
+───╯
+
+    at aggregateBindingErrorsIntoJsError (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+    at #build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+    at async Object.build (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:30004:11) {
+  errors: [Getter/Setter]
+}
+
+Node.js v24.22.3
+
+=================== CASE missing-sub: import added while the dev server runs
+import d from 'missing-sub'; console.log(d)
+GET /node_modules/.vite/deps/missing-sub.js?v=0eac66d4 -> 500
+--- vite log:
+
+  VITE v8.4.1  ready in 106 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:09:03 AM [vite] (client) page reload src/main.js
+11:09:03 AM [vite] Internal server error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=0eac66d4". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=0eac66d4:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+      at TransformPluginContext._formatLog (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8811:39)
+      at TransformPluginContext.error (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8808:14)
+      at resolveId (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27769:18)
+      at async file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27868:23
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27841:4)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8581:14)
+      at async loadAndTransform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19126:26)
+11:09:03 AM [vite] (client) Pre-transform error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=0eac66d4". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=0eac66d4:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+11:09:04 AM [vite] (client) dependency optimized: missing-sub
+
+=================== CASE missing-sub: second request, same server
+GET /node_modules/.vite/deps/missing-sub.js?v=0eac66d4 -> 500
+--- vite log:
+^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@11:09:07 AM [vite] Internal server error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=0eac66d4". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=0eac66d4:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+      at TransformPluginContext._formatLog (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8811:39)
+      at TransformPluginContext.error (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8808:14)
+      at resolveId (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27769:18)
+      at async file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27868:23
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27841:4)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8581:14)
+      at async loadAndTransform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19126:26)
+      at async viteTransformMiddleware (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19349:20)
+
+=================== CASE missing-sub: restart with the import already there
+GET /node_modules/.vite/deps/missing-sub.js?v=adf17684 -> 500
+--- vite log:
+
+  VITE v8.4.1  ready in 104 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:09:13 AM [vite] (client) Pre-transform error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=adf17684". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=adf17684:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+11:09:15 AM [vite] Internal server error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=adf17684". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=adf17684:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+      at TransformPluginContext._formatLog (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8811:39)
+      at TransformPluginContext.error (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8808:14)
+      at resolveId (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27769:18)
+      at async file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27868:23
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27841:4)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8581:14)
+      at async loadAndTransform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19126:26)
+      at async viteTransformMiddleware (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19349:20)
+
+=================== CASE missing-sub: restart with --force
+GET /node_modules/.vite/deps/missing-sub.js?v=12739ad3 -> 500
+--- vite log:
+11:09:21 AM [vite] (client) Forced re-optimization of dependencies
+
+  VITE v8.4.1  ready in 121 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:09:27 AM [vite] (client) Pre-transform error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=12739ad3". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=12739ad3:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+11:09:27 AM [vite] Internal server error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=12739ad3". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=12739ad3:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+      at TransformPluginContext._formatLog (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8811:39)
+      at TransformPluginContext.error (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8808:14)
+      at resolveId (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27769:18)
+      at async file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27868:23
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27841:4)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8581:14)
+      at async loadAndTransform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19126:26)
+      at async viteTransformMiddleware (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19349:20)
+
+=================== CONTROL: healthy package installed while the dev server runs
+GET /node_modules/.vite/deps/good-dep.js?v=5e77de19 -> 200
+--- vite log:
+
+  VITE v8.4.1  ready in 109 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:09:35 AM [vite] (client) page reload src/main.js
+11:09:35 AM [vite] (client) dependency optimized: good-dep
+11:09:35 AM [vite] (client) optimized dependencies changed. reloading
+
+=================== FIX for missing-sub: install the missing package while the server runs
+GET /node_modules/.vite/deps/missing-sub.js?v=3baa989f -> 500
+--- vite log:
+
+  VITE v8.4.1  ready in 103 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:09:41 AM [vite] (client) Pre-transform error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=3baa989f". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=3baa989f:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+11:09:43 AM [vite] Internal server error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=3baa989f". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork/node_modules/.vite/deps/missing-sub.js?v=3baa989f:1:15
+  1  |  import x from "not-installed-pkg";
+     |                 ^
+  2  |  // node_modules/missing-sub/index.js
+  3  |  var missing_sub_default = x;
+      at TransformPluginContext._formatLog (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8811:39)
+      at TransformPluginContext.error (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8808:14)
+      at resolveId (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27769:18)
+      at async file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27868:23
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:27841:4)
+      at async EnvironmentPluginContainer.transform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:8581:14)
+      at async loadAndTransform (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19126:26)
+      at async viteTransformMiddleware (file:///home/runner/work/nk-repro/nk-repro/vwork/node_modules/vite/dist/node/chunks/node.js:19349:20)
+GET /node_modules/.vite/deps/missing-sub.js?v=3baa989f -> 200
+--- vite log:
+
+=================== then a plain restart
+GET /node_modules/.vite/deps/missing-sub.js?v=94eaf71b -> 200
+--- vite log:
+11:09:53 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v8.4.1  ready in 115 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+﻿2026-12-02T11:10:01.1676128Z Post job cleanup.
+﻿2026-12-02T11:10:01.2700808Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/556f4deb-12ba-4806-8061-13a108245451' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+﻿2026-12-02T11:10:01.4336419Z Cleaning up orphan processes

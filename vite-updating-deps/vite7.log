@@ -1,0 +1,274 @@
+node v24.22.3, npm 11.19.1, vite vite/7.3.8 linux-x64 node-v24.22.3
+
+=================== CASE broken-dep: import added while the dev server runs
+import { a as d } from 'broken-dep'; console.log(d)
+GET /node_modules/.vite/deps/broken-dep.js?v=e65aafc9 -> 504
+--- vite log:
+
+  VITE v7.3.8  ready in 163 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:08:19 AM [vite] (client) page reload src/main.js
+✘ [ERROR] Unexpected ";"
+
+    node_modules/broken-dep/index.js:1:17:
+      1 │ export const a = ;
+        ╵                  ^
+
+11:08:19 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+✘ [ERROR] Unexpected ";"
+
+    node_modules/broken-dep/index.js:1:17:
+      1 │ export const a = ;
+        ╵                  ^
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+=================== CASE broken-dep: second request, same server
+GET /node_modules/.vite/deps/broken-dep.js?v=e65aafc9 -> 504
+--- vite log:
+
+=================== CASE broken-dep: restart with the import already there
+GET /node_modules/.vite/deps/broken-dep.js?v=edc9b90b -> 504
+--- vite log:
+
+  VITE v7.3.8  ready in 122 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+✘ [ERROR] Unexpected ";"
+
+    node_modules/broken-dep/index.js:1:17:
+      1 │ export const a = ;
+        ╵                  ^
+
+11:08:29 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+✘ [ERROR] Unexpected ";"
+
+    node_modules/broken-dep/index.js:1:17:
+      1 │ export const a = ;
+        ╵                  ^
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+=================== CASE broken-dep: restart with --force
+--- vite log:
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+✘ [ERROR] Unexpected ";"
+
+    node_modules/broken-dep/index.js:1:17:
+      1 │ export const a = ;
+        ╵                  ^
+
+/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752
+  let error = new Error(text);
+              ^
+
+Error: Error during dependency optimization:
+
+✘ [ERROR] Unexpected ";"
+
+    node_modules/broken-dep/index.js:1:17:
+      1 │ export const a = ;
+        ╵                  ^
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+Node.js v24.22.3
+
+=================== CASE missing-sub: import added while the dev server runs
+import d from 'missing-sub'; console.log(d)
+GET /node_modules/.vite/deps/missing-sub.js?v=0c809e8c -> 504
+--- vite log:
+
+  VITE v7.3.8  ready in 117 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:08:50 AM [vite] (client) page reload src/main.js
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+11:08:51 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+=================== CASE missing-sub: second request, same server
+GET /node_modules/.vite/deps/missing-sub.js?v=0c809e8c -> 504
+--- vite log:
+
+=================== CASE missing-sub: restart with the import already there
+GET /node_modules/.vite/deps/missing-sub.js?v=42b0aa0c -> 504
+--- vite log:
+
+  VITE v7.3.8  ready in 112 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+11:09:01 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+=================== CASE missing-sub: restart with --force
+--- vite log:
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752
+  let error = new Error(text);
+              ^
+
+Error: Error during dependency optimization:
+
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+Node.js v24.22.3
+
+=================== CONTROL: healthy package installed while the dev server runs
+GET /node_modules/.vite/deps/good-dep.js?v=8aebba55 -> 200
+--- vite log:
+
+  VITE v7.3.8  ready in 113 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:09:22 AM [vite] (client) page reload src/main.js
+11:09:22 AM [vite] (client) ✨ new dependencies optimized: good-dep
+11:09:22 AM [vite] (client) ✨ optimized dependencies changed. reloading
+
+=================== FIX for missing-sub: install the missing package while the server runs
+--- vite log:
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752
+  let error = new Error(text);
+              ^
+
+Error: Error during dependency optimization:
+
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+    node_modules/missing-sub/index.js:1:14:
+      1 │ import x from 'not-installed-pkg'; export default x;
+        ╵               ~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "not-installed-pkg" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+    at failureErrorWithLog (/home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1752:15)
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1211:25
+    at /home/runner/work/nk-repro/nk-repro/vwork/node_modules/esbuild/lib/main.js:1630:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+Node.js v24.22.3
+--- vite log:
+
+=================== then a plain restart
+GET /node_modules/.vite/deps/missing-sub.js?v=70a7d4cf -> 200
+--- vite log:
+
+  VITE v7.3.8  ready in 117 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+﻿2026-12-02T11:10:18.2260495Z Post job cleanup.
+﻿2026-12-02T11:10:18.3629705Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/50acfc90-c007-4957-b8ef-5343bb09980c' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+﻿2026-12-02T11:10:18.6112416Z Cleaning up orphan processes
