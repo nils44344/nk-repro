@@ -1,0 +1,118 @@
+node v24.22.3, vite vite/8.4.1 linux-x64 node-v24.22.3, react 19.3.1
+
+=================== JSX in a dependency's .js file, no config
+GET /node_modules/.vite/deps/jsx-dep.js?v=f7ce635c -> 200
+// \0rolldown/runtime.js
+var __commonJSMin = (cb, mod) => () => (mod || (cb((mod = { exports: {} }).exports, mod, mod.exports), cb = null), mod.exports);
+// node_modules/react/cjs/react.development.js
+/**
+* @license React
+* react.development.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+
+server still answering: 200
+--- vite log:
+
+  VITE v8.4.1  ready in 128 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+
+=================== FIX esbuildOptions.loader
+export default { optimizeDeps: { esbuildOptions: { loader: { '.js': 'jsx' } } } }
+GET /node_modules/.vite/deps/jsx-dep.js?v=d07ea1c8 -> 200
+// \0rolldown/runtime.js
+var __commonJSMin = (cb, mod) => () => (mod || (cb((mod = { exports: {} }).exports, mod, mod.exports), cb = null), mod.exports);
+// node_modules/react/cjs/react.development.js
+/**
+* @license React
+* react.development.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+
+server still answering: 200
+--- vite log:
+You or a plugin you are using have set `optimizeDeps.esbuildOptions` but this option is now deprecated. Vite now uses Rolldown to optimize the dependencies. Please use `optimizeDeps.rolldownOptions` instead.
+
+  VITE v8.4.1  ready in 131 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+
+=================== FIX rolldownOptions.moduleTypes
+export default { optimizeDeps: { rolldownOptions: { moduleTypes: { '.js': 'jsx' } } } }
+GET /node_modules/.vite/deps/jsx-dep.js?v=b506f397 -> 200
+// \0rolldown/runtime.js
+var __commonJSMin = (cb, mod) => () => (mod || (cb((mod = { exports: {} }).exports, mod, mod.exports), cb = null), mod.exports);
+// node_modules/react/cjs/react.development.js
+/**
+* @license React
+* react.development.js
+*
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+
+server still answering: 200
+--- vite log:
+
+  VITE v8.4.1  ready in 130 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+
+=================== optimizeDeps.exclude
+export default { optimizeDeps: { exclude: ['jsx-dep'] } }
+GET /node_modules/jsx-dep/index.js?v=abe6a5e1 -> 500
+
+        <!DOCTYPE html>
+        <html lang="en">
+          <head>
+            <meta charset="UTF-8" />
+            <title>Error</title>
+            <script type="module">
+              const error = {"message":"Failed to parse source for import analysis because the content contains invalid JS synta
+server still answering: 200
+--- vite log:
+
+  VITE v8.4.1  ready in 114 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:16:27 AM [vite] (client) Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork2/node_modules/jsx-dep/index.js?v=abe6a5e1:1:41
+  1  |  export const Hello = () => <div>hi</div>;
+     |                                           ^
+  2  |  
+11:16:29 AM [vite] Internal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: /home/runner/work/nk-repro/nk-repro/vwork2/node_modules/jsx-dep/index.js?v=abe6a5e1:1:41
+  1  |  export const Hello = () => <div>hi</div>;
+     |                                           ^
+  2  |  
+
+=================== no config, start with --force (does the server stay up?)
+server answering: 200
+vite process: running
+11:16:33 AM [vite] (client) Forced re-optimization of dependencies
+
+  VITE v8.4.1  ready in 130 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+﻿2026-12-02T11:16:41.4008559Z Post job cleanup.
+﻿2026-12-02T11:16:41.5037597Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/f35b7a8f-f15e-4bb4-a873-204f927ac505' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+﻿2026-12-02T11:16:41.7076628Z Cleaning up orphan processes
