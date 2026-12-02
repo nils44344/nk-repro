@@ -2,6 +2,10 @@
 
 One line each time a package changes state on an operating system.
 
+## 2026-12-02
+
+- 2026-12-02 macOS: **redshift-connector** builds -> ready (2.2.0)
+
 ## 2026-12-01
 
 - 2026-12-01 Windows: **lxml** fails-both -> ready (6.2.1)
