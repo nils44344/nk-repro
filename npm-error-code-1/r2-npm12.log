@@ -1,0 +1,114 @@
+node v24.22.3, npm 12.2.3
+
+=================== B: npm run build, build script throws (all npm lines)
+exit=1
+1:npm notice run app@1.0.0 build
+2:npm notice run node build.js
+lines: 17
+
+=================== B2: same, npm run build --loglevel=error
+exit=1
+
+=================== fail-dep: npm install
+$ npm install /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+(output: 10 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm error code ENOENT
+npm error syscall open
+npm error path /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+npm error errno -2
+npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_33_323Z-debug-0.log
+...
+3:npm error code ENOENT
+4:npm error syscall open
+5:npm error path /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+6:npm error errno -2
+7:npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz'
+8:npm error enoent This is related to npm not being able to find a file.
+9:npm error enoent
+10:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_33_323Z-debug-0.log
+exit=254
+
+=================== fail-dep: npm 12, npm install-scripts approve fail-dep, then npm rebuild fail-dep
+$ npm install-scripts approve fail-dep
+(output: 3 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm error code ENOMATCH
+npm error No installed packages match: fail-dep
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_33_639Z-debug-0.log
+...
+1:npm error code ENOMATCH
+2:npm error No installed packages match: fail-dep
+3:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_33_639Z-debug-0.log
+exit=1
+undefined
+$ npm rebuild fail-dep
+(output: 1 lines; first 12, then every 'npm error' line that is not 'gyp info')
+rebuilt dependencies successfully
+...
+exit=0
+
+=================== fail-dep: npm 12, approved, fresh npm install
+$ npm install
+(output: 4 lines; first 12, then every 'npm error' line that is not 'gyp info')
+
+up to date, audited 1 package in 234ms
+
+found 0 vulnerabilities
+...
+exit=0
+
+=================== gyp-dep: npm install
+$ npm install /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+(output: 10 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm error code ENOENT
+npm error syscall open
+npm error path /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+npm error errno -2
+npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_34_573Z-debug-0.log
+...
+3:npm error code ENOENT
+4:npm error syscall open
+5:npm error path /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+6:npm error errno -2
+7:npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz'
+8:npm error enoent This is related to npm not being able to find a file.
+9:npm error enoent
+10:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_34_573Z-debug-0.log
+exit=254
+
+=================== gyp-dep: npm 12, npm install-scripts approve gyp-dep, then npm rebuild gyp-dep
+$ npm install-scripts approve gyp-dep
+(output: 3 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm error code ENOMATCH
+npm error No installed packages match: gyp-dep
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_34_874Z-debug-0.log
+...
+1:npm error code ENOMATCH
+2:npm error No installed packages match: gyp-dep
+3:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_34_874Z-debug-0.log
+exit=1
+undefined
+$ npm rebuild gyp-dep
+(output: 1 lines; first 12, then every 'npm error' line that is not 'gyp info')
+rebuilt dependencies successfully
+...
+exit=0
+
+=================== gyp-dep: npm 12, approved, fresh npm install
+$ npm install
+(output: 4 lines; first 12, then every 'npm error' line that is not 'gyp info')
+
+up to date, audited 1 package in 229ms
+
+found 0 vulnerabilities
+...
+exit=0

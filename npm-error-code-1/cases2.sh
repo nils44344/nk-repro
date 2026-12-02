@@ -24,7 +24,7 @@ say "B2: same, npm run build --loglevel=error"; npm run build --loglevel=error >
 
 for D in fail-dep gyp-dep; do
   say "$D: npm install"
-  app "$D"; run npm install "$W/$D/$D-1.0.0.tgz"
+  app "app-$D"; run npm install "$W/$D/$D-1.0.0.tgz"
   if [ "$MAJ" -ge 12 ]; then
     say "$D: npm 12, npm install-scripts approve $D, then npm rebuild $D"
     run npm install-scripts approve "$D"; node -p "JSON.stringify(require('./package.json').allowScripts)"; run npm rebuild "$D"

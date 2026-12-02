@@ -1,0 +1,58 @@
+node v24.22.3, npm 11.21.3
+
+=================== B: npm run build, build script throws (all npm lines)
+exit=1
+2:> app@1.0.0 build
+3:> node build.js
+lines: 19
+
+=================== B2: same, npm run build --loglevel=error
+exit=1
+
+=================== fail-dep: npm install
+$ npm install /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+(output: 10 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm error code ENOENT
+npm error syscall open
+npm error path /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+npm error errno -2
+npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_30_065Z-debug-0.log
+...
+3:npm error code ENOENT
+4:npm error syscall open
+5:npm error path /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+6:npm error errno -2
+7:npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz'
+8:npm error enoent This is related to npm not being able to find a file.
+9:npm error enoent
+10:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_30_065Z-debug-0.log
+exit=254
+
+=================== gyp-dep: npm install
+$ npm install /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+(output: 10 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm warn tarball tarball data for file:/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz (null) seems to be corrupted. Trying again.
+npm error code ENOENT
+npm error syscall open
+npm error path /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+npm error errno -2
+npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_30_294Z-debug-0.log
+...
+3:npm error code ENOENT
+4:npm error syscall open
+5:npm error path /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+6:npm error errno -2
+7:npm error enoent ENOENT: no such file or directory, open '/home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz'
+8:npm error enoent This is related to npm not being able to find a file.
+9:npm error enoent
+10:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_28_30_294Z-debug-0.log
+exit=254
