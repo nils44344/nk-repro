@@ -1,0 +1,19 @@
+name: npm-eintegrity
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        npm: ['11', '12']
+    name: node 24, npm ${{ matrix.npm }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm install -g npm@${{ matrix.npm }} && npm -v
+      - run: bash npm-eintegrity/cases.sh
