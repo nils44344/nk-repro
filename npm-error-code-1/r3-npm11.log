@@ -1,0 +1,75 @@
+node v24.22.3, npm 11.21.3
+
+=================== B: npm run build, build script throws (all npm lines)
+exit=1
+2:> app@1.0.0 build
+3:> node build.js
+lines: 19
+
+=================== B2: same, npm run build --loglevel=error
+exit=1
+
+=================== fail-dep: npm install
+$ npm install /home/runner/work/nk-repro/nk-repro/c1work2/fail-dep/fail-dep-1.0.0.tgz
+(output: 7 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm error code 1
+npm error path /home/runner/work/nk-repro/nk-repro/c1work2/app-fail-dep/node_modules/fail-dep
+npm error command failed
+npm error command sh -c node setup.js
+npm error fail-dep: downloading binary...
+npm error fail-dep: FOO_TOKEN is not set, cannot download
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_29_40_772Z-debug-0.log
+...
+1:npm error code 1
+2:npm error path /home/runner/work/nk-repro/nk-repro/c1work2/app-fail-dep/node_modules/fail-dep
+3:npm error command failed
+4:npm error command sh -c node setup.js
+5:npm error fail-dep: downloading binary...
+6:npm error fail-dep: FOO_TOKEN is not set, cannot download
+7:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_29_40_772Z-debug-0.log
+exit=1
+
+=================== gyp-dep: npm install
+$ npm install /home/runner/work/nk-repro/nk-repro/c1work2/gyp-dep/gyp-dep-1.0.0.tgz
+(output: 58 lines; first 12, then every 'npm error' line that is not 'gyp info')
+npm error code 1
+npm error path /home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep
+npm error command failed
+npm error command sh -c node-gyp rebuild
+npm error make: Entering directory '/home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep/build'
+npm error   CC(target) Release/obj.target/addon/addon.o
+npm error make: Leaving directory '/home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep/build'
+npm error gyp info it worked if it ends with ok
+npm error gyp info using node-gyp@12.4.0
+npm error gyp info using node@24.22.3 | linux | x64
+npm error gyp info find Python using Python version 3.14.4 found at "/usr/bin/python3"
+npm error gyp http GET https://nodejs.org/download/release/v24.22.3/node-v24.22.3-headers.tar.gz
+...
+1:npm error code 1
+2:npm error path /home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep
+3:npm error command failed
+4:npm error command sh -c node-gyp rebuild
+5:npm error make: Entering directory '/home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep/build'
+6:npm error   CC(target) Release/obj.target/addon/addon.o
+7:npm error make: Leaving directory '/home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep/build'
+12:npm error gyp http GET https://nodejs.org/download/release/v24.22.3/node-v24.22.3-headers.tar.gz
+13:npm error gyp http 200 https://nodejs.org/download/release/v24.22.3/node-v24.22.3-headers.tar.gz
+14:npm error gyp http GET https://nodejs.org/download/release/v24.22.3/SHASUMS256.txt
+15:npm error gyp http 200 https://nodejs.org/download/release/v24.22.3/SHASUMS256.txt
+43:npm error ../addon.c:2:13: error: expected declaration specifiers or ‘...’ before ‘{’ token
+44:npm error     2 | int broken( {
+45:npm error       |             ^
+46:npm error make: *** [addon.target.mk:110: Release/obj.target/addon/addon.o] Error 1
+47:npm error gyp ERR! build error 
+48:npm error gyp ERR! stack Error: `make` failed with exit code: 2
+49:npm error gyp ERR! stack at ChildProcess.<anonymous> (/opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/npm/node_modules/node-gyp/lib/build.js:219:23)
+50:npm error gyp ERR! System Linux 7.0.0-1020-azure
+51:npm error gyp ERR! command "/opt/hostedtoolcache/node/24.22.3/x64/bin/node" "/opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "rebuild"
+52:npm error gyp ERR! cwd /home/runner/work/nk-repro/nk-repro/c1work2/app-gyp-dep/node_modules/gyp-dep
+53:npm error gyp ERR! node -v v24.22.3
+54:npm error gyp ERR! node-gyp -v v12.4.0
+55:npm error gyp ERR! $npm_package_name gyp-dep
+56:npm error gyp ERR! $npm_package_version 1.0.0
+57:npm error gyp ERR! not ok
+58:npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T16_29_40_990Z-debug-0.log
+exit=1
