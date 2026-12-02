@@ -1,0 +1,37 @@
+node v24.22.3, vite vite/8.4.1 linux-x64 node-v24.22.3
+
+=================== broken-dep 1.0.0 imported, server running
+GET /node_modules/.vite/deps/broken-dep.js?v=fee56641 -> 504
+--- log lines:
+11:18:35 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+[PARSE_ERROR] Unexpected token
+
+=================== install fixed broken-dep 1.0.1 while the same server runs
+GET /node_modules/.vite/deps/broken-dep.js?v=fee56641 -> 504
+--- log lines:
+
+=================== plain restart after the fix
+GET /node_modules/.vite/deps/broken-dep.js?v=36e2eb62 -> 200
+--- log lines:
+11:18:46 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+=================== back to broken 1.0.0, optimizeDeps.exclude ['broken-dep']
+GET /node_modules/broken-dep/index.js?v=0dd8fc9c -> 200
+--- log lines:
+
+=================== missing-sub imported, server running
+GET /node_modules/.vite/deps/missing-sub.js?v=bbf0f201 -> 500
+--- log lines:
+11:19:05 AM [vite] (client) Pre-transform error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=bbf0f201". Does the file exist?
+11:19:05 AM [vite] (client) dependency optimized: missing-sub
+11:19:07 AM [vite] Internal server error: Failed to resolve import "not-installed-pkg" from "node_modules/.vite/deps/missing-sub.js?v=bbf0f201". Does the file exist?
+
+=================== install not-installed-pkg while the same server runs
+GET /node_modules/.vite/deps/missing-sub.js?v=bbf0f201 -> 200
+--- log lines:
+
+=================== plain restart
+GET /node_modules/.vite/deps/missing-sub.js?v=2ceaee54 -> 200
+--- log lines:
+11:19:16 AM [vite] (client) Re-optimizing dependencies because lockfile has changed

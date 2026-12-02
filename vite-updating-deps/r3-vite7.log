@@ -1,0 +1,37 @@
+node v24.22.3, vite vite/7.3.8 linux-x64 node-v24.22.3
+
+=================== broken-dep 1.0.0 imported, server running
+GET /node_modules/.vite/deps/broken-dep.js?v=44a2ff0b -> 504
+--- log lines:
+11:18:26 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+
+=================== install fixed broken-dep 1.0.1 while the same server runs
+GET /node_modules/.vite/deps/broken-dep.js?v=44a2ff0b -> 504
+--- log lines:
+
+=================== plain restart after the fix
+GET /node_modules/.vite/deps/broken-dep.js?v=25098b84 -> 200
+--- log lines:
+11:18:38 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+=================== back to broken 1.0.0, optimizeDeps.exclude ['broken-dep']
+GET /node_modules/broken-dep/index.js?v=2ac256fd -> 200
+--- log lines:
+
+=================== missing-sub imported, server running
+GET /node_modules/.vite/deps/missing-sub.js?v=519f8eca -> 504
+--- log lines:
+✘ [ERROR] Could not resolve "not-installed-pkg"
+11:18:56 AM [vite] (client) error while updating dependencies:
+Error: Error during dependency optimization:
+✘ [ERROR] Could not resolve "not-installed-pkg"
+
+=================== install not-installed-pkg while the same server runs
+GET /node_modules/.vite/deps/missing-sub.js?v=519f8eca -> 504
+--- log lines:
+
+=================== plain restart
+GET /node_modules/.vite/deps/missing-sub.js?v=938060a7 -> 200
+--- log lines:
+11:19:08 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
