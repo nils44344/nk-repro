@@ -1,9 +1,9 @@
 {
   "post": "nextjs-16-3-vulnerabilities-which-version-is-patched",
   "os": "Linux",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "versions": {
-    "next (latest tag)": "16.4.6",
+    "next (latest tag)": "16.5.0",
     "newest 16.3.x": "16.3.8"
   },
   "checks": [
@@ -23,9 +23,9 @@
       "evidence": "newest 16.3.x: 16.3.8"
     },
     {
-      "name": "next@latest (16.4.6) is not flagged by npm audit",
+      "name": "next@latest (16.5.0) is not flagged by npm audit",
       "ok": true,
-      "evidence": "16.4.6: 0 advisories"
+      "evidence": "16.5.0: 0 advisories"
     }
   ],
   "allHold": true
