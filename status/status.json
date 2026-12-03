@@ -11,7 +11,7 @@
         {
           "name": "Undeclared workspace package: \"Cannot find module\" on a fresh install",
           "ok": true,
-          "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-QEbpIF/apps/web/index.ts' Bun v1.4.5 (Linux x64)"
+          "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-jsovcK/apps/web/index.ts' Bun v1.4.5 (Linux x64)"
         },
         {
           "name": "Fix: bun add @mono/ui@workspace:* makes it load",
@@ -21,12 +21,12 @@
         {
           "name": "bun test ignores Jest moduleNameMapper",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-axgAJU/tests/alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran 1 test across 1 file. [3.00ms]"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-th7fka/tests/alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran 1 test across 1 file. [3.00ms]"
         },
         {
           "name": "Fix: tsconfig paths makes bun test pass",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: (pass) sum [0.05ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [4.00ms]"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: (pass) sum [0.07ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [6.00ms]"
         },
         {
           "name": "No node_modules anywhere: Bun auto-installs React and the JSX runs",
@@ -36,7 +36,7 @@
         {
           "name": "Project with node_modules, no React: \"Cannot find module react/jsx-dev-runtime\"",
           "ok": true,
-          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-ThgXdO/index.tsx' Bun v1.4.5 (Linux x64)"
+          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-s1Yqpl/index.tsx' Bun v1.4.5 (Linux x64)"
         },
         {
           "name": "Linux: bun --bun run runs scripts in Bun",
@@ -46,7 +46,7 @@
         {
           "name": "Linux: wrong-case import fails (ENOENT reading ... utils.ts)",
           "ok": true,
-          "evidence": "error: ENOENT reading \"/tmp/nk-case-Hrnwy7/utils.ts\" Bun v1.4.5 (Linux x64)"
+          "evidence": "error: ENOENT reading \"/tmp/nk-case-L5eChp/utils.ts\" Bun v1.4.5 (Linux x64)"
         }
       ],
       "allHold": true
@@ -62,22 +62,22 @@
         {
           "name": "Undeclared workspace package: \"Cannot find module\" on a fresh install",
           "ok": true,
-          "evidence": "error: Cannot find module '@mono/ui' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-ws-WUD6Mq\\apps\\web\\index.ts' Bun v1.4.5 (Windows x64)"
+          "evidence": "error: Cannot find module '@mono/ui' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-ws-rbWjSa\\apps\\web\\index.ts' Bun v1.4.5 (Windows x64)"
         },
         {
           "name": "Fix: bun add @mono/ui@workspace:* makes it load",
           "ok": true,
-          "evidence": "bun add v1.4.5 (a7733435c) installed @mono/ui@workspace:packages/ui [9.00ms] done button Saved lockfile"
+          "evidence": "bun add v1.4.5 (a7733435c) installed @mono/ui@workspace:packages/ui [13.00ms] done button Saved lockfile"
         },
         {
           "name": "bun test ignores Jest moduleNameMapper",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-test-Vb0C6S\\tests\\alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-test-fjsPlA\\tests\\alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran"
         },
         {
           "name": "Fix: tsconfig paths makes bun test pass",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: (pass) sum [0.11ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [9.00ms]"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: (pass) sum [0.11ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [10.00ms]"
         },
         {
           "name": "No node_modules anywhere: Bun auto-installs React and the JSX runs",
@@ -87,7 +87,7 @@
         {
           "name": "Project with node_modules, no React: \"Cannot find module react/jsx-dev-runtime\"",
           "ok": true,
-          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-jsx-proj-9GWKwd\\index.tsx' Bun v1.4.5 (Windows x64)"
+          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-jsx-proj-xM0Gpa\\index.tsx' Bun v1.4.5 (Windows x64)"
         },
         {
           "name": "Windows, Bun on the same drive as TEMP (C:): bun --bun run runs scripts in Bun",
@@ -205,13 +205,13 @@
       "os": "Linux",
       "date": "2026-12-03",
       "versions": {
-        "pnpm": "12.25.1"
+        "pnpm": "12.26.0"
       },
       "checks": [
         {
-          "name": "npm's latest pnpm (12.25.1) is still major 12",
+          "name": "npm's latest pnpm (12.26.0) is still major 12",
           "ok": true,
-          "evidence": "12.25.1"
+          "evidence": "12.26.0"
         },
         {
           "name": "--frozen-lockfile false: \"unexpected argument '--frozen-lockfile' found\"",
@@ -264,7 +264,7 @@
         {
           "name": "Config without dotenv: \"Cannot resolve environment variable: DATABASE_URL\"",
           "ok": true,
-          "evidence": "Failed to load config file \"/tmp/nk-p1012-HaV7bR\" as a TypeScript/JavaScript module. Error: PrismaConfigEnvError: Cannot resolve environment variable: DATABASE_URL."
+          "evidence": "Failed to load config file \"/tmp/nk-p1012-O8TRVS\" as a TypeScript/JavaScript module. Error: PrismaConfigEnvError: Cannot resolve environment variable: DATABASE_URL."
         },
         {
           "name": "Fix: config with dotenv validates",
@@ -281,14 +281,14 @@
       "os": "Linux",
       "date": "2026-12-03",
       "versions": {
-        "prisma (latest tag)": "8.0.0-rc.36",
+        "prisma (latest tag)": "8.0.0-rc.39",
         "@prisma/client (latest tag)": "7.10.1"
       },
       "checks": [
         {
           "name": "npm \"latest\" for prisma is still a Prisma 8 release candidate",
           "ok": true,
-          "evidence": "8.0.0-rc.36"
+          "evidence": "8.0.0-rc.39"
         },
         {
           "name": "npm \"latest\" for @prisma/client is still 7.x",
@@ -298,12 +298,12 @@
         {
           "name": "Unpinned `npx -y prisma generate` fails: No command registered for `generate` (rc.34+: is a Prisma 7 command)",
           "ok": true,
-          "evidence": "✘ [CLI.V7_COMMAND] `prisma generate` is a Prisma 7 command and is not available in Prisma 8 why: Prisma 8 has no client generation step. `contract emit` reads your schema and writes contract.json and contract.d.ts, the contract files the ORM reads to know your data model and its types. To keep using"
+          "evidence": "npm warn deprecated yuku-parser@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes. npm warn deprecated yuku-codegen@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/ja"
         },
         {
           "name": "Fix: `npx -y prisma@7 generate` generates the client",
           "ok": true,
-          "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 19ms Prisma schema loaded from prisma/schema.prisma."
+          "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 18ms Prisma schema loaded from prisma/schema.prisma."
         }
       ],
       "allHold": true

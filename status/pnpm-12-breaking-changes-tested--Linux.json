@@ -3,13 +3,13 @@
   "os": "Linux",
   "date": "2026-12-03",
   "versions": {
-    "pnpm": "12.25.1"
+    "pnpm": "12.26.0"
   },
   "checks": [
     {
-      "name": "npm's latest pnpm (12.25.1) is still major 12",
+      "name": "npm's latest pnpm (12.26.0) is still major 12",
       "ok": true,
-      "evidence": "12.25.1"
+      "evidence": "12.26.0"
     },
     {
       "name": "--frozen-lockfile false: \"unexpected argument '--frozen-lockfile' found\"",
