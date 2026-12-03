@@ -1,0 +1,17 @@
+name: enospc-watchers
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        default: cases.sh
+jobs:
+  run:
+    name: node 24, ubuntu-latest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: bash enospc-watchers/${{ inputs.script }}
