@@ -1,0 +1,134 @@
+=================== 0. versions ===================
+v24.22.3
+7.0.0-1020-azure
+default max_user_watches=129238
+vite/8.4.1 linux-x64 node-v24.22.3
+
+=================== V1. Vite, limit 300 ===================
+max_user_watches=300 max_user_instances=128
+START vite300: http=200 alive=yes after 1s
+before: m10=[export const v10 = 10;] m500=[export const v500 = 500;]
+after edit: m10=[export const v10 = 10;] m500=[export const v500 = 500;]
+--- vite300 log: watcher lines 919, first 3 ---
+file watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc2/vite/src/m352'
+file watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc2/vite/src/m353'
+file watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc2/vite/src/m354'
+--- reload/update lines ---
+inotify instances in use now: 0
+
+=================== V2. Vite, limit 300, server.watch.usePolling ===================
+START vite300poll: http=200 alive=yes after 1s
+before: m10=[export const v10 = 10;] m500=[export const v500 = 500;]
+after edit: m10=[export const v10 = 11;] m500=[export const v500 = 501;]
+--- vite300poll log: watcher lines 0, first 3 ---
+--- reload/update lines ---
+12:55:57 PM [vite] (client) page reload src/m10/index.js
+12:55:57 PM [vite] (client) page reload src/m500/index.js
+inotify instances in use now: 0
+
+=================== V3. Vite, default limit ===================
+max_user_watches=129238 max_user_instances=128
+START vitedef: http=200 alive=yes after 1s
+before: m10=[export const v10 = 10;] m500=[export const v500 = 500;]
+after edit: m10=[export const v10 = 11;] m500=[export const v500 = 501;]
+--- vitedef log: watcher lines 0, first 3 ---
+--- reload/update lines ---
+12:56:05 PM [vite] (client) page reload src/m10/index.js
+12:56:05 PM [vite] (client) page reload src/m500/index.js
+inotify instances in use now: 0
+Next.js v16.5.0
+
+=================== N1. Next.js dev (Turbopack), limit 300 ===================
+max_user_watches=300 max_user_instances=128
+START next300: http=200 alive=yes after 1s
+before: v10=
+after edit: v10=
+after edit +3s: v10=
+--- next300 log: watcher lines 0, first 3 ---
+--- log tail ---
+ GET / 200 in 141ms (next.js: 62ms, application-code: 79ms)
+ GET / 200 in 13ms (next.js: 0.8ms, application-code: 13ms)
+✓ Compiled in 2ms
+ GET / 200 in 13ms (next.js: 0.9ms, application-code: 12ms)
+ GET / 200 in 12ms (next.js: 0.6ms, application-code: 11ms)
+inotify instances in use now: 0
+
+=================== N2. Next.js dev --webpack, limit 300 ===================
+START next300wp: http=200 alive=yes after 1s
+before: v10=
+after edit: v10=
+after edit +3s: v10=
+--- next300wp log: watcher lines 0, first 3 ---
+--- log tail ---
+
+ GET / 200 in 190ms (next.js: 118ms, application-code: 72ms)
+ GET / 200 in 13ms (next.js: 0.7ms, application-code: 12ms)
+ GET / 200 in 65ms (next.js: 30ms, application-code: 35ms)
+ GET / 200 in 11ms (next.js: 0.6ms, application-code: 10ms)
+inotify instances in use now: 0
+
+=================== N3. Next.js dev --webpack, limit 300, WATCHPACK_POLLING=true ===================
+START next300wppoll: http=200 alive=yes after 1s
+before: v10=
+after edit: v10=
+after edit +3s: v10=
+--- next300wppoll log: watcher lines 0, first 3 ---
+--- log tail ---
+
+ GET / 200 in 186ms (next.js: 103ms, application-code: 83ms)
+ GET / 200 in 14ms (next.js: 0.9ms, application-code: 13ms)
+ GET / 200 in 65ms (next.js: 30ms, application-code: 35ms)
+ GET / 200 in 11ms (next.js: 0.7ms, application-code: 11ms)
+inotify instances in use now: 0
+
+=================== N4. Next.js dev (Turbopack), default limit ===================
+max_user_watches=129238 max_user_instances=128
+START nextdef: http=200 alive=yes after 1s
+before: v10=
+after edit: v10=
+after edit +3s: v10=
+--- nextdef log: watcher lines 0, first 3 ---
+--- log tail ---
+ GET / 200 in 129ms (next.js: 57ms, application-code: 71ms)
+ GET / 200 in 14ms (next.js: 0.8ms, application-code: 13ms)
+✓ Compiled in 2ms
+ GET / 200 in 12ms (next.js: 0.9ms, application-code: 11ms)
+ GET / 200 in 13ms (next.js: 0.6ms, application-code: 12ms)
+inotify instances in use now: 0
+
+=================== I. max_user_instances=3, five node processes each fs.watch one dir (started 1 s apart) ===================
+max_user_instances=3
+proc 1: EMFILE: too many open files, watch '/home/runner/enospc2/plain/m1' | EMFILE
+proc 2: EMFILE: too many open files, watch '/home/runner/enospc2/plain/m1' | EMFILE
+proc 3: EMFILE: too many open files, watch '/home/runner/enospc2/plain/m1' | EMFILE
+proc 4: EMFILE: too many open files, watch '/home/runner/enospc2/plain/m1' | EMFILE
+proc 5: EMFILE: too many open files, watch '/home/runner/enospc2/plain/m1' | EMFILE
+--- counting instances per process ---
+
+=================== P. persistent fix: /etc/sysctl.d file + sysctl --system ===================
+max_user_watches=300 max_user_instances=128
+fs.inotify.max_user_watches=524288
+* Applying /etc/sysctl.d/60-inotify.conf ...
+fs.inotify.max_user_watches = 524288
+fs.inotify.max_user_watches = 655360
+fs.inotify.max_user_instances = 1280
+now 655360
+watched 601 dirs, no error
+exit 0
+DONE
+node 24, ubuntu-latest	Post Run actions/setup-node@v7.1.0	﻿2026-12-03T12:57:32.5187259Z Post job cleanup.
+node 24, ubuntu-latest	Post Run actions/checkout@v5	﻿2026-12-03T12:57:32.6130238Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/b799abd4-f850-4cbc-8e4b-25df41c1fc33' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+node 24, ubuntu-latest	Complete job	﻿2026-12-03T12:57:32.7908327Z Cleaning up orphan processes
