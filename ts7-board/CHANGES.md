@@ -2,6 +2,12 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-03
+
+- Vue (vue-tsc): `vue` 3.5.46 -> 3.5.47
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/47199460044)
+
 ## 2026-12-02
 
 - Next.js (latest): `next` 16.4.6 -> 16.5.0
