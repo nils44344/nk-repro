@@ -1,0 +1,102 @@
+=================== 0. versions ===================
+v24.22.3
+default max_user_watches=129238
+Next.js v16.5.0
+
+=================== N1. Next.js dev (Turbopack), limit 300 ===================
+max_user_watches=300
+START next300: http=200 after 1s
+before: [v10=10 v500=500]
+after edit +5s: [v10=11 v500=501]
+after edit +10s: [v10=11 v500=501]
+--- watcher lines: 0 ---
+--- log tail ---
+ GET / 200 in 19ms (next.js: 1.2ms, application-code: 18ms)
+✓ Compiled in 3ms
+ GET / 200 in 18ms (next.js: 1.2ms, application-code: 16ms)
+ GET / 200 in 21ms (next.js: 1.0ms, application-code: 20ms)
+
+=================== N2. Next.js dev --webpack, limit 300 ===================
+START next300wp: http=200 after 1s
+before: [v10=10 v500=500]
+after edit +5s: [v10=11 v500=501]
+after edit +10s: [v10=11 v500=501]
+--- watcher lines: 0 ---
+--- log tail ---
+ GET / 200 in 255ms (next.js: 157ms, application-code: 99ms)
+ GET / 200 in 18ms (next.js: 1.0ms, application-code: 17ms)
+ GET / 200 in 96ms (next.js: 44ms, application-code: 52ms)
+ GET / 200 in 21ms (next.js: 0.9ms, application-code: 20ms)
+
+=================== N3. Next.js dev --webpack, limit 300, WATCHPACK_POLLING=true ===================
+START next300wppoll: http=200 after 1s
+before: [v10=10 v500=500]
+after edit +5s: [v10=11 v500=501]
+after edit +10s: [v10=11 v500=501]
+--- watcher lines: 0 ---
+--- log tail ---
+ GET / 200 in 241ms (next.js: 139ms, application-code: 102ms)
+ GET / 200 in 17ms (next.js: 0.9ms, application-code: 16ms)
+ GET / 200 in 92ms (next.js: 43ms, application-code: 49ms)
+ GET / 200 in 15ms (next.js: 0.8ms, application-code: 14ms)
+
+=================== N4. Next.js dev (Turbopack), limit 100 ===================
+max_user_watches=100
+START next100: http=500 after 60s
+before: []
+after edit +5s: []
+after edit +10s: []
+--- watcher lines: 77596 ---
+⨯ Error: ENOENT: no such file or directory, open '/home/runner/enospc3/next/.next/dev/server/app/page/build-manifest.json'
+  path: '/home/runner/enospc3/next/.next/dev/server/app/page/build-manifest.json'
+Unable to watch /home/runner/enospc3/next/node_modules/next/dist/shared
+- OS file watch limit reached. about ["/home/runner/enospc3/next/node_modules/next/dist/shared"]
+sed: couldn't write 73 items to stdout: Broken pipe
+grep: write error: Broken pipe
+--- log tail ---
+  path: '/home/runner/enospc3/next/.next/dev/server/pages/_error/client-build-manifest.json'
+}
+ GET / 500 in 22ms
+ GET / 500 in 23ms
+
+=================== N5. Next.js dev (Turbopack), default limit ===================
+max_user_watches=129238
+START nextdef: http=200 after 1s
+before: [v10=10 v500=500]
+after edit +5s: [v10=11 v500=501]
+after edit +10s: [v10=11 v500=501]
+--- watcher lines: 0 ---
+--- log tail ---
+ GET / 200 in 19ms (next.js: 1.0ms, application-code: 18ms)
+✓ Compiled in 2ms
+ GET / 200 in 16ms (next.js: 1.1ms, application-code: 15ms)
+ GET / 200 in 21ms (next.js: 1.0ms, application-code: 20ms)
+
+=================== I. inotify instances held per user (sudo), then limit = runner's count + 2 ===================
+      1 messagebus
+      2 polkitd
+     14 root
+      3 runner
+      1 systemd-resolve
+      1 messagebus @dbus-daemon --system --address=systemd: --nofork 
+      2 polkitd /usr/lib/polkit-1/polkitd --no-debug --log-level=n
+      6 root /sbin/init 
+      1 root /usr/bin/dockerd -H fd:// --containerd=/run/contai
+      1 root /usr/lib/systemd/systemd-udevd 
+      3 root /usr/libexec/udisks2/udisksd 
+      2 root /usr/sbin/agetty --noreset --noclear --issue-file=
+      1 root /usr/sbin/multipathd -d -s 
+runner user holds 3; max_user_instances=5
+proc 1 watching
+proc 2 watching
+proc 3: EMFILE: too many open files, watch '/home/runner/enospc3/plain/m1' | EMFILE
+proc 4: EMFILE: too many open files, watch '/home/runner/enospc3/plain/m1' | EMFILE
+proc 5: EMFILE: too many open files, watch '/home/runner/enospc3/plain/m1' | EMFILE
+
+=================== P. sysctl.d file order ===================
+--- files that set inotify ---
+/etc/sysctl.conf:2:fs.inotify.max_user_watches=655360
+/etc/sysctl.conf:3:fs.inotify.max_user_instances=1280
+with 60-inotify.conf (524288): now 655360
+with 99-zz-inotify.conf (700000): now 655360
+DONE
