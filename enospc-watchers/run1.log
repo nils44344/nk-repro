@@ -1,0 +1,289 @@
+=================== 0. versions and defaults ===================
+v24.22.3
+11.19.1
+7.0.0-1020-azure
+4
+               total        used        free      shared  buff/cache   available
+Mem:           15983         954       14406          44         949       15028
+default max_user_watches=129238 max_user_instances=128
+
+=================== 1. plain node fs.watch on 600 dirs, limit 300 ===================
+max_user_watches=300 max_user_instances=128
+after 287 watchers: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/plain/m358' | code ENOSPC | errno -28 | syscall watch
+exit 1
+
+=================== 1b. fs.watch recursive on the root (600 dirs), limit 300 ===================
+throw: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/plain/m357' ENOSPC
+exit 1
+
+=================== 1c. same, limit back to default ===================
+max_user_watches=129238 max_user_instances=128
+watched 600 dirs, no error
+exit 0
+
+=================== 2. Vite 8 project with 600 source dirs ===================
+vite/8.4.1 linux-x64 node-v24.22.3
+max_user_watches=300 max_user_instances=128
+RESULT vite-300: http=200 process_alive=yes after 1s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+grep: write error: Broken pipe
+6:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m352'^[[39m
+7:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m353'^[[39m
+8:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m354'^[[39m
+9:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m355'^[[39m
+10:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m356'^[[39m
+11:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m357'^[[39m
+12:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m358'^[[39m
+13:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m359'^[[39m
+14:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m360'^[[39m
+15:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m36'^[[39m
+16:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m361'^[[39m
+17:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m362'^[[39m
+18:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m363'^[[39m
+19:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m364'^[[39m
+20:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m365'^[[39m
+21:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m366'^[[39m
+22:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m367'^[[39m
+23:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m368'^[[39m
+24:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m369'^[[39m
+25:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m37'^[[39m
+26:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m370'^[[39m
+27:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m371'^[[39m
+28:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m372'^[[39m
+29:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m373'^[[39m
+30:^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m374'^[[39m
+--- log tail ---
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m92/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m93/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m94/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m95/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m96/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m98/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m97/index.js'^[[39m
+^[[31mfile watcher error: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/vite/src/m99/index.js'^[[39m
+
+=================== 2b. Vite, limit 300, server.watch.usePolling ===================
+RESULT vite-300-poll: http=200 process_alive=yes after 1s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+--- log tail ---
+^[[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vite.config.js:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.^[[39m
+
+  ^[[32m^[[1mVITE^[[22m v8.4.1^[[39m  ^[[2mready in ^[[0m^[[1m201^[[22m^[[2m^[[0m ms^[[22m
+
+  ^[[32m➜^[[39m  ^[[1mLocal^[[22m:   ^[[36mhttp://localhost:^[[1m5173^[[22m/^[[39m
+^[[2m  ^[[32m➜^[[39m  ^[[1mNetwork^[[22m^[[2m: use ^[[22m^[[1m--host^[[22m^[[2m to expose^[[22m
+
+=================== 2c. Vite, limit 300, CHOKIDAR_USEPOLLING=1 ===================
+RESULT vite-300-env: http=200 process_alive=yes after 1s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+--- log tail ---
+
+  ^[[32m^[[1mVITE^[[22m v8.4.1^[[39m  ^[[2mready in ^[[0m^[[1m199^[[22m^[[2m^[[0m ms^[[22m
+
+  ^[[32m➜^[[39m  ^[[1mLocal^[[22m:   ^[[36mhttp://localhost:^[[1m5173^[[22m/^[[39m
+^[[2m  ^[[32m➜^[[39m  ^[[1mNetwork^[[22m^[[2m: use ^[[22m^[[1m--host^[[22m^[[2m to expose^[[22m
+
+=================== 2d. Vite, default limit ===================
+max_user_watches=129238 max_user_instances=128
+RESULT vite-def: http=200 process_alive=yes after 1s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+--- log tail ---
+
+  ^[[32m^[[1mVITE^[[22m v8.4.1^[[39m  ^[[2mready in ^[[0m^[[1m228^[[22m^[[2m^[[0m ms^[[22m
+
+  ^[[32m➜^[[39m  ^[[1mLocal^[[22m:   ^[[36mhttp://localhost:^[[1m5173^[[22m/^[[39m
+^[[2m  ^[[32m➜^[[39m  ^[[1mNetwork^[[22m^[[2m: use ^[[22m^[[1m--host^[[22m^[[2m to expose^[[22m
+
+=================== 3. Next.js 16 dev (Turbopack) with 600 component dirs ===================
+Next.js v16.5.0
+max_user_watches=300 max_user_instances=128
+RESULT next-300: http=500 process_alive=yes after 40s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+15:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+23:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+31:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+39:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+47:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+55:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+63:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+71:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+79:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+87:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+95:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+103:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+111:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+119:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+127:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+135:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+143:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+151:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+159:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+167:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+175:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+183:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+191:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+199:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+207:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+--- log tail ---
+./app/page.js
+Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+The CommonJs module format was specified in the package.json that is affecting this source file or by using an special extension, but Ecmascript import/export syntax is used in the source code.
+The module was automatically converted to an EcmaScript module, but that is in conflict with the specified module format. Either change the "type" field in the package.json or replace EcmaScript import/export syntax with CommonJs syntas in the source file.
+In some cases EcmaScript import/export syntax is added by an transform and isn't actually part of the source code. In these cases revisit transformation options to inject the correct syntax.
+
+
+ GET / 500 in 3ms (next.js: 1.1ms, application-code: 2ms)
+
+=================== 3b. Next.js dev, limit 300, WATCHPACK_POLLING=true ===================
+RESULT next-300-poll: http=500 process_alive=yes after 40s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+8:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+16:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+24:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+32:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+40:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+48:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+56:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+64:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+72:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+80:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+88:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+96:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+104:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+112:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+120:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+128:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+136:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+144:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+152:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+160:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+168:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+176:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+184:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+192:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+200:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+--- log tail ---
+./app/page.js
+Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+The CommonJs module format was specified in the package.json that is affecting this source file or by using an special extension, but Ecmascript import/export syntax is used in the source code.
+The module was automatically converted to an EcmaScript module, but that is in conflict with the specified module format. Either change the "type" field in the package.json or replace EcmaScript import/export syntax with CommonJs syntas in the source file.
+In some cases EcmaScript import/export syntax is added by an transform and isn't actually part of the source code. In these cases revisit transformation options to inject the correct syntax.
+
+
+ GET / 500 in 3ms (next.js: 1.2ms, application-code: 2ms)
+
+=================== 3c. Next.js dev --webpack, limit 300 ===================
+RESULT next-300-webpack: http=500 process_alive=yes after 40s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+--- log tail ---
+ GET / 500 in 3ms (next.js: 0.5ms, application-code: 2ms)
+ GET / 500 in 3ms (next.js: 0.6ms, application-code: 2.0ms)
+ GET / 500 in 3ms (next.js: 0.6ms, application-code: 2ms)
+ GET / 500 in 2ms (next.js: 0.6ms, application-code: 1.9ms)
+ GET / 500 in 3ms (next.js: 0.6ms, application-code: 2ms)
+ GET / 500 in 3ms (next.js: 0.7ms, application-code: 2ms)
+ GET / 500 in 3ms (next.js: 0.6ms, application-code: 3ms)
+ GET / 500 in 3ms (next.js: 0.5ms, application-code: 2ms)
+
+=================== 3d. Next.js dev, default limit ===================
+max_user_watches=129238 max_user_instances=128
+RESULT next-def: http=500 process_alive=yes after 40s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+8:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+16:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+24:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+32:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+40:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+48:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+56:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+64:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+72:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+80:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+88:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+96:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+104:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+112:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+120:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+128:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+136:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+144:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+152:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+160:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+168:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+176:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+184:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+192:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+200:Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+--- log tail ---
+./app/page.js
+Error: Specified module format (CommonJs) is not matching the module format of the source code (EcmaScript Modules)
+The CommonJs module format was specified in the package.json that is affecting this source file or by using an special extension, but Ecmascript import/export syntax is used in the source code.
+The module was automatically converted to an EcmaScript module, but that is in conflict with the specified module format. Either change the "type" field in the package.json or replace EcmaScript import/export syntax with CommonJs syntas in the source file.
+In some cases EcmaScript import/export syntax is added by an transform and isn't actually part of the source code. In these cases revisit transformation options to inject the correct syntax.
+
+
+ GET / 500 in 3ms (next.js: 1.1ms, application-code: 2ms)
+
+=================== 4. nodemon 3 with 600 dirs, limit 300 ===================
+3.1.14
+max_user_watches=300 max_user_instances=128
+RESULT nodemon-300: http=000 process_alive=no after 1s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+3:^[[33m[nodemon] watching path(s): src/**/*^[[39m
+4:^[[33m[nodemon] watching extensions: js,mjs,cjs,json^[[39m
+6:^[[31m[nodemon] Internal watch failed: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/nm/src/m355'^[[39m
+--- log tail ---
+^[[33m[nodemon] 3.1.14^[[39m
+^[[33m[nodemon] to restart at any time, enter `rs`^[[39m
+^[[33m[nodemon] watching path(s): src/**/*^[[39m
+^[[33m[nodemon] watching extensions: js,mjs,cjs,json^[[39m
+^[[32m[nodemon] starting `node server.js`^[[39m
+^[[31m[nodemon] Internal watch failed: ENOSPC: System limit for number of file watchers reached, watch '/home/runner/enospc/nm/src/m355'^[[39m
+
+=================== 4b. nodemon, limit 300, --legacy-watch (-L) ===================
+RESULT nodemon-300-L: http=200 process_alive=yes after 1s
+--- log (grep watch/ENOSPC/EMFILE/error, first 25) ---
+3:^[[33m[nodemon] watching path(s): src/**/*^[[39m
+4:^[[33m[nodemon] watching extensions: js,mjs,cjs,json^[[39m
+--- log tail ---
+^[[33m[nodemon] 3.1.14^[[39m
+^[[33m[nodemon] to restart at any time, enter `rs`^[[39m
+^[[33m[nodemon] watching path(s): src/**/*^[[39m
+^[[33m[nodemon] watching extensions: js,mjs,cjs,json^[[39m
+^[[32m[nodemon] starting `node server.js`^[[39m
+
+=================== 5. max_user_instances=3: node processes that each fs.watch one dir ===================
+max_user_watches=129238 max_user_instances=128
+3
+proc 1: EMFILE: too many open files, watch '/home/runner/enospc/plain/m1' EMFILE
+proc 4: EMFILE: too many open files, watch '/home/runner/enospc/plain/m1' EMFILE
+proc 2: EMFILE: too many open files, watch '/home/runner/enospc/plain/m1' EMFILE
+proc 3: EMFILE: too many open files, watch '/home/runner/enospc/plain/m1' EMFILE
+proc 5: EMFILE: too many open files, watch '/home/runner/enospc/plain/m1' EMFILE
+
+=================== 6. find who holds the watchers (per process count) ===================
+max_user_watches=129238 max_user_instances=128
+pid 6198 holding
+600 watches pid 6198 node -e const fs=require('fs'),p=require('path');for(const d
+##[error]The operation was canceled.
+node 24, ubuntu-latest	Post Run actions/checkout@v5	﻿2026-12-03T12:54:02.6582916Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/3f5a7495-271d-4187-81fa-cde9fc09bef8' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+node 24, ubuntu-latest	Complete job	﻿2026-12-03T12:54:02.8585500Z Cleaning up orphan processes
+Terminate orphan process: pid (2218) (bash)
+Terminate orphan process: pid (6108) (MainThread)
+Terminate orphan process: pid (6122) (MainThread)
+Terminate orphan process: pid (6198) (MainThread)
