@@ -12,7 +12,7 @@ GitHub Actions `ubuntu-latest` (kernel 7.0.0-1020-azure), Node 24.22.3, December
 
 Results in short:
 
-- Node `fs.watch`: `ENOSPC` after 287 watchers at a limit of 300 (other processes of the same user held the rest).
+- Node `fs.watch`: `ENOSPC` after 287 watchers at a limit of 300 (the limit counts all of the same user's watches).
 - Vite 8.4.1: kept serving, logged `file watcher error: ENOSPC`, and served the OLD content after two files were edited. `server.watch.usePolling: true` served the edits.
 - Next.js 16.5.0: no errors and edits served at 300; at 100 Turbopack printed `OS file watch limit reached` and the page returned 500.
 - nodemon 3.1.14: `Internal watch failed: ENOSPC` and exit; `-L` started fine.
