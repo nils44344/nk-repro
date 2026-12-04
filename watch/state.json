@@ -11,7 +11,7 @@
   "npm:@google/genai@latest": "3.7.0",
   "npm:next@latest": "16.5.0",
   "npm:wrangler@latest": "4.171.0",
-  "npm:@anthropic-ai/claude-code@latest": "2.1.336",
+  "npm:@anthropic-ai/claude-code@latest": "2.1.337",
   "npm:@supabase/supabase-js@latest": "2.120.0",
   "npm:supabase@latest": "3.5.0",
   "npm:@prisma/client@latest": "7.10.1",
@@ -33,5 +33,5 @@
   "pypi:sentencepiece": "0.2.3 +cp315-win",
   "pypi:pywinpty": "3.1.2 +cp315-win",
   "npm:remix@latest": "3.4.0",
-  "npm:typescript@rc": "7.0.1-rc"
+  "npm:typescript@rc": "7.1.1-rc"
 }
