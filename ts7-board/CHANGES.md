@@ -2,6 +2,13 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-05
+
+- SvelteKit (svelte-check): `@sveltejs/kit` 3.4.1 -> 3.5.0
+- Column TypeScript 7.1 rc: TypeScript 7.1.0-beta -> 7.1.1-rc
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/47469006945)
+
 ## 2026-12-04
 
 - Column TypeScript 7.2 nightly: TypeScript 7.1.0-dev.20261202.1 -> 7.2.0-dev.20261204.2
