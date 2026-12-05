@@ -2,6 +2,31 @@
 
 One line each time a package changes state on an operating system.
 
+## 2026-12-05
+
+- 2026-12-05 macOS: **lxml** builds -> ready (6.2.1)
+- 2026-12-05 Windows: **zstandard** builds -> ready (0.26.0)
+- 2026-12-05 Linux: **zstandard** builds -> ready (0.26.0)
+- 2026-12-05 macOS: **zstandard** builds -> ready (0.26.0)
+- 2026-12-05 Windows: **langchain** builds -> ready (1.5.2)
+- 2026-12-05 Linux: **langchain** builds -> ready (1.5.2)
+- 2026-12-05 macOS: **langchain** builds -> ready (1.5.2)
+- 2026-12-05 Windows: **langchain-core** builds -> ready (1.9.1)
+- 2026-12-05 Linux: **langchain-core** builds -> ready (1.9.1)
+- 2026-12-05 macOS: **langchain-core** builds -> ready (1.9.1)
+- 2026-12-05 Windows: **langsmith** builds -> ready (0.16.8)
+- 2026-12-05 Linux: **langsmith** builds -> ready (0.16.8)
+- 2026-12-05 macOS: **langsmith** builds -> ready (0.16.8)
+- 2026-12-05 Windows: **langgraph** builds -> ready (1.2.25)
+- 2026-12-05 Linux: **langgraph** builds -> ready (1.2.25)
+- 2026-12-05 macOS: **langgraph** builds -> ready (1.2.25)
+- 2026-12-05 Windows: **langgraph-sdk** builds -> ready (0.4.14)
+- 2026-12-05 Linux: **langgraph-sdk** builds -> ready (0.4.14)
+- 2026-12-05 macOS: **langgraph-sdk** builds -> ready (0.4.14)
+- 2026-12-05 Windows: **langgraph-checkpoint** builds -> ready (4.3.2)
+- 2026-12-05 Linux: **langgraph-checkpoint** builds -> ready (4.3.2)
+- 2026-12-05 macOS: **langgraph-checkpoint** builds -> ready (4.3.2)
+
 ## 2026-12-02
 
 - 2026-12-02 macOS: **redshift-connector** builds -> ready (2.2.0)

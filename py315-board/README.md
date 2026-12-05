@@ -2,12 +2,12 @@
 
 Plain `pip install <package>` in a fresh venv, then `import`, for 504 PyPI packages on clean GitHub runners. Anything that is not a clean wheel install is repeated on Python 3.14 to show whether the problem is specific to 3.15. Re-run daily by [the workflow](../.github/workflows/py315-board.yml).
 
-Last run: 2026-12-03, [run log](https://github.com/nils44344/nk-repro/actions/runs/47198503616). Interpreters: macOS 3.15.2 (control 3.14.10); Linux 3.15.2 (control 3.14.10); Windows 3.15.2 (control 3.14.10).
+Last run: 2026-12-05, [run log](https://github.com/nils44344/nk-repro/actions/runs/47468502430). Interpreters: macOS 3.15.2 (control 3.14.10); Linux 3.15.2 (control 3.14.10); Windows 3.15.2 (control 3.14.10).
 
 | | Windows | Linux | macOS |
 |---|---:|---:|---:|
-| Ready: a wheel installs and the package imports | 476 | 478 | 475 |
-| Works only by compiling from source on the runner | 10 | 10 | 10 |
+| Ready: a wheel installs and the package imports | 483 | 485 | 483 |
+| Works only by compiling from source on the runner | 3 | 3 | 2 |
 | Fails on 3.15, works on 3.14 | 3 | 3 | 3 |
 | Same failure on 3.14 (not a 3.15 problem) | 15 | 13 | 16 |
 
@@ -27,16 +27,8 @@ pip found no 3.15 wheel for the listed packages and built them from source. The 
 
 | Rank | Package | Windows | Linux | macOS |
 |---:|---|---|---|---|
-| 81 | `lxml` | ready (6.2.1) | ready (6.2.1) | compiles from source: lxml |
-| 173 | `zstandard` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
-| 198 | `langchain` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
-| 207 | `langchain-core` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
-| 308 | `langsmith` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
 | 319 | `lz4` | compiles from source: lz4 | compiles from source: lz4 | compiles from source: lz4 |
 | 390 | `psycopg2` | ready (2.9.13) | compiles from source: psycopg2 | build from source failed (psycopg2) |
-| 426 | `langgraph` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
-| 436 | `langgraph-sdk` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
-| 441 | `langgraph-checkpoint` | compiles from source: zstandard | compiles from source: zstandard | compiles from source: zstandard |
 | 453 | `pyspark` | compiles from source: pyspark | compiles from source: pyspark | compiles from source: pyspark |
 | 486 | `ddtrace` | compiles from source: ddtrace | ready (4.17.2) | ready (4.17.2) |
 
