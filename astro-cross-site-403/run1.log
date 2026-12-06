@@ -1,0 +1,501 @@
+node 24, ubuntu-latest	Set up job	﻿2026-12-06T12:04:06.9269341Z Current runner version: '2.338.2'
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9293628Z ##[group]Runner Image Provisioner
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9294570Z Hosted Compute Agent
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9295209Z Version: 20261111.635
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9296112Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9296867Z Build Date: 2026-11-11T01:49:01Z
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9297647Z Worker ID: {89adedf9-1fab-4bbd-a809-33e0e81f8e45}
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9298414Z Region: westus2
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9298961Z Cloud: Azure
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9299548Z ##[endgroup]
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9301274Z ##[group]Operating System
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9301929Z Ubuntu
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9302600Z 26.04.1
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9303111Z LTS
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9303659Z ##[endgroup]
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9304233Z ##[group]Runner Image
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9304853Z Image: ubuntu-26.04
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9305527Z Version: 20261129.15.1
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9306827Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9308673Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9309661Z ##[endgroup]
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9310936Z ##[group]GITHUB_TOKEN Permissions
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9312865Z Contents: read
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9313608Z Metadata: read
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9314186Z Packages: read
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9314820Z ##[endgroup]
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9317280Z Secret source: Actions
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9318697Z Cache mode: write
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9319614Z Prepare workflow directory
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9675444Z Prepare all required actions
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:06.9748019Z Getting action download info
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:07.3314934Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:07.4305336Z Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+node 24, ubuntu-latest	Set up job	2026-12-06T12:04:07.6028256Z Complete job name: node 24, ubuntu-latest
+node 24, ubuntu-latest	Run actions/checkout@v5	﻿2026-12-06T12:04:07.6816826Z ##[group]Run actions/checkout@v5
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6817746Z with:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6818228Z   repository: nils44344/nk-repro
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6822008Z   token: ***
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6822471Z   ssh-strict: true
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6822921Z   ssh-user: git
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6823382Z   persist-credentials: true
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6823898Z   clean: true
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6824357Z   sparse-checkout-cone-mode: true
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6824889Z   fetch-depth: 1
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6825332Z   fetch-tags: false
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6825946Z   show-progress: true
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6826421Z   lfs: false
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6826849Z   submodules: false
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6827309Z   set-safe-directory: true
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6827831Z   allow-unsafe-pr-checkout: false
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:07.6828599Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0008097Z Syncing repository: nils44344/nk-repro
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0011353Z ##[group]Getting Git version info
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0012934Z Working directory is '/home/runner/work/nk-repro/nk-repro'
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0015218Z [command]/usr/bin/git version
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0053844Z git version 2.56.1
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0083871Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0106407Z Temporarily overriding HOME='/home/runner/work/_temp/bb27b2bc-2b57-4ff8-8fbb-97ac2cf3157e' before making global git config changes
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0110015Z Adding repository directory to the temporary git global config as a safe directory
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0118650Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0193600Z Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0199432Z ##[group]Initializing the repository
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0205287Z [command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0423149Z hint: Using 'master' as the name for the initial branch. This default branch name
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0425742Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0428272Z hint: to use in all of your new repositories, which will suppress this warning,
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0430049Z hint: call:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0430967Z hint:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0432032Z hint: 	git config --global init.defaultBranch <name>
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0433344Z hint:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0434575Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0446287Z hint: 'development'. The just-created branch can be renamed via this command:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0448239Z hint:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0449574Z hint: 	git branch -m <name>
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0452175Z hint:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0453743Z hint: Disable this message with "git config set advice.defaultBranchName false"
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0456304Z Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0459418Z [command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0549050Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0550200Z ##[group]Disabling automatic garbage collection
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0554450Z [command]/usr/bin/git config --local gc.auto 0
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0594377Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0596631Z ##[group]Setting up auth
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0603084Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.0646268Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1170106Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1203643Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1482568Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1517874Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1787143Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1825341Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1834354Z ##[group]Fetching the repository
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.1836428Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a9e8c5b00bb3b1a4e33c338d73b51b1b19914fbc:refs/remotes/origin/main
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5475382Z From https://github.com/nils44344/nk-repro
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5477495Z  * [new ref]         a9e8c5b00bb3b1a4e33c338d73b51b1b19914fbc -> origin/main
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5481696Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5482911Z ##[group]Determining the checkout info
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5484945Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5490129Z [command]/usr/bin/git sparse-checkout disable
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5547516Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5578060Z ##[group]Checking out the ref
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.5581658Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.6274685Z Switched to a new branch 'main'
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.6281103Z branch 'main' set up to track 'origin/main'.
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.6291007Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.6337376Z [command]/usr/bin/git log -1 --format=%H
+node 24, ubuntu-latest	Run actions/checkout@v5	2026-12-06T12:04:08.6362788Z a9e8c5b00bb3b1a4e33c338d73b51b1b19914fbc
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	﻿2026-12-06T12:04:08.6764102Z ##[group]Run actions/setup-node@v7.1.0
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.6765516Z with:
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.6766566Z   node-version: 24
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.6767620Z   package-manager-cache: false
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.6768805Z   check-latest: false
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.6779502Z   token: ***
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.6780486Z ##[endgroup]
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.8141267Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:08.9031989Z ##[group]Environment details
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:09.3318273Z node: v24.22.3
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:09.3320478Z npm: 11.19.1
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:09.3321896Z yarn: 1.22.22
+node 24, ubuntu-latest	Run actions/setup-node@v7.1.0	2026-12-06T12:04:09.3324420Z ##[endgroup]
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	﻿2026-12-06T12:04:09.3501964Z ##[group]Run bash astro-cross-site-403/cases.sh
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:09.3503556Z bash astro-cross-site-403/cases.sh
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:09.3551070Z shell: /usr/bin/bash -e {0}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:09.3552184Z ##[endgroup]
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.5007411Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.5013648Z =================== 0. versions ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.5870491Z node v24.22.3  npm 11.19.1  astro latest on npm: 7.4.14  @astrojs/node latest on npm: 11.1.15
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9618641Z {
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9619768Z   "next--format-astro-url": "0.0.0-20220816201344",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9620639Z   "next--wasm": "0.0.0-wasm-20220921185024",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9621487Z   "next--imgcache": "0.0.0-imgcache-20220929145446",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9622398Z   "next--perf-2": "0.0.0-perf-2-20221003212959",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9623022Z   "next--node-standalone": "0.0.0-node-standalone-20221011210529",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9623660Z   "next--include-files": "0.0.0-include-files-20221014142503",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9624816Z   "next--hmr-recovery": "0.0.0-hmr-recovery-20221027125930",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9626255Z   "next--config-errors": "0.0.0-config-errors-20221101194733",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9626892Z   "next--vercel-image-2": "0.0.0-vercel-image-2-20221112151551",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9627466Z   "next--new-config": "0.0.0-new-config-20221114154518",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9628013Z   "next--image-next": "0.0.0-image-next-20221114175548",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9628529Z   "next--image-api": "0.0.0-image-api-20221114180701",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9629058Z   "next--vercel-code": "0.0.0-vercel-code-20221115191719",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9629573Z   "next--telefunc": "0.0.0-telefunc-20221130131719",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9630100Z   "next--error-overlay": "0.0.0-error-overlay-20221203190718",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9630589Z   "next--join-base": "0.0.0-join-base-20221208170900",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9631666Z   "next--content-collections": "0.0.0-content-collections-20221215161753",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9632323Z   "next--prerender": "0.0.0-prerender-20221215222121",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9632816Z   "next--vercel-proc-bug": "0.0.0-vercel-proc-bug-20230124214915",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9633389Z   "next--netlify-undici-fix": "0.0.0-netlify-undici-fix-20230131152620",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9633868Z   "next--mdx-links": "0.0.0-mdx-links-20230206172907",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9634289Z   "next--shiki-vercel": "0.0.0-shiki-vercel-20230209184129",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9634699Z   "next--headbody": "0.0.0-headbody-20230210211734",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9635106Z   "next--devapp": "0.0.0-devapp-20230213161446",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9635527Z   "next--head-bubbling": "0.0.0-head-bubbling-20230217175534",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9636538Z   "next--loaders": "0.0.0-loaders-20230222215040",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9637158Z   "next--vercel-fix": "0.0.0-vercel-fix-20230227215002",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9637559Z   "next--markdoc": "0.0.0-markdoc-20230302210326",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9638001Z   "next--check-watch": "0.0.0-check-watch-20230303211357",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9638443Z   "next--ssr-manifest": "0.0.0-ssr-manifest-20230306183729",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9638915Z   "next--cloudcannon-fix": "0.0.0-cloudcannon-fix-20230306211609",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9639446Z   "next--experimental-assets": "0.0.0-experimental-assets-20230307131344",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9640031Z   "next--vercel-clientaddress": "0.0.0-vercel-clientaddress-20230309142435",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9640618Z   "next--image-image-size": "0.0.0-image-image-size-20230309180922",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9641089Z   "next--vercel-json": "0.0.0-vercel-json-20230313201834",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9641499Z   "next--head-prop": "0.0.0-head-prop-20230323183456",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9641918Z   "next--schema-image": "0.0.0-schema-image-20230401013700",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9642426Z   "next--scopedStyleStrategy": "0.0.0-scopedStyleStrategy-20230406135310",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9643325Z   "next--image-wasm-ssr": "0.0.0-image-wasm-ssr-20230411145607",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9643832Z   "next--data-collections": "0.0.0-data-collections-20230418125011",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9644291Z   "next--middleware": "0.0.0-middleware-20230418135507",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9644991Z   "next--vercel-image": "0.0.0-vercel-image-20230428112211",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9645417Z   "next--multi-chunk": "0.0.0-multi-chunk-20230508112531",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9646887Z   "next--outlet": "0.0.0-outlet-20230516145630",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9647308Z   "next--spa": "0.0.0-spa-20230519211519",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9647807Z   "next--content-serial": "0.0.0-content-serial-20230522100058",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9648462Z   "next--nested-hydrate": "0.0.0-nested-hydrate-20230524151829",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9649054Z   "next--redirects": "0.0.0-redirects-20230524173123",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9649705Z   "next--markdoc-import-urls": "0.0.0-markdoc-import-urls-20230607221652",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9650369Z   "next--simple-nested-hydration": "0.0.0-simple-nested-hydration-20230612101258",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9650945Z   "next--tailwind-config": "0.0.0-tailwind-config-20230612122302",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9651383Z   "next--pm-fix": "0.0.0-pm-fix-20230620193235",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9651901Z   "next--markdoc-config-changes": "0.0.0-markdoc-config-changes-20230626153541",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9652443Z   "next--vercel-split": "0.0.0-vercel-split-20230629135007",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9652981Z   "next--vercel-edge-middleware": "0.0.0-vercel-edge-middleware-20230630125718",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9653605Z   "next--netlify-edge-middleware": "0.0.0-netlify-edge-middleware-20230714131425",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9654171Z   "next--view-transitions": "0.0.0-view-transitions-20230731172701",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9654544Z   "rc": "3.0.0-rc.11",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9654908Z   "next--astro-check-fix": "0.0.0-astro-check-fix-20230830133734",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9655375Z   "next--vt-root-anim": "0.0.0-vt-root-anim-20230830212910",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9656272Z   "next--vt-fallback-filter": "0.0.0-vt-fallback-filter-20230831170045",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9656898Z   "next--vercel-symbolic-link": "0.0.0-vercel-symbolic-link-20230901110045",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9657506Z   "next--symbolic-link": "0.0.0-symbolic-link-20230901124103",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9658089Z   "next--sanitize-filenames": "0.0.0-sanitize-filenames-20230901203435",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9658803Z   "next--fix-mime": "0.0.0-fix-mime-20230904023307",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9659293Z   "next--vercel-upgrade": "0.0.0-vercel-upgrade-20230905174957",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9659796Z   "next--optional-sharp": "0.0.0-optional-sharp-20230906121801",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9660356Z   "next--propagation-metadata": "0.0.0-propagation-metadata-20230907174633",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9660835Z   "next--perf": "0.0.0-perf-20230907211643",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9661334Z   "next--vercel-speed-insights": "0.0.0-vercel-speed-insights-20230912155045",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9661842Z   "next--picture": "0.0.0-picture-20231008095742",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9662279Z   "next--srcset-remote": "0.0.0-srcset-remote-20231013141048",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9662790Z   "next--concurrent-assets": "0.0.0-concurrent-assets-20231015222920",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9663270Z   "next--fragments": "0.0.0-fragments-20231017161931",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9663848Z   "next--integration-middleware": "0.0.0-integration-middleware-20231019151221",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9664401Z   "next--content-cache": "0.0.0-content-cache-20231019190330",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9664993Z   "experimental--react-children-client": "0.0.0-react-children-client-20231023164643",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9665998Z   "experimental--dev-overlay": "0.0.0-dev-overlay-20231024213927",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9666921Z   "experimental--extra-logging": "0.0.0-extra-logging-20231030194239",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9667836Z   "experimental--i18n-routing": "0.0.0-i18n-routing-20231101144500",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9668741Z   "experimental--content-cache": "0.0.0-content-cache-20231108193031",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9670079Z   "experimental--assets-uint8array": "0.0.0-assets-uint8array-20231109073138",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9670949Z   "experimental--name": "0.0.0-name-20231110143304",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9671834Z   "experimental--404-trailing-slash": "0.0.0-404-trailing-slash-20231117145629",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9673193Z   "experimental--self-closing-children": "0.0.0-self-closing-children-20231120173528",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9674245Z   "experimental--netlify-fix": "0.0.0-netlify-fix-20231122190344",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9675008Z   "experimental--xray": "0.0.0-xray-20231129021231",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9675928Z   "experimental--add-stable": "0.0.0-add-stable-20231208215901",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9676824Z   "experimental--vt-partytown": "0.0.0-vt-partytown-20231212203707",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9677819Z   "experimental--handle-unhandled": "0.0.0-handle-unhandled-20231213202808",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9679324Z   "experimental--dupicate-content-entry-improved-message": "0.0.0-dupicate-content-entry-improved-message-20231220220040",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9680543Z   "experimental--9591": "0.0.0-9591-20240103143428",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9681419Z   "experimental--ssg-no-streaming": "0.0.0-ssg-no-streaming-20240104123901",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9682261Z   "experimental--9624": "0.0.0-9624-20240105191325",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9683030Z   "experimental--pin-sharp": "0.0.0-pin-sharp-20240109233547",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9684127Z   "experimental--data-astro-transition": "0.0.0-data-astro-transition-20240111220209",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9685105Z   "experimental--9685": "0.0.0-9685-20240112193246",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9685920Z   "experimental--isr": "0.0.0-isr-20240125224234",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9686956Z   "experimental--toolbar-absolute-paths": "0.0.0-toolbar-absolute-paths-20240126155246",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9688163Z   "experimental--improve-sync-errors": "0.0.0-improve-sync-errors-20240201210128",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9689100Z   "experimental--cc-hmr": "0.0.0-cc-hmr-20240205141934",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9689806Z   "experimental--cssesc": "0.0.0-cssesc-20240207015359",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9690906Z   "experimental--edge-middleware-verification": "0.0.0-edge-middleware-verification-20240207135919",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9692178Z   "experimental--astro-content-fix": "0.0.0-astro-content-fix-20240207175526",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9693497Z   "experimental--island-loading-error-messages": "0.0.0-island-loading-error-messages-20240209173859",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9694844Z   "experimental--debug-missing-endpoint": "0.0.0-debug-missing-endpoint-20240209211325",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9696222Z   "experimental--get-remote-dimensions": "0.0.0-get-remote-dimensions-20240211001920",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9697290Z   "experimental--render-nodejs": "0.0.0-render-nodejs-20240213145612",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9698302Z   "experimental--node-crypto-error": "0.0.0-node-crypto-error-20240214144952",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9699213Z   "experimental--allow-cc": "0.0.0-allow-cc-20240222155628",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9700064Z   "experimental--edge-nested": "0.0.0-edge-nested-20240223135627",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9700914Z   "experimental--audits-ui": "0.0.0-audits-ui-20240223144827",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9701882Z   "experimental--no-error-in-stream": "0.0.0-no-error-in-stream-20240223213844",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9703034Z   "experimental--vite-runtime-api": "0.0.0-vite-runtime-api-20240224085712",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9704128Z   "experimental--svelte-editor-fix": "0.0.0-svelte-editor-fix-20240227111439",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9705278Z   "experimental--direct-render-script": "0.0.0-direct-render-script-20240227141119",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9706625Z   "experimental--treeshake-scoped-css": "0.0.0-treeshake-scoped-css-20240304133731",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9707696Z   "experimental--db-export-bug": "0.0.0-db-export-bug-20240307130354",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9708844Z   "experimental--db-integrations-support": "0.0.0-db-integrations-support-20240307154857",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9709895Z   "experimental--db-batch": "0.0.0-db-batch-20240307184301",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9710802Z   "experimental--non-admin-test": "0.0.0-non-admin-test-20240308195029",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9711971Z   "experimental--token-renewal": "0.0.0-token-renewal-20240315122343",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9712903Z   "experimental--inline-ccc": "0.0.0-inline-ccc-20240324145742",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9714051Z   "experimental--head-body-content": "0.0.0-head-body-content-20240329190922",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9714946Z   "experimental--10745": "0.0.0-10745-20240410180016",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9715893Z   "experimental--js-strictest": "0.0.0-js-strictest-20240411160410",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9716882Z   "experimental--skew-protection": "0.0.0-skew-protection-20240412093445",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9717830Z   "experimental--cc-invalid": "0.0.0-cc-invalid-20240417202858",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9718892Z   "experimental--toolbar-improvements": "0.0.0-toolbar-improvements-20240420123233",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9719958Z   "experimental--assets-vitest": "0.0.0-assets-vitest-20240422184742",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9720840Z   "experimental--route-key": "0.0.0-route-key-20240430102522",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9721626Z   "experimental--mdx-v3": "0.0.0-mdx-v3-20240502124041",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9722532Z   "experimental--cc-preserve-cache": "0.0.0-cc-preserve-cache-20240502141405",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9723504Z   "experimental--vitals-fix": "0.0.0-vitals-fix-20240503214211",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9724341Z   "experimental--actions": "0.0.0-actions-20240507170618",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9725218Z   "experimental--node-streaming": "0.0.0-node-streaming-20240515211034",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9726256Z   "experimental--astro-env": "0.0.0-astro-env-20240522153443",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9727074Z   "experimental--container": "0.0.0-container-20240524172326",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9727996Z   "experimental--cf-build-option": "0.0.0-cf-build-option-20240527121637",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9728929Z   "experimental--ccc-scripts": "0.0.0-ccc-scripts-20240531125856",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9729857Z   "experimental--vitest-config": "0.0.0-vitest-config-20240611074527",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9730997Z   "experimental--experimental-container": "0.0.0-experimental-container-20240613104104",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9732216Z   "experimental--refactor-prerender": "0.0.0-refactor-prerender-20240614140807",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9733264Z   "experimental--content-layer": "0.0.0-content-layer-20240628202150",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9734393Z   "experimental--content-layer-images": "0.0.0-content-layer-images-20240717095022",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9735378Z   "experimental--noSync": "0.0.0-noSync-20240718092432",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9736456Z   "experimental--server-islands": "0.0.0-server-islands-20240718131003",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9737423Z   "experimental--contentlayer": "0.0.0-contentlayer-20240808151214",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9738738Z   "experimental--content-collections-intellisense": "0.0.0-content-collections-intellisense-20240808223933",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9740221Z   "experimental--server-island-regression": "0.0.0-server-island-regression-20240814104839",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9741362Z   "experimental--si-crypto-reg": "0.0.0-si-crypto-reg-20240814162819",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9742440Z   "experimental--immutable-datastore": "0.0.0-immutable-datastore-20240815133714",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9743581Z   "experimental--content-types-dev": "0.0.0-content-types-dev-20240815140037",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9744497Z   "experimental--si-get": "0.0.0-si-get-20240815175345",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9745419Z   "experimental--mdx-layout-style": "0.0.0-mdx-layout-style-20240822115312",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9746728Z   "experimental--actions-bun-workaround": "0.0.0-actions-bun-workaround-20240827210959",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9747942Z   "experimental--dynamic-middleware": "0.0.0-dynamic-middleware-20240829171109",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9748953Z   "experimental--crypto-env": "0.0.0-crypto-env-20240829194602",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9749711Z   "experimental--tw5": "0.0.0-tw5-20240917210903",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9750781Z   "experimental--edge-middleware-regression": "0.0.0-edge-middleware-regression-20241003093448",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9751897Z   "experimental--test-apis": "0.0.0-test-apis-20241008195645",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9752984Z   "experimental--astro-url-fix": "0.0.0-astro-url-fix-20241011143901",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9753934Z   "experimental--env-override": "0.0.0-env-override-20241016131627",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9754889Z   "experimental--env-middleware": "0.0.0-env-middleware-20241105160737",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9756243Z   "experimental--env-race-condition": "0.0.0-env-race-condition-20241114151936",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9757218Z   "experimental--si-header": "0.0.0-si-header-20241120190819",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9758257Z   "experimental--process-env-override": "0.0.0-process-env-override-20241206130809",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9759318Z   "experimental--astroenv-dev": "0.0.0-astroenv-dev-20241206160513",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9760163Z   "experimental--svg-leak": "0.0.0-svg-leak-20241209134543",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9761194Z   "experimental--routemanifest-refactor": "0.0.0-routemanifest-refactor-20241209145150",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9762299Z   "experimental--middleware-fix": "0.0.0-middleware-fix-20241210163342",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9763234Z   "experimental--atomic-writes": "0.0.0-atomic-writes-20241212091949",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9764098Z   "experimental--sessions": "0.0.0-sessions-20241216171652",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9764879Z   "experimental--clean-sm": "0.0.0-clean-sm-20241216182429",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9765881Z   "experimental--dev-after-sync": "0.0.0-dev-after-sync-20250102175105",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9766823Z   "experimental--render-type": "0.0.0-render-type-20250103094003",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9767822Z   "experimental--data-store-location": "0.0.0-data-store-location-20250109131010",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9768955Z   "experimental--alpine-scripts": "0.0.0-alpine-scripts-20250121133658",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9770179Z   "experimental--trailing-slash-redirect": "0.0.0-trailing-slash-redirect-20250128153540",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9771306Z   "experimental--router-noexec": "0.0.0-router-noexec-20250129135648",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9772319Z   "experimental--adapter-sessions": "0.0.0-adapter-sessions-20250207124921",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9773051Z   "legacy": "4.16.19",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9773458Z   "alpha": "7.0.0-alpha.2",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9774264Z   "incremental-graph-hashing": "0.0.0-incremental-graph-hashing-20260807161014",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9775023Z   "beta": "7.4.4-beta.0",
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9775449Z   "latest": "7.4.14"
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9776098Z }
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9787874Z versions to test: 7.4.13 7.4.14 (latest = 7.4.14)
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9790043Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:10.9790496Z =================== 1. astro 7.4.13 + @astrojs/node 11.1.15 ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:23.7032113Z installed: astro 7.4.13, @astrojs/node 11.1.15
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:23.7062999Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:23.7063611Z =================== astro 7.4.13, config port443 ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:23.7387991Z --- astro.config.mjs (port443) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:23.7410146Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:23.7411621Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { allowedDomains: [{ hostname: 'app.example', protocol: 'https', port: '443' }] } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.6888026Z RESULT astro 7.4.13 | cfg=port443 | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7031218Z RESULT astro 7.4.13 | cfg=port443 | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7143521Z RESULT astro 7.4.13 | cfg=port443 | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7263970Z RESULT astro 7.4.13 | cfg=port443 | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7375477Z RESULT astro 7.4.13 | cfg=port443 | POST xfp=https origin=https://evil.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7481499Z RESULT astro 7.4.13 | cfg=port443 | POST no proxy headers origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7482831Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7576521Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:25.7577022Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.7597499Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.7635769Z 12:04:25 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.7639264Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.7639544Z =================== astro 7.4.13, config noport ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.7982639Z --- astro.config.mjs (noport) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.8005367Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:26.8006746Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { allowedDomains: [{ hostname: 'app.example', protocol: 'https' }] } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.6803749Z RESULT astro 7.4.13 | cfg=noport | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.6948317Z RESULT astro 7.4.13 | cfg=noport | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7068652Z RESULT astro 7.4.13 | cfg=noport | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7202956Z RESULT astro 7.4.13 | cfg=noport | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7318638Z RESULT astro 7.4.13 | cfg=noport | POST xfp=https origin=https://evil.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7427042Z RESULT astro 7.4.13 | cfg=noport | POST no proxy headers origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7428623Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7512031Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:28.7512495Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7547539Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7591053Z 12:04:28 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7592233Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7592537Z =================== astro 7.4.13, config none ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7912846Z --- astro.config.mjs (none) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7935085Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:29.7935994Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: {} };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.6694935Z RESULT astro 7.4.13 | cfg=none | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.6813821Z RESULT astro 7.4.13 | cfg=none | POST xfp=https origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.6929803Z RESULT astro 7.4.13 | cfg=none | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.7043210Z RESULT astro 7.4.13 | cfg=none | POST xfp=HTTPS origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.7153380Z RESULT astro 7.4.13 | cfg=none | POST xfp=https origin=https://evil.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.7260500Z RESULT astro 7.4.13 | cfg=none | POST no proxy headers origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.7262154Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.7341803Z HTTP/1.1 403 Forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:31.7342202Z content-type: text/plain;charset=UTF-8
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7375138Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7408169Z 12:04:31 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7411355Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7411656Z =================== astro 7.4.13, config port443-off ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7740135Z --- astro.config.mjs (port443-off) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7762924Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:32.7764653Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { allowedDomains: [{ hostname: 'app.example', protocol: 'https', port: '443' }], checkOrigin: false } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.6500464Z RESULT astro 7.4.13 | cfg=port443-off | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.6644263Z RESULT astro 7.4.13 | cfg=port443-off | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.6762242Z RESULT astro 7.4.13 | cfg=port443-off | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.6883369Z RESULT astro 7.4.13 | cfg=port443-off | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.7000492Z RESULT astro 7.4.13 | cfg=port443-off | POST xfp=https origin=https://evil.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.7113508Z RESULT astro 7.4.13 | cfg=port443-off | POST no proxy headers origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.7116329Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.7196664Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:34.7197206Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7231569Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7263266Z 12:04:34 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7267605Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7268130Z =================== astro 7.4.13, config none-off ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7583284Z --- astro.config.mjs (none-off) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7604986Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:35.7606371Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { checkOrigin: false } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.6474658Z RESULT astro 7.4.13 | cfg=none-off | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.6612652Z RESULT astro 7.4.13 | cfg=none-off | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.6726922Z RESULT astro 7.4.13 | cfg=none-off | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.6851243Z RESULT astro 7.4.13 | cfg=none-off | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.6968634Z RESULT astro 7.4.13 | cfg=none-off | POST xfp=https origin=https://evil.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.7085329Z RESULT astro 7.4.13 | cfg=none-off | POST no proxy headers origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.7087967Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.7167691Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:37.7168020Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:38.7200739Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:38.7234503Z 12:04:37 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:38.7238105Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:38.7238587Z =================== 1. astro 7.4.14 + @astrojs/node 11.1.15 ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:43.9228387Z installed: astro 7.4.14, @astrojs/node 11.1.15
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:43.9260195Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:43.9260701Z =================== astro 7.4.14, config port443 ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:43.9606957Z --- astro.config.mjs (port443) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:43.9629261Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:43.9630872Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { allowedDomains: [{ hostname: 'app.example', protocol: 'https', port: '443' }] } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:45.9745291Z RESULT astro 7.4.14 | cfg=port443 | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:45.9888402Z RESULT astro 7.4.14 | cfg=port443 | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0016161Z RESULT astro 7.4.14 | cfg=port443 | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0129684Z RESULT astro 7.4.14 | cfg=port443 | POST xfp=HTTPS origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0271415Z RESULT astro 7.4.14 | cfg=port443 | POST xfp=https origin=https://evil.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0384038Z RESULT astro 7.4.14 | cfg=port443 | POST no proxy headers origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0385743Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0457459Z HTTP/1.1 403 Forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:46.0458116Z content-type: text/plain;charset=UTF-8
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0492781Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0524546Z 12:04:45 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0528981Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0529499Z =================== astro 7.4.14, config noport ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0841051Z --- astro.config.mjs (noport) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0864331Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:47.0865994Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { allowedDomains: [{ hostname: 'app.example', protocol: 'https' }] } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:48.9770181Z RESULT astro 7.4.14 | cfg=noport | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:48.9911383Z RESULT astro 7.4.14 | cfg=noport | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0027455Z RESULT astro 7.4.14 | cfg=noport | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0146404Z RESULT astro 7.4.14 | cfg=noport | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0258552Z RESULT astro 7.4.14 | cfg=noport | POST xfp=https origin=https://evil.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0369354Z RESULT astro 7.4.14 | cfg=noport | POST no proxy headers origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0371085Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0452464Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:49.0452949Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0486204Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0517287Z 12:04:48 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0521397Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0521744Z =================== astro 7.4.14, config none ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0834177Z --- astro.config.mjs (none) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0857594Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:50.0858572Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: {} };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:51.9830021Z RESULT astro 7.4.14 | cfg=none | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:51.9946510Z RESULT astro 7.4.14 | cfg=none | POST xfp=https origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0060631Z RESULT astro 7.4.14 | cfg=none | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0173000Z RESULT astro 7.4.14 | cfg=none | POST xfp=HTTPS origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0283164Z RESULT astro 7.4.14 | cfg=none | POST xfp=https origin=https://evil.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0393084Z RESULT astro 7.4.14 | cfg=none | POST no proxy headers origin=https://app.example | http=403 | body=Cross-site POST form submissions are forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0395046Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0471862Z HTTP/1.1 403 Forbidden
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:52.0472264Z content-type: text/plain;charset=UTF-8
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0505141Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0538079Z 12:04:51 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0542089Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0542520Z =================== astro 7.4.14, config port443-off ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0866284Z --- astro.config.mjs (port443-off) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0888793Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:53.0890387Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { allowedDomains: [{ hostname: 'app.example', protocol: 'https', port: '443' }], checkOrigin: false } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:54.9747466Z RESULT astro 7.4.14 | cfg=port443-off | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:54.9884939Z RESULT astro 7.4.14 | cfg=port443-off | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:54.9998326Z RESULT astro 7.4.14 | cfg=port443-off | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:55.0116297Z RESULT astro 7.4.14 | cfg=port443-off | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:55.0234242Z RESULT astro 7.4.14 | cfg=port443-off | POST xfp=https origin=https://evil.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://app.example/&quot;,&quot;clientAddress&quot;:&quot;203.0.113.7&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:55.0353352Z RESULT astro 7.4.14 | cfg=port443-off | POST no proxy headers origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:55.0356445Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:55.0444289Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:55.0444960Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0480781Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0521897Z 12:04:54 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0524473Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0525066Z =================== astro 7.4.14, config none-off ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0897486Z --- astro.config.mjs (none-off) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0922895Z import node from '@astrojs/node';
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:56.0923875Z export default { output: 'server', adapter: node({ mode: 'standalone' }), security: { checkOrigin: false } };
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:57.9950886Z RESULT astro 7.4.14 | cfg=none-off | GET  xfp=https | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0091635Z RESULT astro 7.4.14 | cfg=none-off | POST xfp=https origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0206015Z RESULT astro 7.4.14 | cfg=none-off | GET  xfp=HTTPS | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;GET&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:null}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0323460Z RESULT astro 7.4.14 | cfg=none-off | POST xfp=HTTPS origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0439286Z RESULT astro 7.4.14 | cfg=none-off | POST xfp=https origin=https://evil.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0562888Z RESULT astro 7.4.14 | cfg=none-off | POST no proxy headers origin=https://app.example | http=200 | body=<!DOCTYPE html>{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;http://localhost:4390/&quot;,&quot;clientAddress&quot;:&quot;127.0.0.1&quot;,&quot;posted&quot;:&quot;test&quot;}
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0565437Z --- 403 response headers (xfp=HTTPS POST) ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0644289Z HTTP/1.1 200 OK
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:58.0644781Z content-type: text/html
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:59.0679038Z --- server log ---
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:59.0712497Z 12:04:57 [@astrojs/node] Server listening on http://127.0.0.1:4390
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:59.0717140Z 
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:59.0717552Z =================== 2. summary ===================
+node 24, ubuntu-latest	Run bash astro-cross-site-403/cases.sh	2026-12-06T12:04:59.0718187Z (all RESULT lines above; grep RESULT)
+node 24, ubuntu-latest	Post Run actions/setup-node@v7.1.0	﻿2026-12-06T12:04:59.0832010Z Post job cleanup.
+node 24, ubuntu-latest	Post Run actions/checkout@v5	﻿2026-12-06T12:04:59.2177789Z Post job cleanup.
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3140103Z [command]/usr/bin/git version
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3188211Z git version 2.56.1
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3228434Z Temporarily overriding HOME='/home/runner/work/_temp/50181d28-19f1-4296-bf9e-47439fd592ff' before making global git config changes
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3229965Z Adding repository directory to the temporary git global config as a safe directory
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3233979Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3274831Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3312203Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3641343Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3669835Z http.https://github.com/.extraheader
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3682355Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.3720915Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.4043808Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+node 24, ubuntu-latest	Post Run actions/checkout@v5	2026-12-06T12:04:59.4084921Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+node 24, ubuntu-latest	Complete job	﻿2026-12-06T12:04:59.4551137Z Cleaning up orphan processes
