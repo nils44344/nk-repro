@@ -2,6 +2,14 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-06
+
+- Vue (vue-tsc): `vue-tsc` 3.3.14 -> 3.4.0
+- Nuxt (nuxi typecheck): `vue-tsc` 3.3.14 -> 3.4.0
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261204.2 -> 7.2.0-dev.20261205.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/47595491439)
+
 ## 2026-12-05
 
 - SvelteKit (svelte-check): `@sveltejs/kit` 3.4.1 -> 3.5.0
