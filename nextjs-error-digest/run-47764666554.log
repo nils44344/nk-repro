@@ -1,0 +1,629 @@
+﻿2026-12-07T06:33:18.5027485Z Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261111.635
+Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Date: 2026-11-11T01:49:01Z
+Worker ID: {9ed7491c-8d19-40aa-9b12-bdb6c341c0fb}
+Region: westus
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261129.15.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+Packages: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'actions/setup-node@v7.1.0' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+Complete job name: node 24, ubuntu-latest
+﻿2026-12-07T06:33:19.3182840Z ##[group]Run actions/checkout@v5
+with:
+  repository: nils44344/nk-repro
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: nils44344/nk-repro
+##[group]Getting Git version info
+Working directory is '/home/runner/work/nk-repro/nk-repro'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/df807a7d-be64-4111-8945-53df465b234d' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+Deleting the contents of '/home/runner/work/nk-repro/nk-repro'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/nk-repro/nk-repro
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/nk-repro/nk-repro/.git/
+[command]/usr/bin/git remote add origin https://github.com/nils44344/nk-repro
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +20b0e0d97d85915c6f503d0d22651a7a56450b46:refs/remotes/origin/main
+From https://github.com/nils44344/nk-repro
+ * [new ref]         20b0e0d97d85915c6f503d0d22651a7a56450b46 -> origin/main
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+20b0e0d97d85915c6f503d0d22651a7a56450b46
+﻿2026-12-07T06:33:20.5673292Z ##[group]Run actions/setup-node@v7.1.0
+with:
+  node-version: 24
+  package-manager-cache: false
+  check-latest: false
+  token: ***
+##[endgroup]
+Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+##[group]Environment details
+node: v24.22.3
+npm: 11.19.1
+yarn: 1.22.22
+##[endgroup]
+﻿2026-12-07T06:33:23.8128340Z ##[group]Run bash nextjs-error-digest/cases.sh
+^[[36;1mbash nextjs-error-digest/cases.sh^[[0m
+shell: /usr/bin/bash -e {0}
+##[endgroup]
+node v24.22.3, npm 11.19.1, Linux 7.0.0-1020-azure
+playwright Version 1.65.2
+
+================ next@16.5.0 (production: next build + next start) ================
+installed next 16.5.0, react 19.3.1
+build exit 0
+✓ Compiled successfully in 2.3s
+  Running TypeScript ...
+  Finished TypeScript in 2ms ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/5) ...
+  Generating static pages using 3 workers (1/5) 
+  Generating static pages using 3 workers (2/5) 
+  Generating static pages using 3 workers (3/5) 
+✓ Generating static pages using 3 workers (5/5) in 150ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /action
+├ ƒ /api/boom
+├ ƒ /boom
+├ ƒ /caught
+├ ○ /client-boom
+└ ƒ /custom
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+--- curl /boom -> HTTP 500; body grep:
+digest\":\"2552221596\"}\ne:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"m
+
+--- curl /caught -> HTTP 500; body grep:
+digest\":\"2403980480\"}\n10:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"
+
+--- curl /custom -> HTTP 500; body grep:
+digest\":\"MY-OWN-DIGEST-42\"}\n10:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"
+
+--- curl /api/boom -> HTTP 500; body grep:
+
+### /boom  status=500
+--- page text ---
+This page couldn’t load
+
+A server error occurred. Reload to try again.
+
+Reload
+
+ERROR 2552221596
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+pageerror: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+### /caught  status=500
+--- page text ---
+error.message: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+error.digest: 2403980480
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.error: Error: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+### /custom  status=500
+--- page text ---
+error.message: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+error.digest: MY-OWN-DIGEST-42
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.error: Error: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+### /client-boom  status=200
+--- page text ---
+This page couldn’t load
+
+Reload to try again, or go back.
+
+Reload
+Back
+--- browser console ---
+pageerror: window.localStorage value was not JSON (the real cause)
+
+### /action  status=200
+--- page text ---
+save
+
+caught: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings. | digest=794159209
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+--- SERVER LOG (next start stdout+stderr), next@16.5.0 ---
+▲ Next.js 16.5.0
+- Local:         http://localhost:3100
+- Network:       http://10.1.0.227:3100
+✓ Ready in 135ms
+✓ Running next.config.mjs took 17ms
+⨯ Error: DIGEST_DB_URL is not set (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/[root-of-the-server]__10h-5j-e3ur4q._.js:1:126
+    at eO (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:44999)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:49653)
+    at eK (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:51658)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:61414)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118) {
+  digest: '2552221596'
+}
+[onRequestError] {"message":"DIGEST_DB_URL is not set (the real cause)","digest":"2552221596","path":"/boom","method":"GET","routerKind":"App Router","routePath":"/boom","routeType":"render"}
+⨯ Error: orders query failed: relation "orders" does not exist (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/[root-of-the-server]__1fpw6bf4ugi97._.js:1:80
+    at eO (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:44999)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:49653)
+    at eK (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:51658)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:61414)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118) {
+  digest: '2403980480'
+}
+[onRequestError] {"message":"orders query failed: relation \"orders\" does not exist (the real cause)","digest":"2403980480","path":"/caught","method":"GET","routerKind":"App Router","routePath":"/caught","routeType":"render"}
+⨯ Error: custom digest error (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/[root-of-the-server]__0e-x_rkawp6sa._.js:1:80
+    at eO (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:44999)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:49653)
+    at eK (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:51658)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:61414)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118) {
+  digest: 'MY-OWN-DIGEST-42'
+}
+[onRequestError] {"message":"custom digest error (the real cause)","digest":"MY-OWN-DIGEST-42","path":"/custom","method":"GET","routerKind":"App Router","routePath":"/custom","routeType":"render"}
+⨯ Error: route handler failed: S3 bucket missing (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/[root-of-the-server]__1u7b41zgkbhgw._.js:1:89
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:61:14)
+    at r5.renderToResponse (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:17099)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:20770
+    at NextTracerImpl.trace (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/server/lib/trace/tracer.js:192:72)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:20666
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:20324
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:20292
+[onRequestError] {"message":"route handler failed: S3 bucket missing (the real cause)","path":"/api/boom","method":"GET","routerKind":"App Router","routePath":"/api/boom","routeType":"route"}
+⨯ Error: DIGEST_DB_URL is not set (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/[root-of-the-server]__10h-5j-e3ur4q._.js:1:126
+    at eO (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:44999)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:49653)
+    at eK (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:51658)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:61414)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118) {
+  digest: '2552221596'
+}
+[onRequestError] {"message":"DIGEST_DB_URL is not set (the real cause)","digest":"2552221596","path":"/boom","method":"GET","routerKind":"App Router","routePath":"/boom","routeType":"render"}
+⨯ Error: orders query failed: relation "orders" does not exist (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/[root-of-the-server]__1fpw6bf4ugi97._.js:1:80
+    at eO (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:44999)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:49653)
+    at eK (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:51658)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:61414)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118) {
+  digest: '2403980480'
+}
+[onRequestError] {"message":"orders query failed: relation \"orders\" does not exist (the real cause)","digest":"2403980480","path":"/caught","method":"GET","routerKind":"App Router","routePath":"/caught","routeType":"render"}
+⨯ Error: custom digest error (the real cause)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/[root-of-the-server]__0e-x_rkawp6sa._.js:1:80
+    at eO (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:44999)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:49653)
+    at eK (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:51658)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:61414)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62058)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118)
+    at e (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:15:62118) {
+  digest: 'MY-OWN-DIGEST-42'
+}
+[onRequestError] {"message":"custom digest error (the real cause)","digest":"MY-OWN-DIGEST-42","path":"/custom","method":"GET","routerKind":"App Router","routePath":"/custom","routeType":"render"}
+⨯ Error: payment provider returned 401 (the real cause)
+    at c (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/_0npg4cqvnfeh9._.js:1:88)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:18:3496
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at t1 (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:18:3484)
+    at /home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:18:1874
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async t0 (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:17:12275)
+    at async sy (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:282:2231)
+    at async l (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/node_modules_next_dist_1tvl46c87-b1a._.js:1:11401)
+    at async n (/home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/server/chunks/ssr/node_modules_next_dist_1tvl46c87-b1a._.js:2:4913) {
+  digest: '794159209'
+}
+[onRequestError] {"message":"payment provider returned 401 (the real cause)","digest":"794159209","path":"/action","method":"POST","routerKind":"App Router","routePath":"/action","routeType":"action"}
+
+================ next@16.4.6 (production: next build + next start) ================
+installed next 16.4.6, react 19.3.1
+build exit 0
+✓ Compiled successfully in 3.4s
+  Running TypeScript ...
+  Finished TypeScript in 2ms ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/5) ...
+  Generating static pages using 3 workers (1/5) 
+  Generating static pages using 3 workers (2/5) 
+  Generating static pages using 3 workers (3/5) 
+✓ Generating static pages using 3 workers (5/5) in 187ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /action
+├ ƒ /api/boom
+├ ƒ /boom
+├ ƒ /caught
+├ ○ /client-boom
+└ ƒ /custom
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+--- curl /boom -> HTTP 500; body grep:
+digest\":\"3723567778\"}\ne:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"m
+
+--- curl /caught -> HTTP 500; body grep:
+digest\":\"290153147\"}\n10:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"m
+
+--- curl /custom -> HTTP 500; body grep:
+digest\":\"MY-OWN-DIGEST-42\"}\n10:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"
+
+--- curl /api/boom -> HTTP 500; body grep:
+
+### /boom  status=500
+--- page text ---
+This page couldn’t load
+
+A server error occurred. Reload to try again.
+
+Reload
+
+ERROR 3723567778
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+pageerror: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+### /caught  status=500
+--- page text ---
+error.message: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+error.digest: 290153147
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.error: Error: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+### /custom  status=500
+--- page text ---
+error.message: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+error.digest: MY-OWN-DIGEST-42
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.error: Error: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+### /client-boom  status=200
+--- page text ---
+This page couldn’t load
+
+Reload to try again, or go back.
+
+Reload
+Back
+--- browser console ---
+pageerror: window.localStorage value was not JSON (the real cause)
+
+### /action  status=200
+--- page text ---
+save
+
+caught: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings. | digest=2383023090
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+--- SERVER LOG (next start stdout+stderr), next@16.4.6 ---
+▲ Next.js 16.4.6
+- Local:         http://localhost:3100
+- Network:       http://10.1.0.227:3100
+✓ Ready in 130ms
+✓ Running next.config.mjs took 15ms
+⨯ Error: DIGEST_DB_URL is not set (the real cause)
+    at c (.next/server/chunks/ssr/[root-of-the-server]__1o7e1r45mcnr3._.js:1:1600) {
+  digest: '3723567778'
+}
+[onRequestError] {"message":"DIGEST_DB_URL is not set (the real cause)","digest":"3723567778","path":"/boom","method":"GET","routerKind":"App Router","routePath":"/boom","routeType":"render"}
+⨯ Error: orders query failed: relation "orders" does not exist (the real cause)
+    at b (.next/server/chunks/ssr/[root-of-the-server]__1vf201sqbp9y7._.js:1:1554) {
+  digest: '290153147'
+}
+[onRequestError] {"message":"orders query failed: relation \"orders\" does not exist (the real cause)","digest":"290153147","path":"/caught","method":"GET","routerKind":"App Router","routePath":"/caught","routeType":"render"}
+⨯ Error: custom digest error (the real cause)
+    at b (.next/server/chunks/ssr/[root-of-the-server]__1_6wr5_wjaxtm._.js:1:1554) {
+  digest: 'MY-OWN-DIGEST-42'
+}
+[onRequestError] {"message":"custom digest error (the real cause)","digest":"MY-OWN-DIGEST-42","path":"/custom","method":"GET","routerKind":"App Router","routePath":"/custom","routeType":"render"}
+⨯ Error: route handler failed: S3 bucket missing (the real cause)
+    at t (.next/server/chunks/[root-of-the-server]__0iwt38anzpper._.js:1:240)
+[onRequestError] {"message":"route handler failed: S3 bucket missing (the real cause)","path":"/api/boom","method":"GET","routerKind":"App Router","routePath":"/api/boom","routeType":"route"}
+⨯ Error: DIGEST_DB_URL is not set (the real cause)
+    at c (.next/server/chunks/ssr/[root-of-the-server]__1o7e1r45mcnr3._.js:1:1600) {
+  digest: '3723567778'
+}
+[onRequestError] {"message":"DIGEST_DB_URL is not set (the real cause)","digest":"3723567778","path":"/boom","method":"GET","routerKind":"App Router","routePath":"/boom","routeType":"render"}
+⨯ Error: orders query failed: relation "orders" does not exist (the real cause)
+    at b (.next/server/chunks/ssr/[root-of-the-server]__1vf201sqbp9y7._.js:1:1554) {
+  digest: '290153147'
+}
+[onRequestError] {"message":"orders query failed: relation \"orders\" does not exist (the real cause)","digest":"290153147","path":"/caught","method":"GET","routerKind":"App Router","routePath":"/caught","routeType":"render"}
+⨯ Error: custom digest error (the real cause)
+    at b (.next/server/chunks/ssr/[root-of-the-server]__1_6wr5_wjaxtm._.js:1:1554) {
+  digest: 'MY-OWN-DIGEST-42'
+}
+[onRequestError] {"message":"custom digest error (the real cause)","digest":"MY-OWN-DIGEST-42","path":"/custom","method":"GET","routerKind":"App Router","routePath":"/custom","routeType":"render"}
+⨯ Error: payment provider returned 401 (the real cause)
+    at c (.next/server/chunks/ssr/_1d_hbq-x-y_og._.js:1:82) {
+  digest: '2383023090'
+}
+[onRequestError] {"message":"payment provider returned 401 (the real cause)","digest":"2383023090","path":"/action","method":"POST","routerKind":"App Router","routePath":"/action","routeType":"action"}
+
+================ next@16.5.0 dev (next dev) ================
+--- dev curl /boom -> HTTP 500; 'the real cause' in body: 1 line(s); generic text: 0
+--- dev curl /caught -> HTTP 500; 'the real cause' in body: 1 line(s); generic text: 0
+--- dev curl /api/boom -> HTTP 500; 'the real cause' in body: 0 line(s); generic text: 0
+
+### /boom  status=500
+--- page text ---
+This page couldn’t load
+
+A server error occurred. Reload to try again.
+
+Reload
+
+ERROR 1141081935
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+console.log: [HMR] connected
+pageerror: DIGEST_DB_URL is not set (the real cause)
+
+### /caught  status=500
+--- page text ---
+error.message: orders query failed: relation "orders" does not exist (the real cause)
+
+error.digest: 1031985007
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+console.log: [HMR] connected
+console.error: %o
+
+%s Error: orders query failed: relation "orders" does not exist (the real cause)
+    at Page (about://React/Server/file:///home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/dev/server/chunks/ssr/%5Broot-of-the-server%5D__1fpw6bf4ugi97._.js?0:13:11)
+    at resolveErrorDev (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2046:105)
+    at processFullStringRow (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2570:29)
+    at processFullBinaryRow (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2529:9)
+    at processBinaryChunk (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2636:221)
+    at progress (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2823:13) The above error occurred in the <Page> component. It was handled by the <ErrorBoundaryHandler> error boundary.
+
+### /custom  status=500
+--- page text ---
+error.message: custom digest error (the real cause)
+
+error.digest: MY-OWN-DIGEST-42
+--- browser console ---
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+console.info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+console.log: [HMR] connected
+console.error: %o
+
+%s Error: custom digest error (the real cause)
+    at Page (about://React/Server/file:///home/runner/work/nk-repro/nk-repro/nextjs-error-digest/w-16.5.0/.next/dev/server/chunks/ssr/%5Broot-of-the-server%5D__0e-x_rkawp6sa._.js?0:13:15)
+    at resolveErrorDev (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2046:105)
+    at processFullStringRow (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2570:29)
+    at processFullBinaryRow (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2529:9)
+    at processBinaryChunk (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2636:221)
+    at progress (http://localhost:3101/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2823:13) The above error occurred in the <Page> component. It was handled by the <ErrorBoundaryHandler> error boundary.
+
+### /client-boom  status=200
+--- page text ---
+This page couldn’t load
+
+Reload to try again, or go back.
+
+Reload
+Back
+--- browser console ---
+console.info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+console.log: [HMR] connected
+pageerror: window.localStorage value was not JSON (the real cause)
+
+### /action  status=200
+--- page text ---
+save
+
+caught: payment provider returned 401 (the real cause) | digest=4218849134
+--- browser console ---
+console.info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+console.log: [HMR] connected
+console.error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+--- DEV LOG ---
+[onRequestError] {"message":"DIGEST_DB_URL is not set (the real cause)","digest":"1141081935","path":"/boom","method":"GET","routerKind":"App Router","routePath":"/boom","routeType":"render"}
+ GET /boom 500 in 71ms (next.js: 1.4ms, application-code: 70ms)
+[browser] Uncaught Error: DIGEST_DB_URL is not set (the real cause)
+    at Page (app/boom/page.js:4:41)
+  2 | export const dynamic = 'force-dynamic';
+  3 | export default async function Page() {
+> 4 |   if (!process.env.DIGEST_DB_URL) throw new Error('DIGEST_DB_URL is not set (the real cause)');
+    |                                         ^
+  5 |   return <p>never</p>;
+  6 | }
+  7 |
+⨯ Error: orders query failed: relation "orders" does not exist (the real cause)
+    at Page (app/caught/page.js:4:9)
+  2 | export const dynamic = 'force-dynamic';
+  3 | export default async function Page() {
+> 4 |   throw new Error('orders query failed: relation "orders" does not exist (the real cause)');
+    |         ^
+  5 | }
+  6 | {
+  digest: '1031985007'
+}
+[onRequestError] {"message":"orders query failed: relation \"orders\" does not exist (the real cause)","digest":"1031985007","path":"/caught","method":"GET","routerKind":"App Router","routePath":"/caught","routeType":"render"}
+ GET /caught 500 in 56ms (next.js: 1.4ms, application-code: 54ms)
+⨯ Error: custom digest error (the real cause)
+    at Page (app/custom/page.js:4:13)
+  2 | export const dynamic = 'force-dynamic';
+  3 | export default async function Page() {
+> 4 |   const e = new Error('custom digest error (the real cause)');
+    |             ^
+  5 |   e.digest = 'MY-OWN-DIGEST-42';
+  6 |   throw e;
+  7 | } {
+  digest: 'MY-OWN-DIGEST-42'
+}
+[onRequestError] {"message":"custom digest error (the real cause)","digest":"MY-OWN-DIGEST-42","path":"/custom","method":"GET","routerKind":"App Router","routePath":"/custom","routeType":"render"}
+ GET /custom 500 in 39ms (next.js: 5ms, application-code: 34ms)
+ GET /client-boom 200 in 39ms (next.js: 5ms, application-code: 34ms)
+[browser] Uncaught Error: window.localStorage value was not JSON (the real cause)
+    at Page (app/client-boom/page.js:7:22)
+   5 |   const [n, setN] = useState(0);
+   6 |   useEffect(() => { setN(1); }, []);
+>  7 |   if (n === 1) throw new Error('window.localStorage value was not JSON (the real cause)');
+     |                      ^
+   8 |   return <p>loading</p>;
+   9 | }
+  10 |
+ GET /action 200 in 36ms (next.js: 5ms, application-code: 31ms)
+⨯ Error: payment provider returned 401 (the real cause)
+    at save (app/action/actions.js:3:9)
+  1 | 'use server';
+  2 | export async function save() {
+> 3 |   throw new Error('payment provider returned 401 (the real cause)');
+    |         ^
+  4 | }
+  5 | {
+  digest: '4218849134'
+}
+[onRequestError] {"message":"payment provider returned 401 (the real cause)","digest":"4218849134","path":"/action","method":"POST","routerKind":"App Router","routePath":"/action","routeType":"action"}
+ POST /action 500 in 472ms (next.js: 1.6ms, application-code: 470ms)
+  └─ ƒ save() in 1ms app/action/actions.js
+
+done Mon Dec  7 06:35:18 UTC 2026
+﻿2026-12-07T06:35:18.1470874Z Post job cleanup.
+﻿2026-12-07T06:35:18.2989910Z Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/48038be2-2231-4bc6-974b-7374a146a6ab' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/nk-repro/nk-repro
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+﻿2026-12-07T06:35:18.5501046Z Cleaning up orphan processes
