@@ -2,38 +2,38 @@
 
 Every tool and framework that the blog's TypeScript 7 posts tested, re-tested daily on a clean GitHub runner: a minimal project per tool, installed on the newest TypeScript 6 (the control), then the same project on TypeScript 7 `latest`, the 7.x beta or rc, and the `next` nightly. Versions come from the npm dist-tags at run time. Re-run daily by [the workflow](../.github/workflows/ts7-board.yml).
 
-Last run: 2026-12-06, [run log](https://github.com/nils44344/nk-repro/actions/runs/47595491439). Runner: ubuntu-latest (ubuntu26 20261129.15.1), Node v26.13.1, npm 11.20.0.
+Last run: 2026-12-07, [run log](https://github.com/nils44344/nk-repro/actions/runs/47733281292). Runner: ubuntu-latest (ubuntu26 20261129.15.1), Node v26.13.1, npm 11.20.0.
 
 ## Columns
 
 - **TypeScript 6.0 (control)**: `typescript@6.0.3` (newest 6.x release). Every row must pass here, or the test project is broken.
 - **TypeScript 7.0 (latest)**: `typescript@7.0.2` (dist-tag latest).
 - **TypeScript 7.1 rc**: `typescript@7.1.1-rc` (dist-tag rc).
-- **TypeScript 7.2 nightly**: `typescript@7.2.0-dev.20261205.1` (dist-tag next).
+- **TypeScript 7.2 nightly**: `typescript@7.2.0-dev.20261206.1` (dist-tag next).
 
 ## Board
 
-| Tool or framework | TypeScript 6.0 (control)<br>`6.0.3` | TypeScript 7.0 (latest)<br>`7.0.2` | TypeScript 7.1 rc<br>`7.1.1-rc` | TypeScript 7.2 nightly<br>`7.2.0-dev.20261205.1` |
+| Tool or framework | TypeScript 6.0 (control)<br>`6.0.3` | TypeScript 7.0 (latest)<br>`7.0.2` | TypeScript 7.1 rc<br>`7.1.1-rc` | TypeScript 7.2 nightly<br>`7.2.0-dev.20261206.1` |
 |---|---|---|---|---|
 | **tsc (type-check)** | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **tsx**<br>tsx 4.23.15 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **Vitest**<br>vitest 5.1.2 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **ts-morph**<br>ts-morph 28.0.0 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **ts-node**<br>ts-node 10.9.2 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` |
-| **Jest + ts-jest**<br>ts-jest 29.4.15, jest 30.5.2 | ✅ pass | ❌ fail: `The TypeScript compiler "typescript" (version 7.0.2) does not expose the JavaScript compil…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.1-rc) does not expose the JavaScript com…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.2.0-dev.20261205.1) does not expose the Ja…` |
+| **Jest + ts-jest**<br>ts-jest 29.4.15, jest 30.5.2 | ✅ pass | ❌ fail: `The TypeScript compiler "typescript" (version 7.0.2) does not expose the JavaScript compil…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.1-rc) does not expose the JavaScript com…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.2.0-dev.20261206.1) does not expose the Ja…` |
 | **Jest with jest.config.ts**<br>jest 30.5.2, ts-node 10.9.2 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
 | **typescript-eslint**<br>typescript-eslint 8.74.0, eslint 10.16.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **typescript-eslint, type-aware**<br>typescript-eslint 8.74.0, eslint 10.16.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **TypeDoc**<br>typedoc 0.28.20 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` |
 | **webpack + ts-loader**<br>ts-loader 9.6.2, webpack 5.113.0 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` |
 | **Next.js (latest)**<br>next 16.5.0, react 19.3.1 | ✅ pass | ✅ pass | ✅ pass | ✅ pass |
-| **Next.js 15**<br>next 15.5.29, react 19.3.1 | ✅ pass | ❌ fail: `TypeScript 7.0.2 is not supported by this version of Next.js. The TypeScript 7 native comp…` | ❌ fail: `TypeScript 7.1.1-rc is not supported by this version of Next.js. The TypeScript 7 native c…` | ❌ fail: `TypeScript 7.2.0-dev.20261205.1 is not supported by this version of Next.js. The TypeScrip…` |
+| **Next.js 15**<br>next 15.5.29, react 19.3.1 | ✅ pass | ❌ fail: `TypeScript 7.0.2 is not supported by this version of Next.js. The TypeScript 7 native comp…` | ❌ fail: `TypeScript 7.1.1-rc is not supported by this version of Next.js. The TypeScript 7 native c…` | ❌ fail: `TypeScript 7.2.0-dev.20261206.1 is not supported by this version of Next.js. The TypeScrip…` |
 | **Angular (ng build)**<br>@angular/core 22.3.2, @angular/cli 22.3.0 | ✅ pass | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` |
-| **NestJS (nest build)**<br>@nestjs/core 12.6.3, @nestjs/cli 12.0.15 | ✅ pass | ❌ fail: `Error  The installed TypeScript version (7.0.2) does not expose the programmatic compiler …` | ❌ fail: `Error  The installed TypeScript version (7.1.1-rc) does not expose the programmatic compil…` | ❌ fail: `Error  The installed TypeScript version (7.2.0-dev.20261205.1) does not expose the program…` |
-| **Vue (vue-tsc)**<br>vue 3.5.47, vue-tsc 3.4.0 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
-| **Nuxt (nuxi typecheck)**<br>nuxt 4.7.1, vue-tsc 3.4.0 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
+| **NestJS (nest build)**<br>@nestjs/core 12.6.3, @nestjs/cli 12.0.15 | ✅ pass | ❌ fail: `Error  The installed TypeScript version (7.0.2) does not expose the programmatic compiler …` | ❌ fail: `Error  The installed TypeScript version (7.1.1-rc) does not expose the programmatic compil…` | ❌ fail: `Error  The installed TypeScript version (7.2.0-dev.20261206.1) does not expose the program…` |
+| **Vue (vue-tsc)**<br>vue 3.5.47, vue-tsc 3.4.1 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
+| **Nuxt (nuxi typecheck)**<br>nuxt 4.7.1, vue-tsc 3.4.1 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
 | **SvelteKit (svelte-check)**<br>@sveltejs/kit 3.5.0, svelte-check 4.7.9 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'newLine')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'newLine')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'newLine')` |
-| **Astro (astro check)**<br>astro 7.4.14, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `01:56:42 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `01:56:49 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `01:56:55 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
+| **Astro (astro check)**<br>astro 7.4.14, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `02:08:04 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `02:08:11 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `02:08:19 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
 
 | Totals | 19 pass | 6 pass, 13 fail | 6 pass, 13 fail | 6 pass, 13 fail |
 
@@ -48,8 +48,8 @@ Whether npm accepts that TypeScript next to the project's packages without `--fo
 | next-15 | accepted | accepted | accepted | accepted |
 | angular | accepted | refused: `peer typescript@">=6.0 <6.1" from @angular/build@22.3.0` | refused: `peer typescript@">=6.0 <6.1" from @angular/build@22.3.0` | refused: `peer typescript@">=6.0 <6.1" from @angular/build@22.3.0` |
 | nest | accepted | refused: `peer typescript@"^6.0.0" from @nestjs/schematics@12.0.17` | refused: `peer typescript@"^6.0.0" from @nestjs/schematics@12.0.17` | refused: `peer typescript@"^6.0.0" from @nestjs/schematics@12.0.17` |
-| vue | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.0` | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.0` |
-| nuxt | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.0` | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.0` |
+| vue | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.1` | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.1` |
+| nuxt | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.1` | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.1` |
 | svelte | accepted | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from svelte-check@4.7.9` | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from svelte-check@4.7.9` | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from svelte-check@4.7.9` |
 | astro | accepted | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from @astrojs/check@0.9.12` | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from @astrojs/check@0.9.12` | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from @astrojs/check@0.9.12` |
 
