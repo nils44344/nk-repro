@@ -1,0 +1,2 @@
+{ "name": "digest-repro", "private": true, "scripts": { "build": "next build", "start": "next start -p 3100", "dev": "next dev -p 3101" },
+  "dependencies": { "next": "NEXT_VERSION", "react": "19.3.1", "react-dom": "19.3.1" } }
