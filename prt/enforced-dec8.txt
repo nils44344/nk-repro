@@ -1,0 +1,21 @@
+# pull_request_target after enforcement, re-test 2026-12-08 06:06 UTC
+Trigger: commit 2a1c0b4 pushed to PR #51 (branch prt-test-pr, same repository) at 06:05 UTC
+
+$ gh run list --branch prt-test-pr --limit 2
+completed	success	prt test: pull_request_target default block (do not merge)	pr-demo	prt-test-pr	pull_request	47999332377	6s	2026-12-08T06:05:21Z
+completed	startup_failure	prt-demo	prt-demo	prt-test-pr	pull_request_target	47999328888	0s	2026-12-08T06:05:19Z
+
+$ gh run view 47999328888
+
+X prt-test-pr prt-demo nils44344/nk-repro#51 · 47999328888
+Triggered via pull_request_target less than a minute ago
+
+X This run likely failed because of a workflow file issue.
+
+For more information, see: https://github.com/nils44344/nk-repro/actions/runs/47999328888
+
+$ gh api .../runs/47999328888/jobs --jq .total_count
+0
+
+Run page text (https://github.com/nils44344/nk-repro/actions/runs/47999328888):
+GitHub restricts `pull_request_target` on public repositories by default. To allow the event trigger, configure an Actions policy. Learn more: https://gh.io/securely-using-pull_request_target#default-policy-for-pull_request_target
