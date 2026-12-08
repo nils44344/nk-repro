@@ -2,6 +2,16 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-08
+
+- typescript-eslint: `typescript-eslint` 8.74.0 -> 8.75.0
+- typescript-eslint, type-aware: `typescript-eslint` 8.74.0 -> 8.75.0
+- Next.js (latest): `next` 16.5.0 -> 16.5.1
+- SvelteKit (svelte-check): `@sveltejs/kit` 3.5.0 -> 3.5.1
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261206.1 -> 7.2.0-dev.20261207.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/48006277540)
+
 ## 2026-12-07
 
 - Vue (vue-tsc): `vue-tsc` 3.4.0 -> 3.4.1
