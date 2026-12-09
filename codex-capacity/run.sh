@@ -48,3 +48,5 @@ run_case C overload "5" 0 0 ""            ""
 run_case D overload "30" 0 2 ""           ""
 run_case E plain503 ""  - - ""            ""
 run_case F overload "5" 0 0 "-m gpt-mock-b" "gpt-mock-b"
+
+exit 0
