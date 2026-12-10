@@ -2,6 +2,15 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-10
+
+- Angular (ng build): `@angular/core` 22.3.2 -> 22.3.3
+- Angular (ng build): `@angular/cli` 22.3.0 -> 22.3.1
+- Angular (ng build): `@angular/compiler-cli` 22.3.2 -> 22.3.3
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261208.1 -> 7.2.0-dev.20261210.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/48510749858)
+
 ## 2026-12-09
 
 - SvelteKit (svelte-check): `@sveltejs/kit` 3.5.1 -> 3.5.2
