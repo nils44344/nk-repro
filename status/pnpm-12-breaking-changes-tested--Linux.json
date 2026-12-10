@@ -1,7 +1,7 @@
 {
   "post": "pnpm-12-breaking-changes-tested",
   "os": "Linux",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "versions": {
     "pnpm": "12.28.0"
   },
