@@ -20,12 +20,12 @@
     {
       "name": "Unpinned `npx -y prisma generate` fails: No command registered for `generate` (rc.34+: is a Prisma 7 command)",
       "ok": true,
-      "evidence": "npm warn deprecated yuku-parser@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes. npm warn deprecated yuku-codegen@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/ja"
+      "evidence": "npm warn deprecated yuku-parser@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes. npm warn deprecated dts-resolver@3.0.0: Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactor"
     },
     {
       "name": "Fix: `npx -y prisma@7 generate` generates the client",
       "ok": true,
-      "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 18ms Prisma schema loaded from prisma/schema.prisma."
+      "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 25ms Prisma schema loaded from prisma/schema.prisma."
     }
   ],
   "allHold": true

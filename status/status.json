@@ -11,22 +11,22 @@
         {
           "name": "Undeclared workspace package: \"Cannot find module\" on a fresh install",
           "ok": true,
-          "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-1DG2re/apps/web/index.ts' Bun v1.4.5 (Linux x64)"
+          "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-DurtR7/apps/web/index.ts' Bun v1.4.5 (Linux x64)"
         },
         {
           "name": "Fix: bun add @mono/ui@workspace:* makes it load",
           "ok": true,
-          "evidence": "bun add v1.4.5 (a7733435c) installed @mono/ui@workspace:packages/ui [2.00ms] done button Saved lockfile"
+          "evidence": "bun add v1.4.5 (a7733435c) installed @mono/ui@workspace:packages/ui [1.00ms] done button Saved lockfile"
         },
         {
           "name": "bun test ignores Jest moduleNameMapper",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-2uiCUi/tests/alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran 1 test across 1 file. [3.00ms]"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-8r812h/tests/alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran 1 test across 1 file. [1.00ms]"
         },
         {
           "name": "Fix: tsconfig paths makes bun test pass",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: (pass) sum [0.05ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [3.00ms]"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests/alias.test.ts: (pass) sum [0.07ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [3.00ms]"
         },
         {
           "name": "No node_modules anywhere: Bun auto-installs React and the JSX runs",
@@ -36,7 +36,7 @@
         {
           "name": "Project with node_modules, no React: \"Cannot find module react/jsx-dev-runtime\"",
           "ok": true,
-          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-6ASaTu/index.tsx' Bun v1.4.5 (Linux x64)"
+          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-q4t1w5/index.tsx' Bun v1.4.5 (Linux x64)"
         },
         {
           "name": "Linux: bun --bun run runs scripts in Bun",
@@ -46,7 +46,7 @@
         {
           "name": "Linux: wrong-case import fails (ENOENT reading ... utils.ts)",
           "ok": true,
-          "evidence": "error: ENOENT reading \"/tmp/nk-case-DytIOx/utils.ts\" Bun v1.4.5 (Linux x64)"
+          "evidence": "error: ENOENT reading \"/tmp/nk-case-GB8qcq/utils.ts\" Bun v1.4.5 (Linux x64)"
         }
       ],
       "allHold": true
@@ -62,22 +62,22 @@
         {
           "name": "Undeclared workspace package: \"Cannot find module\" on a fresh install",
           "ok": true,
-          "evidence": "error: Cannot find module '@mono/ui' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-ws-UDo3dz\\apps\\web\\index.ts' Bun v1.4.5 (Windows x64)"
+          "evidence": "error: Cannot find module '@mono/ui' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-ws-kLHN8s\\apps\\web\\index.ts' Bun v1.4.5 (Windows x64)"
         },
         {
           "name": "Fix: bun add @mono/ui@workspace:* makes it load",
           "ok": true,
-          "evidence": "bun add v1.4.5 (a7733435c) installed @mono/ui@workspace:packages/ui [12.00ms] done button Saved lockfile"
+          "evidence": "bun add v1.4.5 (a7733435c) installed @mono/ui@workspace:packages/ui [14.00ms] done button Saved lockfile"
         },
         {
           "name": "bun test ignores Jest moduleNameMapper",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-test-97yGs8\\tests\\alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-test-CieSQp\\tests\\alias.test.ts' ------------------------------- 0 pass 1 fail 1 error Ran"
         },
         {
           "name": "Fix: tsconfig paths makes bun test pass",
           "ok": true,
-          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: (pass) sum [0.11ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [9.00ms]"
+          "evidence": "bun test v1.4.5 (a7733435c) ::group::tests\\alias.test.ts: (pass) sum [0.11ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [10.00ms]"
         },
         {
           "name": "No node_modules anywhere: Bun auto-installs React and the JSX runs",
@@ -87,7 +87,7 @@
         {
           "name": "Project with node_modules, no React: \"Cannot find module react/jsx-dev-runtime\"",
           "ok": true,
-          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-jsx-proj-D4pTZM\\index.tsx' Bun v1.4.5 (Windows x64)"
+          "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\nk-jsx-proj-d6LDhM\\index.tsx' Bun v1.4.5 (Windows x64)"
         },
         {
           "name": "Windows, Bun on the same drive as TEMP (C:): bun --bun run runs scripts in Bun",
@@ -142,19 +142,19 @@
       "os": "Linux",
       "date": "2026-12-11",
       "versions": {
-        "eslint": "v10.16.0",
+        "eslint": "v10.17.0",
         "eslint-plugin-react": "7.37.5"
       },
       "checks": [
         {
           "name": ".eslintrc only: \"couldn't find an eslint.config.* file\"",
           "ok": true,
-          "evidence": "Oops! Something went wrong! :( ESLint: 10.16.0 ESLint couldn't find an eslint.config.* file. From ESLint v9.0.0, the default configuration file is now eslint.config.*. If you are using a .eslintrc.* file, please follow the migration guide to update your configuration file to the new format: https://"
+          "evidence": "Oops! Something went wrong! :( ESLint: 10.17.0 ESLint couldn't find an eslint.config.* file. From ESLint v9.0.0, the default configuration file is now eslint.config.*. If you are using a .eslintrc.* file, please follow the migration guide to update your configuration file to the new format: https://"
         },
         {
           "name": "ESLINT_USE_FLAT_CONFIG=false is ignored (same error)",
           "ok": true,
-          "evidence": "Oops! Something went wrong! :( ESLint: 10.16.0 ESLint couldn't find an eslint.config.* file. From ESLint v9.0.0, the default configuration file is now eslint.config.*. If you are using a .eslintrc.* file, please follow the migration guide to update your configuration file to the new format: https://"
+          "evidence": "Oops! Something went wrong! :( ESLint: 10.17.0 ESLint couldn't find an eslint.config.* file. From ESLint v9.0.0, the default configuration file is now eslint.config.*. If you are using a .eslintrc.* file, please follow the migration guide to update your configuration file to the new format: https://"
         },
         {
           "name": "eslint-plugin-react (7.37.5) still does not declare ESLint 10",
@@ -264,7 +264,7 @@
         {
           "name": "Config without dotenv: \"Cannot resolve environment variable: DATABASE_URL\"",
           "ok": true,
-          "evidence": "Failed to load config file \"/tmp/nk-p1012-3GCeaS\" as a TypeScript/JavaScript module. Error: PrismaConfigEnvError: Cannot resolve environment variable: DATABASE_URL."
+          "evidence": "Failed to load config file \"/tmp/nk-p1012-sMcXYP\" as a TypeScript/JavaScript module. Error: PrismaConfigEnvError: Cannot resolve environment variable: DATABASE_URL."
         },
         {
           "name": "Fix: config with dotenv validates",
@@ -298,12 +298,12 @@
         {
           "name": "Unpinned `npx -y prisma generate` fails: No command registered for `generate` (rc.34+: is a Prisma 7 command)",
           "ok": true,
-          "evidence": "npm warn deprecated yuku-parser@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes. npm warn deprecated yuku-codegen@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/ja"
+          "evidence": "npm warn deprecated yuku-parser@0.8.7: Yuku is now one package with one core. Use \"yuku\" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes. npm warn deprecated dts-resolver@3.0.0: Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactor"
         },
         {
           "name": "Fix: `npx -y prisma@7 generate` generates the client",
           "ok": true,
-          "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 18ms Prisma schema loaded from prisma/schema.prisma."
+          "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 25ms Prisma schema loaded from prisma/schema.prisma."
         }
       ],
       "allHold": true
