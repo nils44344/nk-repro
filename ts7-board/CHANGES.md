@@ -2,6 +2,13 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-11
+
+- Astro (astro check): `astro` 7.4.14 -> 7.5.0
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261210.1 -> 7.2.0-dev.20261211.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/48765726402)
+
 ## 2026-12-10
 
 - Angular (ng build): `@angular/core` 22.3.2 -> 22.3.3
