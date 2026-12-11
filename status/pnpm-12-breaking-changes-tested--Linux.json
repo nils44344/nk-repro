@@ -1,15 +1,15 @@
 {
   "post": "pnpm-12-breaking-changes-tested",
   "os": "Linux",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "versions": {
-    "pnpm": "12.28.0"
+    "pnpm": "12.29.0"
   },
   "checks": [
     {
-      "name": "npm's latest pnpm (12.28.0) is still major 12",
+      "name": "npm's latest pnpm (12.29.0) is still major 12",
       "ok": true,
-      "evidence": "12.28.0"
+      "evidence": "12.29.0"
     },
     {
       "name": "--frozen-lockfile false: \"unexpected argument '--frozen-lockfile' found\"",
