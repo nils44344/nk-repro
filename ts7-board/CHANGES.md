@@ -2,6 +2,16 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-12
+
+- typescript-eslint: `eslint` 10.16.0 -> 10.17.0
+- typescript-eslint, type-aware: `eslint` 10.16.0 -> 10.17.0
+- SvelteKit (svelte-check): `svelte-check` 4.7.9 -> 4.8.0
+- Astro (astro check): `astro` 7.5.0 -> 7.5.1
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261211.1 -> 7.2.0-dev.20261212.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/48964981565)
+
 ## 2026-12-11
 
 - Astro (astro check): `astro` 7.4.14 -> 7.5.0
