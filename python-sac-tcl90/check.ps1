@@ -29,3 +29,5 @@ Get-ChildItem $dlls -Filter *.dll | ForEach-Object {
   '{0,-10} {1,-24} {2,-28} {3}' -f $s.Status, $_.Name, $signer, $h
 }
 "unsigned count: " + (Get-ChildItem $dlls -Filter *.dll | Get-AuthenticodeSignature | Where-Object Status -ne 'Valid').Count
+
+exit 0

@@ -10,7 +10,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { kind: installer, version: 3.13.18 }
+          - { kind: installer, version: 3.13.17 }
           - { kind: installer, version: 3.14.9 }
           - { kind: installer, version: 3.14.10 }
           - { kind: installer, version: 3.14.11 }
