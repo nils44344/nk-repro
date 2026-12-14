@@ -1,0 +1,34 @@
+# Daily: does the newest Codex CLI change its built-in model list? If yes open an issue labelled release, so the post
+# /agents/codex-gpt-6-3-astra-missing-model-picker can be re-tested and re-dated with a real run (card: refresh-redate).
+name: codex-catalog-watch
+on:
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: mkdir -p "$RUNNER_TEMP/codexhome" && npm install --prefix "$RUNNER_TEMP/p" @openai/codex@latest --no-audit --no-fund --loglevel=error
+      - id: w
+        run: node codex-catalog/watch.mjs "$RUNNER_TEMP/p/node_modules/.bin/codex"
+      - name: Commit state
+        run: |
+          git config user.name "nk-watch"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add codex-catalog/state.json
+          git diff --cached --quiet || (git commit -m "codex-catalog-watch: $(date -u +%FT%H:%MZ)" && git pull --rebase --autostash -q && git push)
+      - name: Open an issue labelled release
+        if: always() && steps.w.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ steps.w.outputs.title }}
+        run: gh issue create --title "$TITLE" --label release --body "The newest @openai/codex changed its bundled model list. Re-run codex-catalog.yml and refresh /agents/codex-gpt-6-3-astra-missing-model-picker (real re-test only)." 
