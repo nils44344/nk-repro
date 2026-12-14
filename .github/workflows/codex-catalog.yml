@@ -1,0 +1,29 @@
+name: codex-catalog
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: bundled model catalog per Codex CLI version
+        shell: bash
+        run: |
+          for v in 0.174.0 0.175.0 0.176.0 0.176.1 0.177.0 0.177.1 0.177.2 0.177.3; do
+            echo "=== @openai/codex@$v on ${{ matrix.os }} ==="
+            d="$RUNNER_TEMP/p-$v"; mkdir -p "$d" "$RUNNER_TEMP/codexhome"
+            npm install --prefix "$d" "@openai/codex@$v" --no-audit --no-fund --loglevel=error || { echo "install failed"; continue; }
+            if [ "${{ matrix.os }}" = "windows-latest" ]; then b="$d/node_modules/.bin/codex.cmd"; else b="$d/node_modules/.bin/codex"; fi
+            node codex-catalog/probe.mjs "$b" || echo "probe error"
+          done
