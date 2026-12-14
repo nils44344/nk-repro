@@ -2,6 +2,12 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-14
+
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261213.1 -> 7.2.0-dev.20261214.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/49251598689)
+
 ## 2026-12-13
 
 - tsx: `tsx` 4.23.15 -> 4.23.16
