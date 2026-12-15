@@ -1,0 +1,27 @@
+name: eslint-cache
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: eslint --cache after editing a local plugin rule
+        shell: bash
+        run: |
+          node --version; npm --version
+          for v in 10.16.0 10.17.0; do
+            echo "=================== eslint@$v on ${{ matrix.os }} ==================="
+            bash eslint-cache/probe.sh "$v"
+          done
