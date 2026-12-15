@@ -1,0 +1,24 @@
+name: release-smoke
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: install the newest release of each tool and run its first command
+        shell: bash
+        run: |
+          node --version; npm --version
+          bash release-smoke/smoke.sh
