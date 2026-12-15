@@ -2,6 +2,17 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-15
+
+- typescript-eslint: `typescript-eslint` 8.75.0 -> 8.76.0
+- typescript-eslint, type-aware: `typescript-eslint` 8.75.0 -> 8.76.0
+- NestJS (nest build): `@nestjs/core` 12.6.3 -> 12.7.0
+- SvelteKit (svelte-check): `@sveltejs/kit` 3.5.2 -> 3.5.3
+- SvelteKit (svelte-check): `svelte-check` 4.8.0 -> 4.8.1
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261214.1 -> 7.2.0-dev.20261215.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/49571897307)
+
 ## 2026-12-14
 
 - Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261213.1 -> 7.2.0-dev.20261214.1
