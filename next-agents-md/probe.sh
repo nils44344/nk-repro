@@ -15,6 +15,12 @@ J
 if [ "$S" = "optout" ]; then
   printf 'module.exports = { experimental: { agentUpgrade: false } };\n' > next.config.js
 fi
+if [ "$S" = "norules" ]; then
+  printf 'module.exports = { agentRules: false };\n' > next.config.js
+fi
+if [ "$S" = "bothoff" ]; then
+  printf 'module.exports = { agentRules: false, experimental: { agentUpgrade: false } };\n' > next.config.js
+fi
 if [ "$S" = "existing" ]; then
   printf '# My notes for agents\n\nUse tabs.\n' > AGENTS.md
 fi

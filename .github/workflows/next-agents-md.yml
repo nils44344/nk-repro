@@ -22,7 +22,7 @@ jobs:
         run: |
           node --version; npm --version; git --version
           for v in 16.4.6 16.5.0 16.5.1; do
-            for s in default ci optout existing; do
+            for s in default ci optout norules bothoff existing; do
               echo "=================== next@$v scenario=$s on ${{ matrix.os }} ==================="
               bash next-agents-md/probe.sh "$v" "$s"
             done
