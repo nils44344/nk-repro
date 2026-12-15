@@ -32,4 +32,7 @@ step "3 same again, tsc -b" -b
 rm -rf core/dist left/dist right/dist *.tsbuildinfo core/*.tsbuildinfo left/*.tsbuildinfo right/*.tsbuildinfo
 step "4 outputs removed, tsc -b" -b
 step "5 tsc -p left (no -b)" -p left
+cfg true "" > core/tsconfig.json
+step "6 FIX: core set back to composite:true, tsc -b" -b
+step "7 tsc -b again (up to date)" -b
 echo "RESULT $V done"
