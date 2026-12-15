@@ -1,7 +1,11 @@
 name: release-smoke
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
 permissions:
   contents: read
+  issues: write
 jobs:
   run:
     strategy:
@@ -19,6 +23,12 @@ jobs:
           node-version: 24
       - name: install the newest release of each tool and run its first command
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           node --version; npm --version
-          bash release-smoke/smoke.sh
+          bash release-smoke/smoke.sh | tee smoke-out.txt
+          if grep -q "RESULT .*| FAIL" smoke-out.txt; then
+            body="OS: ${{ matrix.os }} | $(date -u +%F) UTC"$'\n\n'"$(grep -E '^(vite|typescript|playwright|bun npm|react|prettier|eslint) |RESULT ' smoke-out.txt)"$'\n\n'"Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            gh issue create -R "$GITHUB_REPOSITORY" --title "release-smoke FAIL ${{ matrix.os }} $(date -u +%F)" --body "$body" --label release || gh issue create -R "$GITHUB_REPOSITORY" --title "release-smoke FAIL ${{ matrix.os }} $(date -u +%F)" --body "$body"
+          fi
