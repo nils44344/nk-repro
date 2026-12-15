@@ -1,0 +1,30 @@
+name: next-agents-md
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: next dev and AGENTS.md per Next.js version
+        shell: bash
+        run: |
+          node --version; npm --version; git --version
+          for v in 16.4.6 16.5.0 16.5.1; do
+            for s in default ci optout existing; do
+              echo "=================== next@$v scenario=$s on ${{ matrix.os }} ==================="
+              bash next-agents-md/probe.sh "$v" "$s"
+            done
+          done
+          echo "SUMMARY"; true
