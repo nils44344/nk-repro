@@ -7,7 +7,7 @@ W="${RUNNER_TEMP:-/tmp}/retag-$NPMV"; rm -rf "$W"; mkdir -p "$W/dep" "$W/proj"
 cd "$W/dep" && git init -q -b main && git config user.email a@b.c && git config user.name t
 echo '{"name":"dep","version":"1.0.0"}' > package.json && git add -A && git commit -qm v1 && git tag v1
 echo '{"name":"dep","version":"2.0.0"}' > package.json && git commit -qam v2 && git tag v2
-DEP="$(pwd)"; case "$DEP" in /*) U="git+file://$DEP";; *) U="git+file:///$DEP";; esac
+DEP="$(pwd)"; command -v cygpath >/dev/null && DEP="$(cygpath -m "$DEP")"; case "$DEP" in /*) U="git+file://$DEP";; *) U="git+file:///$DEP";; esac; echo "dep url: $U"
 cd "$W/proj"
 export HOME="$W/home"; mkdir -p "$HOME"; export npm_config_userconfig="$W/empty-npmrc"; : > "$npm_config_userconfig"
 npm i -g "npm@$NPMV" --prefix "$W/npm" >/dev/null 2>&1; export PATH="$W/npm/bin:$W/npm:$PATH"
