@@ -2,6 +2,18 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-16
+
+- Next.js (latest): `next` 16.5.1 -> 16.5.2
+- Next.js 15: `next` 15.5.29 -> 15.5.31
+- NestJS (nest build): `@nestjs/core` 12.7.0 -> 12.7.1
+- Vue (vue-tsc): `vue-tsc` 3.4.1 -> 3.4.2
+- Nuxt (nuxi typecheck): `vue-tsc` 3.4.1 -> 3.4.2
+- Astro (astro check): `astro` 7.5.1 -> 7.5.2
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261215.1 -> 7.2.0-dev.20261216.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/49762862689)
+
 ## 2026-12-15
 
 - typescript-eslint: `typescript-eslint` 8.75.0 -> 8.76.0

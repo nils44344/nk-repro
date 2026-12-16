@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated": "2026-12-15",
- "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307",
- "run_id": "49571897307",
+ "generated": "2026-12-16",
+ "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689",
+ "run_id": "49762862689",
  "environment": {
   "runner": "ubuntu-latest",
   "image": "ubuntu26",
   "image_version": "20261129.15.1",
-  "os": "Linux 7.0.0-1020-azure",
+  "os": "Linux 7.0.0-1018-aws",
   "node": "v26.13.1",
   "npm": "11.20.0"
  },
@@ -18,7 +18,7 @@
   "latest": "7.0.2",
   "beta": "7.1.0-beta",
   "rc": "7.1.1-rc",
-  "next": "7.2.0-dev.20261215.1"
+  "next": "7.2.0-dev.20261216.1"
  },
  "columns": [
   {
@@ -43,7 +43,7 @@
    "id": "ts7next",
    "label": "TypeScript 7.2 nightly",
    "source": "dist-tag next",
-   "version": "7.2.0-dev.20261215.1"
+   "version": "7.2.0-dev.20261216.1"
   }
  ],
  "statuses": {
@@ -97,7 +97,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -117,9 +117,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1.1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "pass",
@@ -135,8 +135,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "pass",
@@ -152,25 +152,25 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "pass",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": null,
      "exception": null,
      "install": "npm install --force",
      "tail": [],
      "versions": {
-      "typescript": "7.2.0-dev.20261215.1"
+      "typescript": "7.2.0-dev.20261216.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -201,7 +201,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -222,8 +222,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "pass",
@@ -239,8 +239,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "pass",
@@ -256,12 +256,12 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "pass",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": null,
      "exception": null,
      "install": "npm install --force",
@@ -273,8 +273,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -305,7 +305,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -325,9 +325,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.5,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.6,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "pass",
@@ -342,9 +342,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.5,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.6,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "pass",
@@ -359,13 +359,13 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.5,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.6,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "pass",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": null,
      "exception": null,
      "install": "npm install --force",
@@ -376,9 +376,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.5,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.6,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -409,7 +409,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -430,8 +430,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 1,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "pass",
@@ -446,9 +446,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "pass",
@@ -463,13 +463,13 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "pass",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": null,
      "exception": null,
      "install": "npm install --force",
@@ -480,9 +480,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -513,7 +513,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -533,9 +533,9 @@
      "peer_range": ">=2.7",
      "peer_ok": true,
      "exit": 0,
-     "secs": 1,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1.2,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -554,8 +554,8 @@
      "peer_ok": true,
      "exit": 1,
      "secs": 0.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -574,12 +574,12 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "TypeError: Cannot read properties of undefined (reading 'fileExists')",
      "exception": null,
      "install": "npm install --force",
@@ -594,8 +594,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -626,7 +626,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -647,9 +647,9 @@
      "peer_range": ">=4.3 <7",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -664,7 +664,7 @@
       "Test Suites: 1 failed, 1 total",
       "Tests:       0 total",
       "Snapshots:   0 total",
-      "Time:        0.098 s",
+      "Time:        0.103 s",
       "Ran all test suites."
      ],
      "versions": {
@@ -674,9 +674,9 @@
      "peer_range": ">=4.3 <7",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.5,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -691,34 +691,7 @@
       "Test Suites: 1 failed, 1 total",
       "Tests:       0 total",
       "Snapshots:   0 total",
-      "Time:        0.095 s",
-      "Ran all test suites."
-     ],
-     "versions": {
-      "ts-jest": "29.4.15",
-      "jest": "30.5.2"
-     },
-     "peer_range": ">=4.3 <7",
-     "peer_ok": false,
-     "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
-    },
-    "ts7next": {
-     "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
-     "error": "The TypeScript compiler \"typescript\" (version 7.2.0-dev.20261215.1) does not expose the JavaScript compiler API required by ts-jest. To use TypeScript 7 for project type-checking, install it as \"@typescript/native\" and alias \"@typescript/typescript6\" as \"typescript\" for ts-jest.",
-     "exception": null,
-     "install": "npm install --force",
-     "tail": [
-      "FAIL test-jest/add.test.ts",
-      "● Test suite failed to run",
-      "The TypeScript compiler \"typescript\" (version 7.2.0-dev.20261215.1) does not expose the JavaScript compiler API required by ts-jest. To use TypeScript 7 for project type-checking, install it as \"@typescript/native\" and alias \"@typescript/typescript6\" as \"typescript\" for ts-jest.",
-      "Test Suites: 1 failed, 1 total",
-      "Tests:       0 total",
-      "Snapshots:   0 total",
-      "Time:        0.096 s",
+      "Time:        0.104 s",
       "Ran all test suites."
      ],
      "versions": {
@@ -729,8 +702,35 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.5,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
+    },
+    "ts7next": {
+     "status": "fail",
+     "ts": "7.2.0-dev.20261216.1",
+     "error": "The TypeScript compiler \"typescript\" (version 7.2.0-dev.20261216.1) does not expose the JavaScript compiler API required by ts-jest. To use TypeScript 7 for project type-checking, install it as \"@typescript/native\" and alias \"@typescript/typescript6\" as \"typescript\" for ts-jest.",
+     "exception": null,
+     "install": "npm install --force",
+     "tail": [
+      "FAIL test-jest/add.test.ts",
+      "● Test suite failed to run",
+      "The TypeScript compiler \"typescript\" (version 7.2.0-dev.20261216.1) does not expose the JavaScript compiler API required by ts-jest. To use TypeScript 7 for project type-checking, install it as \"@typescript/native\" and alias \"@typescript/typescript6\" as \"typescript\" for ts-jest.",
+      "Test Suites: 1 failed, 1 total",
+      "Tests:       0 total",
+      "Snapshots:   0 total",
+      "Time:        0.102 s",
+      "Ran all test suites."
+     ],
+     "versions": {
+      "ts-jest": "29.4.15",
+      "jest": "30.5.2"
+     },
+     "peer_range": ">=4.3 <7",
+     "peer_ok": false,
+     "exit": 1,
+     "secs": 0.5,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -761,7 +761,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -782,9 +782,9 @@
      "peer_range": ">=2.7",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "pass",
@@ -800,9 +800,9 @@
      "peer_range": ">=2.7",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "pass",
@@ -818,13 +818,13 @@
      "peer_range": ">=2.7",
      "peer_ok": false,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "pass",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": null,
      "exception": null,
      "install": "npm install --force",
@@ -836,9 +836,9 @@
      "peer_range": ">=2.7",
      "peer_ok": false,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -869,7 +869,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -890,9 +890,9 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.8,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -915,9 +915,9 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": false,
      "exit": 2,
-     "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -940,13 +940,13 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": false,
      "exit": 2,
-     "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "typescript-eslint does not support TS 7.0.",
      "exception": "Error: typescript-eslint does not support TS 7.0.",
      "install": "npm install --force",
@@ -966,8 +966,8 @@
      "peer_ok": false,
      "exit": 2,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -998,7 +998,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -1019,9 +1019,9 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 1.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1044,9 +1044,9 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": false,
      "exit": 2,
-     "secs": 0.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.3,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1069,13 +1069,13 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": false,
      "exit": 2,
-     "secs": 0.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.3,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "typescript-eslint does not support TS 7.0.",
      "exception": "Error: typescript-eslint does not support TS 7.0.",
      "install": "npm install --force",
@@ -1095,8 +1095,8 @@
      "peer_ok": false,
      "exit": 2,
      "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1127,7 +1127,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -1147,9 +1147,9 @@
      "peer_range": "5.0.x || 5.1.x || 5.2.x || 5.3.x || 5.4.x || 5.5.x || 5.6.x || 5.7.x || 5.8.x || 5.9.x || 6.0.x",
      "peer_ok": true,
      "exit": 0,
-     "secs": 1.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1.3,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1167,9 +1167,9 @@
      "peer_range": "5.0.x || 5.1.x || 5.2.x || 5.3.x || 5.4.x || 5.5.x || 5.6.x || 5.7.x || 5.8.x || 5.9.x || 6.0.x",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1187,13 +1187,13 @@
      "peer_range": "5.0.x || 5.1.x || 5.2.x || 5.3.x || 5.4.x || 5.5.x || 5.6.x || 5.7.x || 5.8.x || 5.9.x || 6.0.x",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')",
      "exception": null,
      "install": "npm install --force",
@@ -1207,9 +1207,9 @@
      "peer_range": "5.0.x || 5.1.x || 5.2.x || 5.3.x || 5.4.x || 5.5.x || 5.6.x || 5.7.x || 5.8.x || 5.9.x || 6.0.x",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1240,7 +1240,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=4.3 <7\" from ts-jest@29.4.15",
      "method": "npm install --force"
@@ -1261,9 +1261,9 @@
      "peer_range": "*",
      "peer_ok": true,
      "exit": 0,
-     "secs": 1.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1.6,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1277,7 +1277,7 @@
       "ERROR in ./src/index.ts",
       "Module build failed (from ./node_modules/ts-loader/index.js):",
       "TypeError: Cannot read properties of undefined (reading 'fileExists')",
-      "webpack 5.113.0 compiled with 1 error in 155 ms"
+      "webpack 5.113.0 compiled with 1 error in 166 ms"
      ],
      "versions": {
       "ts-loader": "9.6.2",
@@ -1286,9 +1286,9 @@
      "peer_range": "*",
      "peer_ok": true,
      "exit": 1,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1302,7 +1302,7 @@
       "ERROR in ./src/index.ts",
       "Module build failed (from ./node_modules/ts-loader/index.js):",
       "TypeError: Cannot read properties of undefined (reading 'fileExists')",
-      "webpack 5.113.0 compiled with 1 error in 156 ms"
+      "webpack 5.113.0 compiled with 1 error in 170 ms"
      ],
      "versions": {
       "ts-loader": "9.6.2",
@@ -1311,13 +1311,13 @@
      "peer_range": "*",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "TypeError: Cannot read properties of undefined (reading 'fileExists')",
      "exception": null,
      "install": "npm install --force",
@@ -1327,7 +1327,7 @@
       "ERROR in ./src/index.ts",
       "Module build failed (from ./node_modules/ts-loader/index.js):",
       "TypeError: Cannot read properties of undefined (reading 'fileExists')",
-      "webpack 5.113.0 compiled with 1 error in 151 ms"
+      "webpack 5.113.0 compiled with 1 error in 170 ms"
      ],
      "versions": {
       "ts-loader": "9.6.2",
@@ -1336,9 +1336,9 @@
      "peer_range": "*",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.6,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1369,7 +1369,7 @@
      "method": "npm install"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "ok",
      "error": null,
      "method": "npm install"
@@ -1384,15 +1384,15 @@
      "install": "npm install",
      "tail": [],
      "versions": {
-      "next": "16.5.1",
+      "next": "16.5.2",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 2.9,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 3.1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "pass",
@@ -1402,15 +1402,15 @@
      "install": "npm install",
      "tail": [],
      "versions": {
-      "next": "16.5.1",
+      "next": "16.5.2",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 2.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 2.3,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "pass",
@@ -1420,33 +1420,33 @@
      "install": "npm install",
      "tail": [],
      "versions": {
-      "next": "16.5.1",
+      "next": "16.5.2",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
      "secs": 2.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "pass",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": null,
      "exception": null,
      "install": "npm install",
      "tail": [],
      "versions": {
-      "next": "16.5.1",
+      "next": "16.5.2",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 2.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 2.3,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1477,7 +1477,7 @@
      "method": "npm install"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "ok",
      "error": null,
      "method": "npm install"
@@ -1492,15 +1492,15 @@
      "install": "npm install",
      "tail": [],
      "versions": {
-      "next": "15.5.29",
+      "next": "15.5.31",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
      "secs": 9.5,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1510,7 +1510,7 @@
      "install": "npm install",
      "tail": [
       "⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache",
-      "▲ Next.js 15.5.29",
+      "▲ Next.js 15.5.31",
       "Creating an optimized production build ...",
       "✓ Compiled successfully in 2.3s",
       "Linting and checking validity of types ...",
@@ -1519,15 +1519,15 @@
       "Next.js build worker exited with code: 1 and signal: null"
      ],
      "versions": {
-      "next": "15.5.29",
+      "next": "15.5.31",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 4.1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1537,7 +1537,7 @@
      "install": "npm install",
      "tail": [
       "⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache",
-      "▲ Next.js 15.5.29",
+      "▲ Next.js 15.5.31",
       "Creating an optimized production build ...",
       "✓ Compiled successfully in 2.3s",
       "Linting and checking validity of types ...",
@@ -1546,42 +1546,42 @@
       "Next.js build worker exited with code: 1 and signal: null"
      ],
      "versions": {
-      "next": "15.5.29",
+      "next": "15.5.31",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 4.1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
-     "error": "TypeScript 7.2.0-dev.20261215.1 is not supported by this version of Next.js. The TypeScript 7 native compiler does not provide the JavaScript compiler API that Next.js requires. Install TypeScript 6 (e.g. npm install --save-dev typescript@^6) or upgrade to a Next.js v16.2.11 or later to get support for TypeScript 7.",
+     "ts": "7.2.0-dev.20261216.1",
+     "error": "TypeScript 7.2.0-dev.20261216.1 is not supported by this version of Next.js. The TypeScript 7 native compiler does not provide the JavaScript compiler API that Next.js requires. Install TypeScript 6 (e.g. npm install --save-dev typescript@^6) or upgrade to a Next.js v16.2.11 or later to get support for TypeScript 7.",
      "exception": null,
      "install": "npm install",
      "tail": [
       "⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache",
-      "▲ Next.js 15.5.29",
+      "▲ Next.js 15.5.31",
       "Creating an optimized production build ...",
-      "✓ Compiled successfully in 2.2s",
+      "✓ Compiled successfully in 2.3s",
       "Linting and checking validity of types ...",
       "Failed to compile.",
-      "TypeScript 7.2.0-dev.20261215.1 is not supported by this version of Next.js. The TypeScript 7 native compiler does not provide the JavaScript compiler API that Next.js requires. Install TypeScript 6 (e.g. npm install --save-dev typescript@^6) or upgrade to a Next.js v16.2.11 or later to get support",
+      "TypeScript 7.2.0-dev.20261216.1 is not supported by this version of Next.js. The TypeScript 7 native compiler does not provide the JavaScript compiler API that Next.js requires. Install TypeScript 6 (e.g. npm install --save-dev typescript@^6) or upgrade to a Next.js v16.2.11 or later to get support",
       "Next.js build worker exited with code: 1 and signal: null"
      ],
      "versions": {
-      "next": "15.5.29",
+      "next": "15.5.31",
       "react": "19.3.1"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 3.9,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 4.1,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1612,7 +1612,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\">=6.0 <6.1\" from @angular/build@22.3.1",
      "method": "npm install --force"
@@ -1634,9 +1634,9 @@
      "peer_range": ">=6.0 <6.1",
      "peer_ok": true,
      "exit": 0,
-     "secs": 2.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 2.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1647,7 +1647,7 @@
      "tail": [
       "❯ Building...",
       "✔ Building...",
-      "Application bundle generation failed. [0.172 seconds] - 2026-12-15T15:09:17.110Z",
+      "Application bundle generation failed. [0.161 seconds] - 2026-12-16T09:21:46.022Z",
       "✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]",
       "TypeError: Cannot read properties of undefined (reading 'Error')"
      ],
@@ -1660,8 +1660,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1672,7 +1672,7 @@
      "tail": [
       "❯ Building...",
       "✔ Building...",
-      "Application bundle generation failed. [0.176 seconds] - 2026-12-15T15:09:23.080Z",
+      "Application bundle generation failed. [0.167 seconds] - 2026-12-16T09:21:52.171Z",
       "✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]",
       "TypeError: Cannot read properties of undefined (reading 'Error')"
      ],
@@ -1685,19 +1685,19 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]",
      "exception": "TypeError: Cannot read properties of undefined (reading 'Error')",
      "install": "npm install --force",
      "tail": [
       "❯ Building...",
       "✔ Building...",
-      "Application bundle generation failed. [0.170 seconds] - 2026-12-15T15:09:29.017Z",
+      "Application bundle generation failed. [0.172 seconds] - 2026-12-16T09:21:58.269Z",
       "✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]",
       "TypeError: Cannot read properties of undefined (reading 'Error')"
      ],
@@ -1710,8 +1710,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1742,7 +1742,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\"^6.0.0\" from @nestjs/schematics@12.0.17",
      "method": "npm install --force"
@@ -1757,15 +1757,15 @@
      "install": "npm install",
      "tail": [],
      "versions": {
-      "@nestjs/core": "12.7.0",
+      "@nestjs/core": "12.7.1",
       "@nestjs/cli": "12.0.15"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
      "secs": 1.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1777,15 +1777,15 @@
       "Error  The installed TypeScript version (7.0.2) does not expose the programmatic compiler API that the Nest CLI requires. TypeScript 7.0 ships the \"tsc\" executable only; the compiler API is expected to return in 7.1. Please install TypeScript 6 (e.g. \"npm i -D typescript@^6\") until then."
      ],
      "versions": {
-      "@nestjs/core": "12.7.0",
+      "@nestjs/core": "12.7.1",
       "@nestjs/cli": "12.0.15"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
      "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1797,35 +1797,35 @@
       "Error  The installed TypeScript version (7.1.1-rc) does not expose the programmatic compiler API that the Nest CLI requires. TypeScript 7.0 ships the \"tsc\" executable only; the compiler API is expected to return in 7.1. Please install TypeScript 6 (e.g. \"npm i -D typescript@^6\") until then."
      ],
      "versions": {
-      "@nestjs/core": "12.7.0",
+      "@nestjs/core": "12.7.1",
       "@nestjs/cli": "12.0.15"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
      "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
-     "error": "Error  The installed TypeScript version (7.2.0-dev.20261215.1) does not expose the programmatic compiler API that the Nest CLI requires. TypeScript 7.0 ships the \"tsc\" executable only; the compiler API is expected to return in 7.1. Please install TypeScript 6 (e.g. \"npm i -D typescript@^6\") until then.",
+     "ts": "7.2.0-dev.20261216.1",
+     "error": "Error  The installed TypeScript version (7.2.0-dev.20261216.1) does not expose the programmatic compiler API that the Nest CLI requires. TypeScript 7.0 ships the \"tsc\" executable only; the compiler API is expected to return in 7.1. Please install TypeScript 6 (e.g. \"npm i -D typescript@^6\") until then.",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "Error  The installed TypeScript version (7.2.0-dev.20261215.1) does not expose the programmatic compiler API that the Nest CLI requires. TypeScript 7.0 ships the \"tsc\" executable only; the compiler API is expected to return in 7.1. Please install TypeScript 6 (e.g. \"npm i -D typescript@^6\") until th"
+      "Error  The installed TypeScript version (7.2.0-dev.20261216.1) does not expose the programmatic compiler API that the Nest CLI requires. TypeScript 7.0 ships the \"tsc\" executable only; the compiler API is expected to return in 7.1. Please install TypeScript 6 (e.g. \"npm i -D typescript@^6\") until th"
      ],
      "versions": {
-      "@nestjs/core": "12.7.0",
+      "@nestjs/core": "12.7.1",
       "@nestjs/cli": "12.0.15"
      },
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
      "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1852,13 +1852,13 @@
     "ts7pre": {
      "ts": "7.1.1-rc",
      "strict": "refused",
-     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.1",
+     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.2",
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
-     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.1",
+     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.2",
      "method": "npm install --force"
     }
    },
@@ -1872,14 +1872,14 @@
      "tail": [],
      "versions": {
       "vue": "3.5.47",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 1.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.9,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -1895,14 +1895,14 @@
      ],
      "versions": {
       "vue": "3.5.47",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.2,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -1918,18 +1918,18 @@
      ],
      "versions": {
       "vue": "3.5.47",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.2,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by \"exports\" in ./vue/ts7next/node_modules/typescript/package.json",
      "exception": null,
      "install": "npm install --force",
@@ -1941,14 +1941,14 @@
      ],
      "versions": {
       "vue": "3.5.47",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.2,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -1975,13 +1975,13 @@
     "ts7pre": {
      "ts": "7.1.1-rc",
      "strict": "refused",
-     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.1",
+     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.2",
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
-     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.1",
+     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.2",
      "method": "npm install --force"
     }
    },
@@ -1995,14 +1995,14 @@
      "tail": [],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 3.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 2.2,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -2018,14 +2018,14 @@
      ],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 1,
-     "secs": 1.1,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -2041,18 +2041,18 @@
      ],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 1.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by \"exports\" in ./nuxt/ts7next/node_modules/typescript/package.json",
      "exception": null,
      "install": "npm install --force",
@@ -2064,14 +2064,14 @@
      ],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.1"
+      "vue-tsc": "3.4.2"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 1.1,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -2102,7 +2102,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\"^5.0.0 || ^6.0.0 || ^7.1.0\" from svelte-check@4.8.1",
      "method": "npm install --force"
@@ -2123,9 +2123,9 @@
      "peer_range": "^5.0.0 || ^6.0.0 || ^7.1.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 2.1,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 1.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
@@ -2146,9 +2146,9 @@
      "peer_range": "^5.0.0 || ^6.0.0 || ^7.1.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.3,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
@@ -2171,18 +2171,18 @@
      "peer_range": "^5.0.0 || ^6.0.0 || ^7.1.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 1.3,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.8,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "error": "SvelteCheckTs7Error: No Svelte file is part of the TypeScript program of ./svelte/ts7next/tsconfig.json, and it doesn't have a \"contentMappers\" entry, so TypeScript 7 doesn't check Svelte files. Either",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "svelte-check: experimental TypeScript 7 support, with TypeScript 7.2.0-dev.20261215.1 (typescript)",
+      "svelte-check: experimental TypeScript 7 support, with TypeScript 7.2.0-dev.20261216.1 (typescript)",
       "SvelteCheckTs7Error: No Svelte file is part of the TypeScript program of ./svelte/ts7next/tsconfig.json, and it doesn't have a \"contentMappers\" entry, so TypeScript 7 doesn't check Svelte files. Either",
       "- add this to the tsconfig that includes your Svelte files (top level, next to \"compilerOptions\"):",
       "\"contentMappers\": [{ \"package\": \"@sveltejs/ts-content-mapper\" }]",
@@ -2196,9 +2196,9 @@
      "peer_range": "^5.0.0 || ^6.0.0 || ^7.1.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 1.1,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.7,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   },
@@ -2229,7 +2229,7 @@
      "method": "npm install --force"
     },
     "ts7next": {
-     "ts": "7.2.0-dev.20261215.1",
+     "ts": "7.2.0-dev.20261216.1",
      "strict": "refused",
      "error": "peer typescript@\"^5.0.0 || ^6.0.0\" from @astrojs/check@0.9.12",
      "method": "npm install --force"
@@ -2244,81 +2244,81 @@
      "install": "npm install",
      "tail": [],
      "versions": {
-      "astro": "7.5.1",
+      "astro": "7.5.2",
       "@astrojs/check": "0.9.12"
      },
      "peer_range": "^5.0.0 || ^6.0.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 3.2,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 2.2,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7": {
      "status": "fail",
      "ts": "7.0.2",
-     "error": "15:10:38 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+     "error": "09:23:37 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "15:10:38 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+      "09:23:37 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
       "astro check will be deprecated in a future Astro release. Experimental support for type-checking Astro files with TypeScript 7.1+ is available through @astrojs/ts-content-mapper. See its README for setup instructions:",
       "https://github.com/withastro/astro/tree/main/packages/language-tools/ts-content-mapper#usage"
      ],
      "versions": {
-      "astro": "7.5.1",
+      "astro": "7.5.2",
       "@astrojs/check": "0.9.12"
      },
      "peer_range": "^5.0.0 || ^6.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7pre": {
      "status": "fail",
      "ts": "7.1.1-rc",
-     "error": "15:10:46 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+     "error": "09:23:41 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "15:10:46 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+      "09:23:41 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
       "astro check will be deprecated in a future Astro release. Experimental support for type-checking Astro files with TypeScript 7.1+ is available through @astrojs/ts-content-mapper. See its README for setup instructions:",
       "https://github.com/withastro/astro/tree/main/packages/language-tools/ts-content-mapper#usage"
      ],
      "versions": {
-      "astro": "7.5.1",
+      "astro": "7.5.2",
       "@astrojs/check": "0.9.12"
      },
      "peer_range": "^5.0.0 || ^6.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.5,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     },
     "ts7next": {
      "status": "fail",
-     "ts": "7.2.0-dev.20261215.1",
-     "error": "15:10:53 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+     "ts": "7.2.0-dev.20261216.1",
+     "error": "09:23:45 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "15:10:53 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+      "09:23:45 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
       "astro check will be deprecated in a future Astro release. Experimental support for type-checking Astro files with TypeScript 7.1+ is available through @astrojs/ts-content-mapper. See its README for setup instructions:",
       "https://github.com/withastro/astro/tree/main/packages/language-tools/ts-content-mapper#usage"
      ],
      "versions": {
-      "astro": "7.5.1",
+      "astro": "7.5.2",
       "@astrojs/check": "0.9.12"
      },
      "peer_range": "^5.0.0 || ^6.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.7,
-     "tested": "2026-12-15",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/49571897307"
+     "secs": 0.4,
+     "tested": "2026-12-16",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/49762862689"
     }
    }
   }
