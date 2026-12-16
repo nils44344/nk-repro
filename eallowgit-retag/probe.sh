@@ -10,7 +10,8 @@ echo '{"name":"dep","version":"2.0.0"}' > package.json && git commit -qam v2 && 
 DEP="$(pwd)"; command -v cygpath >/dev/null && DEP="$(cygpath -m "$DEP")"; case "$DEP" in /*) U="git+file://$DEP";; *) U="git+file:///$DEP";; esac; echo "dep url: $U"
 cd "$W/proj"
 export HOME="$W/home"; mkdir -p "$HOME"; export npm_config_userconfig="$W/empty-npmrc"; : > "$npm_config_userconfig"
-npm i -g "npm@$NPMV" --prefix "$W/npm" >/dev/null 2>&1; export PATH="$W/npm/bin:$W/npm:$PATH"
+npm i -g "npm@$NPMV" --prefix "$W/npm" >/dev/null 2>&1; NPMCLI="$(find "$W/npm" -path "*node_modules/npm/bin/npm-cli.js" | head -1)"; command -v cygpath >/dev/null && NPMCLI="$(cygpath -m "$NPMCLI")"
+npm() { node "$NPMCLI" "$@"; }
 echo "npm $(npm --version) node $(node --version)"
 for mode in root all; do
   echo "----- allow-git=$mode -----"
