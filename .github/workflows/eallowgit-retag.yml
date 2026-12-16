@@ -1,0 +1,25 @@
+name: eallowgit-retag
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - shell: bash
+        run: |
+          for v in 11.21.3 12.2.3; do
+            echo "=================== npm@$v on ${{ matrix.os }} ==================="
+            bash eallowgit-retag/probe.sh "$v"
+          done
