@@ -12,9 +12,10 @@ run "A: lock tailwindcss@4.3.2 + @tailwindcss/oxide-wasm32-wasi" npm install --p
 run "B: update to 4.3.3" npm install --package-lock-only --ignore-scripts --no-audit --no-fund tailwindcss@4.3.3 @tailwindcss/vite@4.3.3
 run "C: fresh dir, direct oxide wasm package" bash -c 'mkdir -p d && cd d && echo "{\"name\":\"d\",\"version\":\"1.0.0\"}" > package.json && npm install --package-lock-only --ignore-scripts --no-audit --no-fund @tailwindcss/oxide-wasm32-wasi@4.3.3'
 run "D: B with allow-remote=all" npm install --package-lock-only --ignore-scripts --no-audit --no-fund --allow-remote=all tailwindcss@4.3.3 @tailwindcss/vite@4.3.3
-run "E: B with allow-remote=root" npm install --package-lock-only --ignore-scripts --no-audit --no-fund --allow-remote=root tailwindcss@4.3.3 @tailwindcss/vite@4.3.3
+rm -rf node_modules package-lock.json
+run "E: lock-only 4.3.3 with allow-remote=root" npm install --package-lock-only --ignore-scripts --no-audit --no-fund --allow-remote=root tailwindcss@4.3.3 @tailwindcss/vite@4.3.3
 rm -rf node_modules package-lock.json
 run "F: full install (not lock-only), default" npm install --ignore-scripts --no-audit --no-fund tailwindcss@4.3.3 @tailwindcss/vite@4.3.3
 rm -rf node_modules package-lock.json
 run "G: full install, allow-remote=all" npm install --ignore-scripts --no-audit --no-fund --allow-remote=all tailwindcss@4.3.3 @tailwindcss/vite@4.3.3
-run "H: npm ci on that lock, default allow-remote" npm ci --ignore-scripts --no-audit --no-fund
+run "H0: lock written by npm 11 style (allow-remote=all), then npm ci default" bash -c "npm install --package-lock-only --ignore-scripts --no-audit --no-fund --allow-remote=all tailwindcss@4.3.3 @tailwindcss/vite@4.3.3 >/dev/null 2>&1; rm -rf node_modules; npm ci --ignore-scripts --no-audit --no-fund"
