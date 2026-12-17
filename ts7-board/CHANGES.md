@@ -4,6 +4,18 @@ One line each time a row changes status in a column, a tool ships a new version,
 
 ## 2026-12-17
 
+- Next.js (latest): `next` 16.5.2 -> 16.5.3
+- Angular (ng build): `@angular/core` 22.3.3 -> 22.3.4
+- Angular (ng build): `@angular/compiler-cli` 22.3.3 -> 22.3.4
+- Vue (vue-tsc): `vue-tsc` 3.4.2 -> 3.4.3
+- Nuxt (nuxi typecheck): `vue-tsc` 3.4.2 -> 3.4.3
+- Column TypeScript 7.1 (latest): TypeScript 7.0.2 -> 7.1.2
+- Column TypeScript 7.2 nightly: TypeScript 7.2.0-dev.20261216.1 -> 7.2.0-dev.20261217.1
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/50187637564)
+
+## 2026-12-17
+
 - Angular (ng build): `@angular/cli` 22.3.1 -> 22.3.2
 - NestJS (nest build): `@nestjs/core` 12.7.1 -> 12.7.2
 
