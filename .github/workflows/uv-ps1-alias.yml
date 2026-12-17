@@ -1,0 +1,9 @@
+name: uv-ps1-alias
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./uv-ps1-alias/probe.ps1
