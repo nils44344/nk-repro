@@ -2,6 +2,13 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-17
+
+- Angular (ng build): `@angular/cli` 22.3.1 -> 22.3.2
+- NestJS (nest build): `@nestjs/core` 12.7.1 -> 12.7.2
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/49952315976)
+
 ## 2026-12-16
 
 - Next.js (latest): `next` 16.5.1 -> 16.5.2
