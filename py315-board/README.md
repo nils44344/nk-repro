@@ -2,7 +2,7 @@
 
 Plain `pip install <package>` in a fresh venv, then `import`, for 504 PyPI packages on clean GitHub runners. Anything that is not a clean wheel install is repeated on Python 3.14 to show whether the problem is specific to 3.15. Re-run daily by [the workflow](../.github/workflows/py315-board.yml).
 
-Last run: 2026-12-17, [run log](https://github.com/nils44344/nk-repro/actions/runs/49951411826). Interpreters: macOS 3.15.2 (control 3.14.10); Linux 3.15.2 (control 3.14.10); Windows 3.15.2 (control 3.14.10).
+Last run: 2026-12-18, [run log](https://github.com/nils44344/nk-repro/actions/runs/50186197196). Interpreters: macOS 3.15.3 (control 3.14.11); Linux 3.15.3 (control 3.14.11); Windows 3.15.3 (control 3.14.11).
 
 | | Windows | Linux | macOS |
 |---|---:|---:|---:|
