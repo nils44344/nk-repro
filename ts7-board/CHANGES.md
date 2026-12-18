@@ -2,6 +2,18 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-18
+
+- **webpack + ts-loader** on TypeScript 6.0 (control) (6.0.3): pass -> **fail**: `Error: ts-loader needs TypeScript 7.1 or later; "typescript" is version 6.0.3. For earlier versions of TypeScript, use ts-loader 9.`
+- **webpack + ts-loader** on TypeScript 7.1 (latest) (7.1.2): fail -> **pass**
+- **webpack + ts-loader** on TypeScript 7.2 nightly (7.2.0-dev.20261217.1): fail -> **pass**
+- webpack + ts-loader: `ts-loader` 9.6.2 -> 10.0.0
+- webpack + ts-loader: `webpack` 5.113.0 -> 5.114.1
+- NestJS (nest build): `@nestjs/core` 12.7.2 -> 12.7.3
+- Vue (vue-tsc): `vue` 3.5.47 -> 3.5.48
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/50414110845)
+
 ## 2026-12-17
 
 - Next.js (latest): `next` 16.5.2 -> 16.5.3
