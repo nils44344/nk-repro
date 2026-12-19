@@ -2,7 +2,7 @@
 
 Plain `pip install <package>` in a fresh venv, then `import`, for 504 PyPI packages on clean GitHub runners. Anything that is not a clean wheel install is repeated on Python 3.14 to show whether the problem is specific to 3.15. Re-run daily by [the workflow](../.github/workflows/py315-board.yml).
 
-Last run: 2026-12-18, [run log](https://github.com/nils44344/nk-repro/actions/runs/50186197196). Interpreters: macOS 3.15.3 (control 3.14.11); Linux 3.15.3 (control 3.14.11); Windows 3.15.3 (control 3.14.11).
+Last run: 2026-12-19, [run log](https://github.com/nils44344/nk-repro/actions/runs/50413307964). Interpreters: macOS 3.15.2 (control 3.14.10); Linux 3.15.3 (control 3.14.11); Windows 3.15.3 (control 3.14.11).
 
 | | Windows | Linux | macOS |
 |---|---:|---:|---:|
@@ -30,7 +30,7 @@ pip found no 3.15 wheel for the listed packages and built them from source. The 
 | 319 | `lz4` | compiles from source: lz4 | compiles from source: lz4 | compiles from source: lz4 |
 | 390 | `psycopg2` | ready (2.9.13) | compiles from source: psycopg2 | build from source failed (psycopg2) |
 | 453 | `pyspark` | compiles from source: pyspark | compiles from source: pyspark | compiles from source: pyspark |
-| 486 | `ddtrace` | compiles from source: ddtrace | ready (4.17.3) | ready (4.17.3) |
+| 486 | `ddtrace` | compiles from source: ddtrace | ready (4.18.0) | ready (4.18.0) |
 
 ## Same result on 3.14
 
