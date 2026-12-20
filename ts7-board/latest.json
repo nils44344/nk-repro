@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-19",
- "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575",
- "run_id": "50554547575",
+ "generated": "2026-12-20",
+ "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895",
+ "run_id": "50697503895",
  "environment": {
   "runner": "ubuntu-latest",
   "image": "ubuntu26",
@@ -103,8 +103,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.8,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -120,8 +120,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -136,9 +136,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.2,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -184,8 +184,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -201,8 +201,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -218,8 +218,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -265,8 +265,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -282,8 +282,8 @@
      "peer_ok": null,
      "exit": 0,
      "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -298,9 +298,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.4,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -345,9 +345,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.8,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -362,9 +362,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.8,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -379,9 +379,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.8,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -427,8 +427,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 1,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -447,8 +447,8 @@
      "peer_ok": true,
      "exit": 1,
      "secs": 0.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -467,8 +467,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -515,8 +515,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 0.6,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -531,7 +531,7 @@
       "Test Suites: 1 failed, 1 total",
       "Tests:       0 total",
       "Snapshots:   0 total",
-      "Time:        0.093 s",
+      "Time:        0.08 s",
       "Ran all test suites."
      ],
      "versions": {
@@ -541,9 +541,9 @@
      "peer_range": ">=4.3 <7",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.4,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.5,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -558,7 +558,7 @@
       "Test Suites: 1 failed, 1 total",
       "Tests:       0 total",
       "Snapshots:   0 total",
-      "Time:        0.094 s",
+      "Time:        0.08 s",
       "Ran all test suites."
      ],
      "versions": {
@@ -569,8 +569,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.4,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -617,8 +617,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 0.6,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -634,9 +634,9 @@
      "peer_range": ">=2.7",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.5,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -652,9 +652,9 @@
      "peer_range": ">=2.7",
      "peer_ok": false,
      "exit": 0,
-     "secs": 0.6,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.5,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -700,9 +700,9 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.7,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.6,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -726,8 +726,8 @@
      "peer_ok": false,
      "exit": 2,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -751,8 +751,8 @@
      "peer_ok": false,
      "exit": 2,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -799,8 +799,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 1.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -823,9 +823,9 @@
      "peer_range": ">=4.8.4 <6.1.0",
      "peer_ok": false,
      "exit": 2,
-     "secs": 0.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.3,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -849,8 +849,8 @@
      "peer_ok": false,
      "exit": 2,
      "secs": 0.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -896,8 +896,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 1.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -916,8 +916,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -936,8 +936,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -983,7 +983,7 @@
       "- ./tools/ts6/node_modules/webpack/lib/Compiler.js",
       "- ./tools/ts6/node_modules/webpack/lib/webpack.js",
       "- ./tools/ts6/node_modules/webpack/lib/index.js",
-      "webpack 5.114.1 compiled with 1 error in 235 ms"
+      "webpack 5.114.1 compiled with 1 error in 218 ms"
      ],
      "versions": {
       "ts-loader": "10.0.0",
@@ -993,8 +993,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.7,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -1011,8 +1011,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 0.8,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -1028,9 +1028,9 @@
      "peer_range": ">=7.1.2 || >=7.2.0-0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 0.8,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.9,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1076,9 +1076,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 3.4,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 4.8,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "pass",
@@ -1094,9 +1094,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 2.6,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 3.1,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "pass",
@@ -1112,9 +1112,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 2.4,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 3.1,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1160,9 +1160,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 10.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 13.6,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -1174,7 +1174,7 @@
       "⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache",
       "▲ Next.js 15.5.31",
       "Creating an optimized production build ...",
-      "✓ Compiled successfully in 2.4s",
+      "✓ Compiled successfully in 3.1s",
       "Linting and checking validity of types ...",
       "Failed to compile.",
       "TypeScript 7.1.2 is not supported by this version of Next.js. The TypeScript 7 native compiler does not provide the JavaScript compiler API that Next.js requires. Install TypeScript 6 (e.g. npm install --save-dev typescript@^6) or upgrade to a Next.js v16.2.11 or later to get support for TypeScript",
@@ -1187,9 +1187,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 4.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 5.5,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -1201,7 +1201,7 @@
       "⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache",
       "▲ Next.js 15.5.31",
       "Creating an optimized production build ...",
-      "✓ Compiled successfully in 2.4s",
+      "✓ Compiled successfully in 3.1s",
       "Linting and checking validity of types ...",
       "Failed to compile.",
       "TypeScript 7.2.0-dev.20261217.1 is not supported by this version of Next.js. The TypeScript 7 native compiler does not provide the JavaScript compiler API that Next.js requires. Install TypeScript 6 (e.g. npm install --save-dev typescript@^6) or upgrade to a Next.js v16.2.11 or later to get support",
@@ -1214,9 +1214,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 4.2,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 5.5,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1263,9 +1263,9 @@
      "peer_range": ">=6.0 <6.1",
      "peer_ok": true,
      "exit": 0,
-     "secs": 2.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 2.4,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -1276,7 +1276,7 @@
      "tail": [
       "❯ Building...",
       "✔ Building...",
-      "Application bundle generation failed. [0.229 seconds] - 2026-12-19T23:36:30.445Z",
+      "Application bundle generation failed. [0.167 seconds] - 2026-12-20T23:56:15.209Z",
       "✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]",
       "TypeError: Cannot read properties of undefined (reading 'Error')"
      ],
@@ -1288,9 +1288,9 @@
      "peer_range": ">=6.0 <6.1",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.8,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -1301,7 +1301,7 @@
      "tail": [
       "❯ Building...",
       "✔ Building...",
-      "Application bundle generation failed. [0.232 seconds] - 2026-12-19T23:36:39.002Z",
+      "Application bundle generation failed. [0.172 seconds] - 2026-12-20T23:56:22.774Z",
       "✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]",
       "TypeError: Cannot read properties of undefined (reading 'Error')"
      ],
@@ -1313,9 +1313,9 @@
      "peer_range": ">=6.0 <6.1",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.7,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1361,9 +1361,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 0,
-     "secs": 1.8,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 1.6,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -1381,9 +1381,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.4,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -1401,9 +1401,9 @@
      "peer_range": null,
      "peer_ok": null,
      "exit": 1,
-     "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.4,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1430,7 +1430,7 @@
     "ts7next": {
      "ts": "7.2.0-dev.20261217.1",
      "strict": "refused",
-     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.3",
+     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.4",
      "method": "npm install --force"
     }
    },
@@ -1444,14 +1444,14 @@
      "tail": [],
      "versions": {
       "vue": "3.5.48",
-      "vue-tsc": "3.4.3"
+      "vue-tsc": "3.4.4"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 0,
      "secs": 1.1,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -1467,14 +1467,14 @@
      ],
      "versions": {
       "vue": "3.5.48",
-      "vue-tsc": "3.4.3"
+      "vue-tsc": "3.4.4"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 1,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -1490,14 +1490,14 @@
      ],
      "versions": {
       "vue": "3.5.48",
-      "vue-tsc": "3.4.3"
+      "vue-tsc": "3.4.4"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": false,
      "exit": 1,
      "secs": 0.3,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1524,7 +1524,7 @@
     "ts7next": {
      "ts": "7.2.0-dev.20261217.1",
      "strict": "refused",
-     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.3",
+     "error": "peer typescript@\">=5.0.0\" from vue-tsc@3.4.4",
      "method": "npm install --force"
     }
    },
@@ -1538,14 +1538,14 @@
      "tail": [],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.3"
+      "vue-tsc": "3.4.4"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 2.8,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 2.6,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -1561,14 +1561,14 @@
      ],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.3"
+      "vue-tsc": "3.4.4"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": true,
      "exit": 1,
      "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -1584,14 +1584,14 @@
      ],
      "versions": {
       "nuxt": "4.7.1",
-      "vue-tsc": "3.4.3"
+      "vue-tsc": "3.4.4"
      },
      "peer_range": ">=5.0.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 1.4,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.9,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1638,8 +1638,8 @@
      "peer_ok": true,
      "exit": 0,
      "secs": 1.7,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
@@ -1662,9 +1662,9 @@
      "peer_range": "^5.0.0 || ^6.0.0 || ^7.1.0",
      "peer_ok": true,
      "exit": 1,
-     "secs": 1,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 0.9,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
@@ -1687,9 +1687,9 @@
      "peer_range": "^5.0.0 || ^6.0.0 || ^7.1.0",
      "peer_ok": false,
      "exit": 1,
-     "secs": 0.9,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 1.1,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   },
@@ -1735,18 +1735,18 @@
      "peer_range": "^5.0.0 || ^6.0.0",
      "peer_ok": true,
      "exit": 0,
-     "secs": 2.7,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "secs": 2.5,
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7": {
      "status": "fail",
      "ts": "7.1.2",
-     "error": "23:37:17 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+     "error": "23:57:02 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "23:37:17 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+      "23:57:02 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
       "astro check will be deprecated in a future Astro release. Experimental support for type-checking Astro files with TypeScript 7.1+ is available through @astrojs/ts-content-mapper. See its README for setup instructions:",
       "https://github.com/withastro/astro/tree/main/packages/language-tools/ts-content-mapper#usage"
      ],
@@ -1758,17 +1758,17 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     },
     "ts7next": {
      "status": "fail",
      "ts": "7.2.0-dev.20261217.1",
-     "error": "23:37:23 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+     "error": "23:57:08 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
      "exception": null,
      "install": "npm install --force",
      "tail": [
-      "23:37:23 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
+      "23:57:08 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead.",
       "astro check will be deprecated in a future Astro release. Experimental support for type-checking Astro files with TypeScript 7.1+ is available through @astrojs/ts-content-mapper. See its README for setup instructions:",
       "https://github.com/withastro/astro/tree/main/packages/language-tools/ts-content-mapper#usage"
      ],
@@ -1780,8 +1780,8 @@
      "peer_ok": false,
      "exit": 1,
      "secs": 0.5,
-     "tested": "2026-12-19",
-     "run": "https://github.com/nils44344/nk-repro/actions/runs/50554547575"
+     "tested": "2026-12-20",
+     "run": "https://github.com/nils44344/nk-repro/actions/runs/50697503895"
     }
    }
   }

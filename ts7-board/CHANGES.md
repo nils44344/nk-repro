@@ -2,6 +2,13 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-20
+
+- Vue (vue-tsc): `vue-tsc` 3.4.3 -> 3.4.4
+- Nuxt (nuxi typecheck): `vue-tsc` 3.4.3 -> 3.4.4
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/50697503895)
+
 ## 2026-12-18
 
 - **webpack + ts-loader** on TypeScript 6.0 (control) (6.0.3): pass -> **fail**: `Error: ts-loader needs TypeScript 7.1 or later; "typescript" is version 6.0.3. For earlier versions of TypeScript, use ts-loader 9.`
