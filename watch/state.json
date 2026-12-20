@@ -19,7 +19,7 @@
   "node:lts": "v26.15.1 (Lithium)",
   "npm:@angular/cli@latest": "22.3.2",
   "npm:nuxt@latest": "4.7.1",
-  "npm:@swc/core@latest": "1.16.31",
+  "npm:@swc/core@latest": "1.16.32",
   "npm:create-react-router@latest": "8.5.5",
   "npm:@docusaurus/core@latest": "3.10.2",
   "npm:create-cloudflare@latest": "2.76.3",
