@@ -1,7 +1,7 @@
 {
   "post": "bun-error-cannot-find-module",
   "os": "Linux",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "versions": {
     "bun": "1.5.0"
   },
@@ -9,7 +9,7 @@
     {
       "name": "Undeclared workspace package: \"Cannot find module\" on a fresh install",
       "ok": true,
-      "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-GTuBbq/apps/web/index.ts' Bun v1.5.0 (Linux x64)"
+      "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-o0jkgo/apps/web/index.ts' Bun v1.5.0 (Linux x64)"
     },
     {
       "name": "Fix: bun add @mono/ui@workspace:* makes it load",
@@ -19,7 +19,7 @@
     {
       "name": "bun test ignores Jest moduleNameMapper",
       "ok": true,
-      "evidence": "bun test v1.5.0 (9749a871a) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-7V3cJu/tests/alias.test.ts' ------------------------------- ::endgroup:: 0 pass 1 fail 1 error Ran 1 test across 1 file."
+      "evidence": "bun test v1.5.0 (9749a871a) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-1I2lM7/tests/alias.test.ts' ------------------------------- ::endgroup:: 0 pass 1 fail 1 error Ran 1 test across 1 file."
     },
     {
       "name": "Fix: tsconfig paths makes bun test pass",
@@ -34,7 +34,7 @@
     {
       "name": "Project with node_modules, no React: \"Cannot find module react/jsx-dev-runtime\"",
       "ok": true,
-      "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-b5F0tB/index.tsx' Bun v1.5.0 (Linux x64)"
+      "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-nsyZnS/index.tsx' Bun v1.5.0 (Linux x64)"
     },
     {
       "name": "Linux: bun --bun run runs scripts in Bun",
@@ -44,7 +44,7 @@
     {
       "name": "Linux: wrong-case import fails (ENOENT reading ... utils.ts)",
       "ok": true,
-      "evidence": "error: Could not read \"/tmp/nk-case-MUuzIU/utils.ts\": No such file or directory (ENOENT) Bun v1.5.0 (Linux x64)"
+      "evidence": "error: Could not read \"/tmp/nk-case-SWi4Vo/utils.ts\": No such file or directory (ENOENT) Bun v1.5.0 (Linux x64)"
     }
   ],
   "allHold": true
