@@ -1,7 +1,7 @@
 {
   "post": "typescript-error-is-of-type-unknown-ts18046",
   "os": "Linux",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "versions": {
     "typescript": "7.1.2"
   },
