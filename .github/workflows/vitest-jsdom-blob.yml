@@ -1,0 +1,35 @@
+name: vitest-jsdom-blob
+on:
+  workflow_dispatch:
+  push:
+    paths: ['vitest-jsdom-blob/**', '.github/workflows/vitest-jsdom-blob.yml']
+jobs:
+  matrix:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: vitest-jsdom-blob
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: node version
+        run: node -v && npm -v
+      - name: matrix
+        run: |
+          for v in 3.2.7 4.1.12 5.1.2 beta; do
+            for j in 31.2.0 31.3.0; do
+              echo "=== vitest $v + jsdom $j ==="
+              bash run.sh "$v" "$j"
+            done
+          done
+      - name: what a fresh install gives today
+        run: |
+          echo "=== vitest latest + jsdom latest ==="
+          bash run.sh latest latest
