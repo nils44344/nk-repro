@@ -2,6 +2,19 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-22
+
+- ts-morph: `ts-morph` 28.0.0 -> 29.0.0
+- typescript-eslint: `typescript-eslint` 8.76.0 -> 8.77.0
+- typescript-eslint, type-aware: `typescript-eslint` 8.76.0 -> 8.77.0
+- webpack + ts-loader: `webpack` 5.114.1 -> 5.114.2
+- NestJS (nest build): `@nestjs/core` 12.7.3 -> 12.7.4
+- SvelteKit (svelte-check): `@sveltejs/kit` 3.5.3 -> 3.6.0
+- SvelteKit (svelte-check): `svelte-check` 4.8.1 -> 4.8.2
+- Astro (astro check): `astro` 7.5.2 -> 7.5.3
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/50953891960)
+
 ## 2026-12-20
 
 - Vue (vue-tsc): `vue-tsc` 3.4.3 -> 3.4.4
