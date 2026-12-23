@@ -1,5 +1,9 @@
 name: c3-retired
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        default: run.sh
 jobs:
   test:
     strategy:
@@ -15,5 +19,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: bash c3-retired/run.sh 2>&1
+      - run: bash c3-retired/${{ inputs.script || 'run.sh' }} 2>&1
         shell: bash
