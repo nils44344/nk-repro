@@ -21,7 +21,7 @@ jobs:
         shell: bash
         run: |
           node --version; npm --version
-          for v in 5.9.3 7.0.2 7.1.1-rc; do
+          for v in 5.9.3 7.0.2 7.1.2; do
             echo "=================== typescript@$v on ${{ matrix.os }} ==================="
             bash tsc-composite/probe.sh "$v"
           done
