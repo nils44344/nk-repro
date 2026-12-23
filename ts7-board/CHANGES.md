@@ -2,6 +2,15 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-23
+
+- ts-morph: `ts-morph` 29.0.0 -> 29.1.0
+- NestJS (nest build): `@nestjs/core` 12.7.4 -> 12.7.6
+- NestJS (nest build): `@nestjs/cli` 12.0.15 -> 12.1.0
+- SvelteKit (svelte-check): `@sveltejs/kit` 3.6.0 -> 3.7.0
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/51211857024)
+
 ## 2026-12-22
 
 - ts-morph: `ts-morph` 28.0.0 -> 29.0.0
