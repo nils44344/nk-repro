@@ -1,7 +1,7 @@
 {
   "npm:typescript@latest": "7.1.2",
   "npm:prisma@latest": "8.0.1",
-  "npm:vite@latest": "8.4.5",
+  "npm:vite@latest": "8.4.6",
   "npm:vite@beta": "8.4.0-beta.2",
   "npm:bun@latest": "1.5.0",
   "npm:openai@latest": "7.82.1",
@@ -11,7 +11,7 @@
   "npm:@google/genai@latest": "3.12.0",
   "npm:next@latest": "16.5.3",
   "npm:wrangler@latest": "4.177.0",
-  "npm:@anthropic-ai/claude-code@latest": "2.1.357",
+  "npm:@anthropic-ai/claude-code@latest": "2.1.358",
   "npm:@supabase/supabase-js@latest": "2.121.0",
   "npm:supabase@latest": "3.8.0",
   "npm:@prisma/client@latest": "7.10.1",
