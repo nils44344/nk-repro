@@ -9,22 +9,22 @@
     {
       "name": "Undeclared workspace package: \"Cannot find module\" on a fresh install",
       "ok": true,
-      "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-eM7RdZ/apps/web/index.ts' Bun v1.5.0 (Linux x64)"
+      "evidence": "error: Cannot find module '@mono/ui' from '/tmp/nk-ws-5POxIf/apps/web/index.ts' Bun v1.5.0 (Linux x64)"
     },
     {
       "name": "Fix: bun add @mono/ui@workspace:* makes it load",
       "ok": true,
-      "evidence": "bun add v1.5.0 (9749a871a) installed @mono/ui@workspace:packages/ui [15.00ms] done button Saved lockfile"
+      "evidence": "bun add v1.5.0 (9749a871a) installed @mono/ui@workspace:packages/ui [12.00ms] done button Saved lockfile"
     },
     {
       "name": "bun test ignores Jest moduleNameMapper",
       "ok": true,
-      "evidence": "bun test v1.5.0 (9749a871a) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-M6eIkG/tests/alias.test.ts' ------------------------------- ::endgroup:: 0 pass 1 fail 1 error Ran 1 test across 1 file."
+      "evidence": "bun test v1.5.0 (9749a871a) ::group::tests/alias.test.ts: # Unhandled error between tests ------------------------------- error: Cannot find module '~/lib/math' from '/tmp/nk-test-LnJIWH/tests/alias.test.ts' ------------------------------- ::endgroup:: 0 pass 1 fail 1 error Ran 1 test across 1 file."
     },
     {
       "name": "Fix: tsconfig paths makes bun test pass",
       "ok": true,
-      "evidence": "bun test v1.5.0 (9749a871a) ::group::tests/alias.test.ts: (pass) sum [0.09ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [2.00ms]"
+      "evidence": "bun test v1.5.0 (9749a871a) ::group::tests/alias.test.ts: (pass) sum [0.06ms] ::endgroup:: 1 pass 0 fail 1 expect() calls Ran 1 test across 1 file. [2.00ms]"
     },
     {
       "name": "No node_modules anywhere: Bun auto-installs React and the JSX runs",
@@ -34,7 +34,7 @@
     {
       "name": "Project with node_modules, no React: \"Cannot find module react/jsx-dev-runtime\"",
       "ok": true,
-      "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-NUi3Lf/index.tsx' Bun v1.5.0 (Linux x64)"
+      "evidence": "error: Cannot find module 'react/jsx-dev-runtime' from '/tmp/nk-jsx-proj-Ix4kNm/index.tsx' Bun v1.5.0 (Linux x64)"
     },
     {
       "name": "Linux: bun --bun run runs scripts in Bun",
@@ -44,7 +44,7 @@
     {
       "name": "Linux: wrong-case import fails (ENOENT reading ... utils.ts)",
       "ok": true,
-      "evidence": "error: Could not read \"/tmp/nk-case-gKM6a1/utils.ts\": No such file or directory (ENOENT) Bun v1.5.0 (Linux x64)"
+      "evidence": "error: Could not read \"/tmp/nk-case-504Pgd/utils.ts\": No such file or directory (ENOENT) Bun v1.5.0 (Linux x64)"
     }
   ],
   "allHold": true
