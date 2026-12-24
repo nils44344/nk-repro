@@ -2,7 +2,7 @@
   "npm:typescript@latest": "7.1.2",
   "npm:prisma@latest": "8.0.1",
   "npm:vite@latest": "8.4.6",
-  "npm:vite@beta": "8.4.0-beta.2",
+  "npm:vite@beta": "8.5.0-beta.0",
   "npm:bun@latest": "1.5.0",
   "npm:openai@latest": "7.82.1",
   "npm:npm@latest": "12.2.3",
