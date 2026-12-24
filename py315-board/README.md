@@ -2,7 +2,7 @@
 
 Plain `pip install <package>` in a fresh venv, then `import`, for 504 PyPI packages on clean GitHub runners. Anything that is not a clean wheel install is repeated on Python 3.14 to show whether the problem is specific to 3.15. Re-run daily by [the workflow](../.github/workflows/py315-board.yml).
 
-Last run: 2026-12-23, [run log](https://github.com/nils44344/nk-repro/actions/runs/51210357927). Interpreters: macOS 3.15.3 (control 3.14.11); Linux 3.15.3 (control 3.14.11); Windows 3.15.3 (control 3.14.11).
+Last run: 2026-12-24, [run log](https://github.com/nils44344/nk-repro/actions/runs/51475072038). Interpreters: macOS 3.15.3 (control 3.14.11); Linux 3.15.3 (control 3.14.11); Windows 3.15.3 (control 3.14.11).
 
 | | Windows | Linux | macOS |
 |---|---:|---:|---:|
@@ -41,7 +41,7 @@ Not a 3.15 problem: the package does not support that operating system, needs a 
 | 105 | `soupsieve` | import needs the module bs4, which this package does not install | import needs the module bs4, which this package does not install | import needs the module bs4, which this package does not install |
 | 120 | `uvloop` | build from source failed (uvloop) | ready (0.24.0) | ready (0.24.0) |
 | 168 | `httpx-sse` | import needs the module httpx, which this package does not install | import needs the module httpx, which this package does not install | import needs the module httpx, which this package does not install |
-| 170 | `psycopg` | ready (3.3.10) | ready (3.3.10) | import failed |
+| 170 | `psycopg` | ready (3.3.11) | ready (3.3.11) | import failed |
 | 181 | `psycopg-binary` | import failed | import failed | import failed |
 | 234 | `ptyprocess` | import needs the module fcntl, which this package does not install | ready (0.7.0) | ready (0.7.0) |
 | 246 | `opentelemetry-util-http` | import failed | import failed | import failed |
