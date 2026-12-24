@@ -8,8 +8,8 @@
   },
   "checks": [
     {
-      "name": "npm \"latest\" for prisma is still a Prisma 8 release candidate",
-      "ok": false,
+      "name": "npm \"latest\" for prisma is Prisma 8 (stable since 8.0.1)",
+      "ok": true,
       "evidence": "8.0.1"
     },
     {
@@ -28,5 +28,5 @@
       "evidence": "✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 22ms Prisma schema loaded from prisma/schema.prisma."
     }
   ],
-  "allHold": false
+  "allHold": true
 }
