@@ -6,6 +6,7 @@ const gen = (extra = '') => `generator client {\n  provider = "prisma-client"\n 
 const M = (body, rest = '') => `model Item {\n  id   Int    @id @default(autoincrement())\n  name String\n${body}}\n${rest}`;
 const cases = {
   'baseline': [M('')],
+  'FIX: GIN index without ops': [M('  tags Json\n  @@index([tags], type: Gin)\n')],
   'partial unique (where)': [M('  deleted Boolean @default(false)\n  @@unique([name], where: { deleted: false })\n'), '  previewFeatures = ["partialIndexes"]\n'],
   'partial index (raw where)': [M('  deleted Boolean @default(false)\n  @@index([name], where: raw("deleted = false"))\n'), '  previewFeatures = ["partialIndexes"]\n'],
   '@@index with type: Hash': [M('  @@index([name], type: Hash)\n')],
@@ -51,3 +52,23 @@ for (const [name, [models, genX = '', dsX = '']] of Object.entries(cases)) {
   console.log(`RESULT | ${name} | exit=${r.code} | ${[...new Set(codes.map((m) => m[1]))].join(' ')}`);
   if (r.code !== 0 || codes.length) console.log(r.out.replace(/\x1b\[[0-9;]*m/g, '').split('\n').filter((l) => l.trim()).slice(0, 14).map((l) => '    ' + l).join('\n'));
 }
+
+// Native Prisma 8 schema: can it declare the partial indexes prisma7Schema rejects?
+writeFileSync('prisma/contract.prisma', `// use prisma-8
+
+model Item {
+  id      Int     @id @default(autoincrement())
+  name    String
+  deleted Boolean @default(false)
+
+  @@index([name], unique: true, where: sql\`deleted = false\`)
+}
+`);
+writeFileSync('prisma.config.ts', `import { definePrismaConfig } from "prisma/config";
+import { defineConfig as ormConfig } from "@prisma/orm-postgres/config";
+
+export default definePrismaConfig({ orm: ormConfig({ contract: "prisma/contract.prisma" }) });
+`);
+const n = sh('npx prisma contract emit');
+console.log(`RESULT | native contract.prisma partial unique index | exit=${n.code}`);
+console.log(n.out.replace(/\x1b\[[0-9;]*m/g, '').split('\n').filter((l) => l.trim()).slice(-8).map((l) => '    ' + l).join('\n'));
