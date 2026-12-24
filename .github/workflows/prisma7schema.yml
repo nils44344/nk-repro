@@ -1,0 +1,21 @@
+name: prisma7schema
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          mkdir $RUNNER_TEMP/p && cp prisma7schema/run.mjs $RUNNER_TEMP/p/ && cd $RUNNER_TEMP/p
+          npm init -y >/dev/null && npm pkg set type=module
+          npm i -D prisma@8.0.1 typescript --no-audit --no-fund --loglevel=error
+          npm i @prisma/orm-postgres@8.0.1 --no-audit --no-fund --loglevel=error
+          node run.mjs
