@@ -1,0 +1,23 @@
+name: pywrangler-init
+on: workflow_dispatch
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: astral-sh/setup-uv@v6
+      - name: pywrangler init as documented
+        run: |
+          mkdir a && cd a
+          set +e; timeout 300 uvx --from workers-py pywrangler init </dev/null; echo "exit=$?"; find . -maxdepth 3 -type f | grep -v node_modules | head -20
+      - name: create-cloudflare 2.x with lang=python
+        run: |
+          mkdir b && cd b
+          set +e; CI=true timeout 300 npx --yes create-cloudflare@2 my-worker --type=hello-world --lang=python --no-deploy --no-git --no-agents </dev/null; echo "exit=$?"; find . -maxdepth 3 -type f | grep -v node_modules | head -30
+          cd my-worker 2>/dev/null && cat pyproject.toml wrangler.jsonc
