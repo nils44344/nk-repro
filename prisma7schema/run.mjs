@@ -56,6 +56,11 @@ for (const [name, [models, genX = '', dsX = '']] of Object.entries(cases)) {
 // Native Prisma 8 schema: can it declare the partial indexes prisma7Schema rejects?
 writeFileSync('prisma/contract.prisma', `// use prisma-8
 
+capabilities {
+  +postgres18
+  +postgresDriver
+}
+
 model Item {
   id      Int     @id @default(autoincrement())
   name    String
@@ -71,4 +76,5 @@ export default definePrismaConfig({ orm: ormConfig({ contract: "prisma/contract.
 `);
 const n = sh('npx prisma contract emit');
 console.log(`RESULT | native contract.prisma partial unique index | exit=${n.code}`);
+try { const c = JSON.parse(readFileSync('prisma/contract.json')); console.log('    contract.json has where clause:', JSON.stringify(c).includes('deleted = false')); } catch (e) { console.log('    no contract.json', e.code); }
 console.log(n.out.replace(/\x1b\[[0-9;]*m/g, '').split('\n').filter((l) => l.trim()).slice(-8).map((l) => '    ' + l).join('\n'));
