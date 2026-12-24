@@ -15,9 +15,9 @@ jobs:
       - name: pywrangler init as documented
         run: |
           mkdir a && cd a
-          set +e; timeout 300 uvx --from workers-py pywrangler init </dev/null; echo "exit=$?"; find . -maxdepth 3 -type f | grep -v node_modules | head -20
+          set +e; timeout 300 uvx --from workers-py pywrangler init </dev/null; echo "exit=$?"; find . -maxdepth 3 -type f | grep -v node_modules | head -20; true
       - name: create-cloudflare 2.x with lang=python
         run: |
           mkdir b && cd b
           set +e; CI=true timeout 300 npx --yes create-cloudflare@2 my-worker --type=hello-world --lang=python --no-deploy --no-git --no-agents </dev/null; echo "exit=$?"; find . -maxdepth 3 -type f | grep -v node_modules | head -30
-          cd my-worker 2>/dev/null && cat pyproject.toml wrangler.jsonc
+          cd my-worker 2>/dev/null && cat pyproject.toml wrangler.jsonc; true
