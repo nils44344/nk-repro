@@ -30,6 +30,8 @@ jobs:
         os: [windows-latest, ubuntu-latest, macos-latest]
         shard: [0, 1, 2, 3, 4, 5]
     runs-on: ${{ matrix.os }}
+    # GitHub often has no free macOS runner; do not fail the run (and mail) for that
+    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
