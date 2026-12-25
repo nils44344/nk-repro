@@ -2,7 +2,7 @@
 
 Every tool and framework that the blog's TypeScript 7 posts tested, re-tested daily on a clean GitHub runner: a minimal project per tool, installed on the newest TypeScript 6 (the control), then the same project on TypeScript 7 `latest`, the 7.x beta or rc, and the `next` nightly. Versions come from the npm dist-tags at run time. Re-run daily by [the workflow](../.github/workflows/ts7-board.yml).
 
-Last run: 2026-12-24, [run log](https://github.com/nils44344/nk-repro/actions/runs/51477533190). Runner: ubuntu-latest (ubuntu26 20261214.36.1), Node v26.15.0, npm 11.21.3.
+Last run: 2026-12-25, [run log](https://github.com/nils44344/nk-repro/actions/runs/51697217102). Runner: ubuntu-latest (ubuntu26 20261214.36.1), Node v26.15.0, npm 11.21.3.
 
 ## Columns
 
@@ -24,7 +24,7 @@ Last run: 2026-12-24, [run log](https://github.com/nils44344/nk-repro/actions/ru
 | **typescript-eslint**<br>typescript-eslint 8.77.0, eslint 10.17.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **typescript-eslint, type-aware**<br>typescript-eslint 8.77.0, eslint 10.17.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **TypeDoc**<br>typedoc 0.28.20 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'PropertyDeclaration')` |
-| **webpack + ts-loader**<br>ts-loader 10.0.0, webpack 5.114.2 | ❌ fail: `ERROR[ERR_WEBPACK_MODULE_BUILD] in ./src/index.ts` | ✅ pass | ✅ pass |
+| **webpack + ts-loader**<br>ts-loader 10.0.0, webpack 5.114.3 | ❌ fail: `ERROR[ERR_WEBPACK_MODULE_BUILD] in ./src/index.ts` | ✅ pass | ✅ pass |
 | **Next.js (latest)**<br>next 16.5.3, react 19.3.1 | ✅ pass | ✅ pass | ✅ pass |
 | **Next.js 15**<br>next 15.5.31, react 19.3.1 | ✅ pass | ❌ fail: `TypeScript 7.1.2 is not supported by this version of Next.js. The TypeScript 7 native comp…` | ❌ fail: `TypeScript 7.2.0-dev.20261217.1 is not supported by this version of Next.js. The TypeScrip…` |
 | **Angular (ng build)**<br>@angular/core 22.3.4, @angular/cli 22.3.2 | ✅ pass | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` |
@@ -32,7 +32,7 @@ Last run: 2026-12-24, [run log](https://github.com/nils44344/nk-repro/actions/ru
 | **Vue (vue-tsc)**<br>vue 3.5.48, vue-tsc 3.4.4 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
 | **Nuxt (nuxi typecheck)**<br>nuxt 4.7.1, vue-tsc 3.4.4 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
 | **SvelteKit (svelte-check)**<br>@sveltejs/kit 3.7.0, svelte-check 4.8.2 | ✅ pass | ❌ fail: `SvelteCheckTs7Error: No Svelte file is part of the TypeScript program of ./svelte/ts7/tsco…` | ❌ fail: `SvelteCheckTs7Error: No Svelte file is part of the TypeScript program of ./svelte/ts7next/…` |
-| **Astro (astro check)**<br>astro 7.5.3, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `00:57:16 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `00:57:24 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
+| **Astro (astro check)**<br>astro 7.5.3, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `00:53:43 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `00:53:48 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
 
 | Totals | 18 pass, 1 fail | 7 pass, 12 fail | 7 pass, 12 fail |
 
