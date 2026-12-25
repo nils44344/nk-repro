@@ -1,0 +1,20 @@
+name: p8-orm-init
+on: workflow_dispatch
+jobs:
+  test:
+    strategy: { fail-fast: false, matrix: { os: [ubuntu-latest, windows-latest] } }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: oven-sh/setup-bun@v2
+      - name: npm single package
+        run: |
+          mkdir a && cd a && npm init -y >/dev/null && npm pkg set type=module
+          npx -y prisma@latest orm init --yes --target postgres --authoring psl </dev/null 2>&1 | tail -30; echo "exit=${PIPESTATUS[0]}"; npm ls @prisma/orm-toolchain @prisma/orm-postgres prisma 2>&1 | head -30; true
+      - name: bun workspace
+        run: |
+          mkdir -p b/packages/db && cd b && echo '{"name":"mono","private":true,"workspaces":["packages/*"]}' > package.json
+          cd packages/db && echo '{"name":"db","type":"module"}' > package.json
+          bunx prisma@latest orm init --yes --target postgres --authoring psl --write-env </dev/null 2>&1 | tail -30; echo "init=${PIPESTATUS[0]}"; bunx prisma contract emit 2>&1 | tail -15; echo "emit=${PIPESTATUS[0]}"; true
