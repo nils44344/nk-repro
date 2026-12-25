@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: '${{ matrix.v }}' }
+        with: { node-version: '${{ matrix.v }}', check-latest: true }
       - run: node urlpattern/t.js
   other:
     runs-on: ubuntu-latest
