@@ -25,10 +25,15 @@ npm pkg set overrides.mysql2=3.25.0 >/dev/null
 step npm i
 step npm ls mysql2
 step npm audit --omit=dev
+npm pkg set overrides.effect=3.22.1 >/dev/null
+echo "--- now with effect too"
+step npm i
+step npm ls mysql2 effect
+step npm audit --omit=dev
 rm -rf node_modules package-lock.json
 echo "--- clean reinstall with override"
 step npm i
-step npm ls mysql2
+step npm ls mysql2 effect
 step npm audit --omit=dev
 step npx prisma generate
 step npx prisma db push
