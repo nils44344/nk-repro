@@ -2,6 +2,13 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-26
+
+- ts-morph: `ts-morph` 29.1.0 -> 29.1.1
+- webpack + ts-loader: `webpack` 5.114.3 -> 5.114.4
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/51872154232)
+
 ## 2026-12-25
 
 - webpack + ts-loader: `webpack` 5.114.2 -> 5.114.3
