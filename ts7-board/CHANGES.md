@@ -2,6 +2,14 @@
 
 One line each time a row changes status in a column, a tool ships a new version, or a column moves to a new TypeScript version. Newest first.
 
+## 2026-12-27
+
+- Jest + ts-jest: `ts-jest` 29.4.15 -> 29.4.16
+- Vue (vue-tsc): `vue-tsc` 3.4.4 -> 3.4.5
+- Nuxt (nuxi typecheck): `vue-tsc` 3.4.4 -> 3.4.5
+
+[Run log](https://github.com/nils44344/nk-repro/actions/runs/52029410616)
+
 ## 2026-12-26
 
 - ts-morph: `ts-morph` 29.1.0 -> 29.1.1

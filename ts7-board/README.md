@@ -2,7 +2,7 @@
 
 Every tool and framework that the blog's TypeScript 7 posts tested, re-tested daily on a clean GitHub runner: a minimal project per tool, installed on the newest TypeScript 6 (the control), then the same project on TypeScript 7 `latest`, the 7.x beta or rc, and the `next` nightly. Versions come from the npm dist-tags at run time. Re-run daily by [the workflow](../.github/workflows/ts7-board.yml).
 
-Last run: 2026-12-26, [run log](https://github.com/nils44344/nk-repro/actions/runs/51872154232). Runner: ubuntu-latest (ubuntu26 20261214.36.1), Node v26.15.0, npm 11.21.3.
+Last run: 2026-12-27, [run log](https://github.com/nils44344/nk-repro/actions/runs/52029410616). Runner: ubuntu-latest (ubuntu26 20261214.36.1), Node v26.15.0, npm 11.21.3.
 
 ## Columns
 
@@ -19,7 +19,7 @@ Last run: 2026-12-26, [run log](https://github.com/nils44344/nk-repro/actions/ru
 | **Vitest**<br>vitest 5.1.2 | ✅ pass | ✅ pass | ✅ pass |
 | **ts-morph**<br>ts-morph 29.1.1 | ✅ pass | ✅ pass | ✅ pass |
 | **ts-node**<br>ts-node 10.9.2 | ✅ pass | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` | ❌ fail: `TypeError: Cannot read properties of undefined (reading 'fileExists')` |
-| **Jest + ts-jest**<br>ts-jest 29.4.15, jest 30.5.2 | ✅ pass | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.2) does not expose the JavaScript compil…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.2.0-dev.20261217.1) does not expose the Ja…` |
+| **Jest + ts-jest**<br>ts-jest 29.4.16, jest 30.5.2 | ✅ pass | ❌ fail: `The TypeScript compiler "typescript" (version 7.1.2) does not expose the JavaScript compil…` | ❌ fail: `The TypeScript compiler "typescript" (version 7.2.0-dev.20261217.1) does not expose the Ja…` |
 | **Jest with jest.config.ts**<br>jest 30.5.2, ts-node 10.9.2 | ✅ pass | ✅ pass | ✅ pass |
 | **typescript-eslint**<br>typescript-eslint 8.77.0, eslint 10.17.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
 | **typescript-eslint, type-aware**<br>typescript-eslint 8.77.0, eslint 10.17.0 | ✅ pass | ❌ fail: `typescript-eslint does not support TS 7.0.` | ❌ fail: `typescript-eslint does not support TS 7.0.` |
@@ -29,10 +29,10 @@ Last run: 2026-12-26, [run log](https://github.com/nils44344/nk-repro/actions/ru
 | **Next.js 15**<br>next 15.5.31, react 19.3.1 | ✅ pass | ❌ fail: `TypeScript 7.1.2 is not supported by this version of Next.js. The TypeScript 7 native comp…` | ❌ fail: `TypeScript 7.2.0-dev.20261217.1 is not supported by this version of Next.js. The TypeScrip…` |
 | **Angular (ng build)**<br>@angular/core 22.3.4, @angular/cli 22.3.2 | ✅ pass | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` | ❌ fail: `✘ [ERROR] Angular compilation initialization failed. [plugin angular-compiler]` |
 | **NestJS (nest build)**<br>@nestjs/core 12.7.6, @nestjs/cli 12.1.0 | ✅ pass | ❌ fail: `Error  The installed TypeScript version (7.1.2) does not expose the programmatic compiler …` | ❌ fail: `Error  The installed TypeScript version (7.2.0-dev.20261217.1) does not expose the program…` |
-| **Vue (vue-tsc)**<br>vue 3.5.48, vue-tsc 3.4.4 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
-| **Nuxt (nuxi typecheck)**<br>nuxt 4.7.1, vue-tsc 3.4.4 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
+| **Vue (vue-tsc)**<br>vue 3.5.48, vue-tsc 3.4.5 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
+| **Nuxt (nuxi typecheck)**<br>nuxt 4.7.1, vue-tsc 3.4.5 | ✅ pass | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` | ❌ fail: `Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "expo…` |
 | **SvelteKit (svelte-check)**<br>@sveltejs/kit 3.7.0, svelte-check 4.8.2 | ✅ pass | ❌ fail: `SvelteCheckTs7Error: No Svelte file is part of the TypeScript program of ./svelte/ts7/tsco…` | ❌ fail: `SvelteCheckTs7Error: No Svelte file is part of the TypeScript program of ./svelte/ts7next/…` |
-| **Astro (astro check)**<br>astro 7.5.3, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `00:41:23 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `00:41:30 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
+| **Astro (astro check)**<br>astro 7.5.3, @astrojs/check 0.9.12 | ✅ pass | ❌ fail: `00:09:54 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` | ❌ fail: `00:09:59 [ERROR] [check] astro check does not currently support TypeScript 7.0. To continu…` |
 
 | Totals | 18 pass, 1 fail | 7 pass, 12 fail | 7 pass, 12 fail |
 
@@ -42,13 +42,13 @@ Whether npm accepts that TypeScript next to the project's packages without `--fo
 
 | Project | TypeScript 6.0 (control) | TypeScript 7.1 (latest) | TypeScript 7.2 nightly |
 |---|---|---|---|
-| tools | refused: `peer typescript@">=7.1.2 \|\| >=7.2.0-0" from ts-loader@10.0.0` | refused: `peer typescript@">=4.3 <7" from ts-jest@29.4.15` | refused: `peer typescript@">=4.3 <7" from ts-jest@29.4.15` |
+| tools | refused: `peer typescript@">=7.1.2 \|\| >=7.2.0-0" from ts-loader@10.0.0` | refused: `peer typescript@">=4.3 <7" from ts-jest@29.4.16` | refused: `peer typescript@">=4.3 <7" from ts-jest@29.4.16` |
 | next-latest | accepted | accepted | accepted |
 | next-15 | accepted | accepted | accepted |
 | angular | accepted | refused: `peer typescript@">=6.0 <6.1" from @angular/build@22.3.2` | refused: `peer typescript@">=6.0 <6.1" from @angular/build@22.3.2` |
 | nest | accepted | accepted | accepted |
-| vue | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.4` |
-| nuxt | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.4` |
+| vue | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.5` |
+| nuxt | accepted | accepted | refused: `peer typescript@">=5.0.0" from vue-tsc@3.4.5` |
 | svelte | accepted | accepted | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0 \|\| ^7.1.0" from svelte-check@4.8.2` |
 | astro | accepted | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from @astrojs/check@0.9.12` | refused: `peer typescript@"^5.0.0 \|\| ^6.0.0" from @astrojs/check@0.9.12` |
 
